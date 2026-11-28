@@ -4299,6 +4299,279 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-11-28 ───────────────────────────────────────────────────────────
+  {
+    slug: '1031-exchange-walkthrough-sell-a-building-and-buy-the-next-one',
+    type: T.useCase,
+    audience: 'Commercial real estate investors',
+    title: 'A 1031 exchange, step by step: selling one building and buying the next within 180 days',
+    description:
+      'An illustrative 1031 exchange walkthrough: the qualified intermediary, the 45-day identification deadline, the 180-day closing deadline, and what makes part of the gain taxable.',
+    dek: 'An investor sells a warehouse and wants to keep the gain working instead of paying tax on it now. The rules give her two clocks, a middleman who holds the money, and very little room for error.',
+    published: '2026-11-28',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'What a 1031 exchange is',
+        blocks: [
+          'A 1031 exchange, named after Section 1031 of the US tax code, lets an investor sell real property held for business or investment and buy other real property without recognizing the gain at the time of the sale. The tax is deferred, not forgiven: it carries into the new property. Since 2018 the rule applies to real property only.',
+          'The property must be held for business or investment. A personal home does not qualify, and neither does property held mainly to resell, such as a quick flip.',
+          'This walkthrough is illustrative. The tax treatment of any real exchange depends on the facts, and an investor planning one should work with a tax advisor and a qualified intermediary from the start. It is not tax or legal advice.',
+        ],
+      },
+      {
+        heading: 'The sale: day 0',
+        blocks: [
+          'Elena owns a small industrial warehouse she bought nine years ago. A buyer agrees to pay 2.4 million dollars, and the sale is set to close on March 3. She wants to move the money into a larger property closer to her other holdings, and her broker first raises the idea of an exchange in a WhatsApp thread two months before closing.',
+          'Before closing, she signs an exchange agreement with a qualified intermediary, an independent company that will hold the sale proceeds. This matters: if the money is paid to Elena, or she can reach it, the exchange can fail. At closing on March 3, the net proceeds go straight to the intermediary.',
+          {
+            type: 'callout',
+            title: 'Two clocks start on the day of the sale',
+            text: 'Day 45 (April 17 in this example) is the last day to identify replacement properties in writing. Day 180 (August 30) is the last day to close on them, or the due date of that year’s tax return including extensions, if that comes first. Both are counted in calendar days, weekends and holidays included, and generally cannot be extended except under IRS disaster relief.',
+          },
+        ],
+      },
+      {
+        heading: 'Identification: day 1 to 45',
+        blocks: [
+          'For six weeks, Elena’s broker sends listings, a lender sends rate sheets on LinkedIn, and two owners she knows mention buildings they might sell. Most fall away quickly. By day 40 she has three candidates: a flex industrial building, a small retail strip, and a medical office.',
+          'Identification has rules of its own. Elena signs a written list describing the properties and delivers it to the intermediary before midnight on day 45. The common limits are:',
+          {
+            type: 'list',
+            items: [
+              '**Three-property rule.** Identify up to three properties of any value.',
+              '**200% rule.** Identify more than three, as long as their combined value is no more than 200% of the property sold.',
+              '**95% exception.** Exceed both limits and the list generally fails, unless the investor ends up buying at least 95% of the value identified.',
+            ],
+          },
+          'Elena uses the three-property rule. Listing a backup matters: if the first choice falls through after day 45, she can only buy something already on the list.',
+        ],
+      },
+      {
+        heading: 'Contract and closing: day 46 to 180',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Day 52: offer on the flex building',
+                text: 'Elena offers 2.6 million dollars. The contract gives her 30 days of due diligence and a closing date of day 110, leaving room before day 180 if anything slips.',
+              },
+              {
+                title: 'Day 70: a diligence problem',
+                text: 'The roof report is worse than expected. Elena negotiates a price reduction instead of walking away, because her backups on the list are weaker deals.',
+              },
+              {
+                title: 'Day 110: closing',
+                text: 'The intermediary wires the exchange funds to the closing. Elena adds a new loan for the rest. Title passes to her, and the exchange is complete.',
+              },
+            ],
+          },
+          'After year end, she reports the exchange on IRS Form 8824 with her tax return.',
+        ],
+      },
+      {
+        heading: 'What makes part of the gain taxable',
+        blocks: [
+          'An exchange does not have to be all or nothing. Value Elena receives that is not like-kind property, commonly called boot, is generally taxable up to the amount of her gain.',
+          {
+            type: 'list',
+            items: [
+              '**Cash left over.** If the intermediary returns unused proceeds after the exchange, that cash is generally taxable.',
+              '**Less debt.** If the new loan is smaller than the debt paid off on the old building and the difference is not made up with cash, the reduction can be treated as boot.',
+              '**Non-property items.** Some closing costs paid from exchange funds can create taxable amounts. Which ones depends on the facts.',
+            ],
+          },
+          'The general rule of thumb investors use: to defer all of the gain, buy property of equal or greater value, reinvest all the net cash, and replace the debt that was paid off.',
+        ],
+      },
+      {
+        heading: 'Where these exchanges usually go wrong',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**No intermediary at closing.** Once the investor receives the sale proceeds, it is usually too late to start an exchange.',
+              '**A list that is too thin.** One identified property and one bad inspection can end the exchange.',
+              '**A timeline that assumes everything goes right.** Financing, title and diligence all have to fit inside 180 days.',
+              '**Changing the owner.** The taxpayer who sells generally needs to be the taxpayer who buys.',
+            ],
+          },
+          'For the contract terms that shape the purchase side, see [commercial real estate purchase agreement terms, explained](/playbooks/commercial-real-estate-purchase-agreement-terms-explained).',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'An exchange runs on short deadlines and many conversations: listings from brokers in WhatsApp groups, lenders on LinkedIn, owners on Signal. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached, so each candidate property and who sent it stays easy to find.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'IRS, Like-kind exchanges: real estate tax tips',
+        href: 'https://www.irs.gov/businesses/small-businesses-self-employed/like-kind-exchanges-real-estate-tax-tips',
+        accessed: '2026-11-28',
+      },
+      {
+        label: 'IPX1031, 1031 exchange deadlines and identification requirements',
+        href: 'https://www.ipx1031.com/deadlines-and-identification-requirements/',
+        accessed: '2026-11-28',
+      },
+    ],
+  },
+  {
+    slug: 'how-a-seller-transition-period-works-after-a-business-sale',
+    type: T.guide,
+    audience: 'Business brokers, search funders and small business buyers',
+    title: 'How the seller transition period works after a small business sale',
+    description:
+      'What a seller transition period covers after a business sale: typical length, training vs paid consulting, what the SBA allows, and the terms to agree in writing before closing.',
+    dek: 'The keys change hands at closing. The relationships, the habits and the know-how take longer. The transition period is how a buyer gets them, and it works best when both sides write it down early.',
+    published: '2026-11-28',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What the transition period is',
+        blocks: [
+          'In most small business sales, the seller agrees to stay involved for a while after closing to hand the business over: introduce the buyer to key customers, staff and suppliers, explain how things actually run, and answer questions. That handover is the transition period.',
+          'It usually sits in the purchase agreement as a promise from the seller, often with a separate consulting or employment agreement if the seller is paid for the time. This guide is a plain-language overview, not legal or tax advice, and terms vary by deal.',
+        ],
+      },
+      {
+        heading: 'How long it usually lasts',
+        blocks: [
+          'There is no single standard. BizBuySell describes initial training as lasting a few weeks to a few months, and Morgan & Westfield describes transitions ranging from weeks to months, with more complex operations needing longer.',
+          {
+            type: 'list',
+            items: [
+              '**Owner-operator businesses.** A shop or service business with a handful of staff often needs a few weeks of side-by-side work, then phone availability.',
+              '**Relationship-heavy businesses.** Where customers buy because of the owner, buyers often ask for a longer handover so those relationships move over gradually.',
+              '**Larger buyers.** Strategic and private equity buyers sometimes want the seller to stay a year or more, often under an employment agreement.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Training vs consulting',
+        blocks: [
+          'Two different things often get called the transition.',
+          {
+            type: 'table',
+            head: ['', 'Training', 'Consulting after'],
+            rows: [
+              ['When', 'Right after closing', 'After the training ends'],
+              ['How it is defined', 'Often a set number of hours within a set window', 'Hourly or monthly, as needed'],
+              ['Paid?', 'Often included in the price', 'Usually paid under a separate agreement'],
+              ['Purpose', 'Hand over the basics', 'Answer questions as they come up'],
+            ],
+          },
+          'Writing training as hours within a window, for example a fixed number of hours over the first three months, avoids an argument about whether the seller has done enough.',
+        ],
+      },
+      {
+        heading: 'What the SBA allows',
+        blocks: [
+          'Many small business purchases are financed with SBA 7(a) loans, and the SBA limits how long the seller can stay. For a complete change of ownership, the seller generally cannot remain as an officer, director or key employee, but may stay on as a consultant for a limited time.',
+          'Under SBA SOP 50 10 8.1, which applies to loans approved on or after October 1, 2026, that consulting period is a maximum of 24 months, up from 12 months under earlier rules, according to the lender law firm Starfield & Smith. Lenders also look at whether the consulting pay is for real work, not a disguised part of the price. Buyers using SBA financing should confirm the current rules with their lender before agreeing terms.',
+          'For the loan itself, see [how an SBA 7(a) loan business acquisition works](/playbooks/how-an-sba-7a-loan-business-acquisition-works).',
+        ],
+      },
+      {
+        heading: 'The terms to agree before closing',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Length and hours',
+                text: 'How many weeks of training, how many hours a week, and whether it is on site.',
+              },
+              {
+                title: 'Scope',
+                text: 'Which customers, suppliers and staff the seller will introduce, and which systems and processes they will walk through.',
+              },
+              {
+                title: 'Announcements',
+                text: 'Who tells employees and customers, in what order, and with what message. A rumor before closing can cost more than a lower offer.',
+              },
+              {
+                title: 'Pay after training',
+                text: 'Whether consulting after the training is paid, at what rate, for how long, and how either side can end it.',
+              },
+              {
+                title: 'Limits on the seller',
+                text: 'How the transition fits with the non-compete, and that the seller is no longer making decisions once the buyer owns the business.',
+              },
+            ],
+          },
+          'For the other terms that sit beside the transition in the purchase agreement, see [business purchase agreement terms, explained](/playbooks/business-purchase-agreement-terms-explained).',
+        ],
+      },
+      {
+        heading: 'Where transitions commonly get stuck',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**The seller keeps deciding.** Staff are used to asking the owner, and the owner is used to answering. A clear line on the first day after closing, that the buyer now makes decisions, helps everyone.',
+              '**Hours nobody tracks.** If the agreement says a number of hours, a simple shared log avoids a dispute about whether they were used.',
+              '**Relationships that stay personal.** A customer who has called the owner’s mobile for fifteen years will keep doing it unless the seller hands the call over, in person, with the buyer there.',
+              '**Payment tied to the handover.** When part of the price depends on results after closing, such as a seller note or an earnout where allowed, the seller has a stake in the transition. Both sides should agree in writing what the seller is and is not responsible for.',
+              '**Health, family or a move.** Plans change. The agreement can say what happens if the seller cannot complete the training, for example remote support instead of on-site time.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Signs the transition is working',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'Key customers have met the buyer and know who to call.',
+              'Staff take day-to-day questions to the buyer, not the seller.',
+              'Suppliers and the landlord have the buyer’s contact details and have confirmed terms.',
+              'The seller’s questions list gets shorter each week.',
+            ],
+          },
+          'If none of that is happening by the halfway point, both sides are better off saying so early and agreeing what changes.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'During a handover, the questions arrive everywhere: a supplier on WhatsApp, a customer on LinkedIn, the seller answering from Signal at night. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag conversations for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'BizBuySell, Buyer training after a business sale',
+        href: 'https://www.bizbuysell.com/learning-center/article/buyer-training-after-business-sale/',
+        accessed: '2026-11-28',
+      },
+      {
+        label: 'Morgan & Westfield, Complete the transition',
+        href: 'https://morganandwestfield.com/buy/buyers-guide/complete-the-transition/',
+        accessed: '2026-11-28',
+      },
+      {
+        label: 'Starfield & Smith, Change of ownership transactions under SOP 50 10 8.1 (September 2026)',
+        href: 'https://starfieldsmith.com/2026/09/best-practices-change-of-ownership-transactions-under-sop-50-10-8-1-what-sba-lenders-need-to-know/',
+        accessed: '2026-11-28',
+      },
+      {
+        label: 'Starfield & Smith, Proceed with caution: consulting agreements',
+        href: 'https://starfieldsmith.com/2023/02/best-practices-proceed-with-caution-consulting-agreements/',
+        accessed: '2026-11-28',
+      },
+    ],
+  },
   // ── 2026-11-07 ───────────────────────────────────────────────────────────
   {
     slug: 'proof-of-funds-in-chat-what-to-ask-a-buyer-for',
