@@ -77,7 +77,8 @@
 .rv-gate>.rv-brand {position:absolute;top:16px;left:24px;border:0;}
 .rv-gate-card { box-sizing:border-box;width:min(405px,100%); border-radius:18px;border:1px solid #3b3b3e;background:#1c1d20; }
 .rv-gate-card>small { color:#d7bd94;font-size:10px;letter-spacing:.15em;margin-bottom:14px; }
-.rv-compose:focus-within { box-shadow:0 0 0 1px #73664e; }
+.rv .rv-compose input:focus { outline:none; }
+.rv-compose:has(input:focus) { outline:2px solid #a28a61; outline-offset:0; }
 .rv button:active:not(:disabled) { transform:scale(.97); }
 .rv a:focus-visible,.rv button:focus-visible { outline-offset:2px; }
 @media(hover:hover) and (pointer:fine) {
