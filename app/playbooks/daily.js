@@ -4572,6 +4572,259 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-04 ───────────────────────────────────────────────────────────
+  {
+    slug: 'private-credit-direct-lending-loan-terms-explained',
+    type: T.list,
+    audience: 'Private equity, independent sponsors and private credit',
+    title: 'Private credit loan terms, explained: what a direct lender’s term sheet actually says',
+    description:
+      'Leverage multiple, SOFR plus a spread, the upfront fee or OID, unitranche, covenants, call protection and amendments: the terms on a direct lending term sheet, in plain language.',
+    dek: 'More company buyouts are now financed by private credit funds instead of banks. The term sheet looks short. Each line decides how much the deal really costs.',
+    published: '2026-12-04',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Who the lender is',
+        blocks: [
+          'A direct lender is a private credit fund that lends straight to a company, most often to finance a buyout by a private equity firm or an independent sponsor. Instead of a bank arranging a loan and selling it to many investors, one lender, or a small club of lenders, makes the loan and holds it.',
+          'That changes the conversation. There is one counterparty to negotiate with, the terms can be tailored, and the lender expects to be paid for that certainty. Below are the terms that show up on most direct lending term sheets, in the order a buyer usually meets them.',
+          'This is a plain-language overview. Terms vary by lender, deal size and market conditions. It is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'The terms, one by one',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**1. Facility size and leverage multiple.** Lenders size the loan against the company’s EBITDA. In the lower middle market, Deerpath Capital describes borrowers often carrying about 3.5x to 4.5x debt to EBITDA. A company with 8 million dollars of EBITDA might borrow about 30 million.',
+              '**2. Interest: SOFR plus a spread.** The rate floats. It is a base rate, usually SOFR, plus a fixed spread agreed at signing. When SOFR moves, the coupon moves with it. Some loans also set a floor, a minimum base rate the lender will use even if SOFR falls below it.',
+              '**3. The upfront fee, or OID.** Lenders usually take a fee at closing, often as original issue discount: the lender funds slightly less than the face amount, and the borrower repays the full amount. BlackRock, citing KBRA DLD, puts the market average OID at about 1.15% as of June 2026.',
+              '**4. Unitranche or senior plus junior.** A unitranche puts what used to be a senior loan and a junior or mezzanine loan into one facility with one blended rate and one set of documents. When several lenders share it, they often agree among themselves who is repaid first, a first out and last out split the borrower does not usually sign.',
+              '**5. Delayed draw and revolver.** Many facilities include a delayed draw term loan, money committed now that the borrower can draw later for add-on acquisitions, and a revolving line for working capital. Lenders commonly charge a fee on the committed but unused amount.',
+              '**6. Covenants.** Middle market direct loans commonly include financial maintenance covenants, tests checked every quarter, such as a maximum ratio of debt to EBITDA. Breaking one does not end the loan by itself, but it gives the lender a seat at the table.',
+              '**7. Amortization and maturity.** Most of the principal is usually due at maturity, with small scheduled repayments along the way and sometimes an annual sweep of excess cash.',
+              '**8. Call protection.** If the borrower repays early, for example in a sale or a refinancing, the lender may be owed a prepayment premium in the first years. It protects the lender’s expected return on a loan it priced to hold.',
+              '**9. Amendments and add-ons.** When the company wants to buy another business or change a term, it asks the lender. Deerpath notes that add-on loans also give lenders a chance to adjust fees or spreads when market pricing has changed.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Illustrative math: the whole cost of one loan',
+        blocks: [
+          {
+            type: 'callout',
+            title: 'Illustrative math',
+            text: 'A sponsor buys a company with 8 million dollars of EBITDA and borrows 30 million, about 3.75x. The spread is 6% over SOFR, so the spread alone costs 1.8 million a year, plus SOFR on 30 million. The upfront fee at 1.15% is about 345,000, paid at closing. If the company is sold in year one and the loan carries a prepayment premium, that is owed too. Figures are illustrative, not a quote.',
+          },
+          'The point of the exercise: the headline spread is only one line. A slightly higher spread with a smaller fee and no call protection can cost less than a lower spread with a large fee and a premium for repaying early, depending on how long the loan is outstanding.',
+        ],
+      },
+      {
+        heading: 'Why borrowers pay more than a bank loan',
+        blocks: [
+          'Direct loans usually cost more than broadly syndicated loans. OHA, writing for T. Rowe Price in 2026, describes the premium as generally 150 to 300 basis points over syndicated loans, and notes it reached 235 basis points in August 2026 as syndicated spreads tightened.',
+          'Borrowers accept that premium for reasons that matter in a deal:',
+          {
+            type: 'list',
+            items: [
+              '**Certainty.** One lender commits to the whole loan, so a buyer does not depend on a syndication going well in a choppy market.',
+              '**Speed.** Fewer parties means fewer rounds of documents before closing.',
+              '**Flexibility later.** When the business needs an amendment or an add-on loan, there is one relationship to call, not a group of holders.',
+              '**Confidentiality.** Financial information goes to one lender or a small club, not a broad market.',
+            ],
+          },
+          'BlackRock described gross asset yield expectations for direct lending rising from about 8.5% at the start of 2026 to around 10%, a reminder that the total cost moves with base rates and spreads.',
+        ],
+      },
+      {
+        heading: 'Questions to ask before signing a term sheet',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'What is the all-in cost over the period we actually expect to hold the loan, including the fee and any prepayment premium?',
+              'Which covenants are tested, how often, and how much cushion do they leave against our own plan?',
+              'How much delayed draw capacity is there for add-ons, and what does it cost while unused?',
+              'If there are several lenders, who makes decisions on amendments?',
+              'What happens to the loan if the company is sold?',
+            ],
+          },
+          'For how a smaller acquisition is often financed with a government-backed bank loan instead, see [how an SBA 7(a) loan business acquisition works](/playbooks/how-an-sba-7a-loan-business-acquisition-works).',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Financing conversations run in parallel: one lender on LinkedIn, another in a Slack Connect channel, your co-investors in a WhatsApp group. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'BlackRock, Direct lending: attractive economics in a shifting environment (OID average citing KBRA DLD, June 30, 2026)',
+        href: 'https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/direct-lending-in-a-shifting-environment',
+        accessed: '2026-12-04',
+      },
+      {
+        label: 'OHA via T. Rowe Price, Why senior direct lending (Fall 2026)',
+        href: 'https://www.troweprice.com/en/us/ocredit/insights/why-senior-direct-lending',
+        accessed: '2026-12-04',
+      },
+      {
+        label: 'Deerpath Capital, Fundamentals Vol. 2: What makes a deal work (April 2026)',
+        href: 'https://www.deerpathcapital.com/wp-content/uploads/2026/04/Deerpath-Fundamentals-Vol.-2-What-Makes-a-Deal-Work.pdf',
+        accessed: '2026-12-04',
+      },
+      {
+        label: 'Regions, What is unitranche financing?',
+        href: 'https://www.regions.com/insights/commercial/article/what-is-unitranche-financing',
+        accessed: '2026-12-04',
+      },
+    ],
+  },
+  {
+    slug: 'lp-led-vs-gp-led-secondaries-selling-a-fund-stake-vs-a-continuation-vehicle',
+    type: T.comparison,
+    audience: 'Fund investors, family offices and secondaries',
+    title: 'LP-led vs GP-led secondaries: selling a fund stake vs a continuation vehicle',
+    description:
+      'How the two kinds of secondary deals work: an investor selling a fund stake priced against NAV, and a manager moving companies into a continuation vehicle. With H1 2026 data.',
+    dek: 'Both are called secondaries. In one, an investor wants out of a fund. In the other, the manager wants to keep a company longer than the fund allows. The mechanics, and who decides, are different.',
+    published: '2026-12-04',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Why secondaries exist at all',
+        blocks: [
+          'An investor in a private equity, venture or real estate fund, a limited partner or LP, commits money for the life of the fund, often ten years or more. The money is called over time, invested in companies, and returned as those companies are sold. There is no redemption button in between.',
+          'The secondary market is how that changes. Jefferies counted 118 billion dollars of global secondary volume in the first half of 2026, a record for a first half. It splits into two very different kinds of deal: LP-led and GP-led.',
+          'This is a plain-language overview of how they usually work. Fund documents and deal terms vary. It is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['', 'LP-led', 'GP-led'],
+            rows: [
+              ['Who starts it', 'An investor in the fund', 'The fund manager (the GP)'],
+              ['What is sold', 'The investor’s stake in one or more funds', 'One or more companies the fund owns, moved into a new vehicle'],
+              ['Why', 'The investor wants cash early or wants to rebalance', 'The manager wants more time or capital for a company it believes in'],
+              ['Who decides', 'The seller, with the manager’s consent to the transfer', 'The manager proposes; each existing investor chooses to sell or roll'],
+              ['Share of H1 2026 volume (Jefferies)', 'About 47% (56 billion dollars)', 'About 53% (62 billion dollars)'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How an LP-led sale works',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The investor decides to sell',
+                text: 'Common reasons: the investor needs cash, has too much in private markets compared with its target, or wants fewer manager relationships. Pension funds, endowments and family offices all sell.',
+              },
+              {
+                title: 'Buyers price the stake against NAV',
+                text: 'NAV is the fund’s own most recent value of its holdings. Buyers bid a percentage of it, based on the quality of the companies, how much money is still to be called, and how soon they expect cash back.',
+              },
+              {
+                title: 'The buyer takes over the commitment',
+                text: 'The buyer pays for the value already invested and also steps into any unfunded commitment: money the seller had promised the fund but not yet paid in.',
+              },
+              {
+                title: 'The manager consents and the transfer closes',
+                text: 'Fund agreements usually require the manager’s approval to transfer a stake. Transfer documents are signed and the buyer becomes the new limited partner.',
+              },
+            ],
+          },
+          'Pricing differs a lot by strategy. Jefferies reports average LP portfolio pricing of about 87% of NAV in H1 2026 across strategies: about 91% for buyout, 89% for credit, 79% for venture and 68% for real estate.',
+          {
+            type: 'callout',
+            title: 'Illustrative math',
+            text: 'A family office holds a stake in a buyout fund with 10 million dollars of NAV and 2 million of unfunded commitment. At 91% of NAV, a buyer pays about 9.1 million and takes over the obligation to fund the remaining 2 million when the manager calls it. If part of the price is deferred, the seller might receive some of the 9.1 million at closing and the rest a year later. Figures are illustrative.',
+          },
+          'Deferred payment is common. Jefferies found that about 26% of LP sales in H1 2026 included a deferral, and about a third had some structured element.',
+        ],
+      },
+      {
+        heading: 'How a GP-led continuation vehicle works',
+        blocks: [
+          'A GP-led deal starts with the manager. Its fund is near the end of its life, but it owns a company it believes has more room to grow. Selling now could mean selling early; holding means the fund’s investors wait longer for their money.',
+          'The common solution is a continuation vehicle: a new fund, managed by the same manager, that buys the company from the old fund. New secondary investors put up most of the money.',
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The manager sets a price',
+                text: 'The price is usually tested through a process run by an advisor, with a lead secondary buyer setting terms. Because the manager sits on both sides, investors look closely at how the price was set.',
+              },
+              {
+                title: 'Each existing investor chooses',
+                text: 'Investors in the old fund can sell their share of the company at that price and take cash, or roll their interest into the continuation vehicle and stay invested.',
+              },
+              {
+                title: 'New money comes in',
+                text: 'Secondary buyers fund the cash paid to sellers, and often extra capital for the company’s next stage.',
+              },
+              {
+                title: 'The manager’s economics reset',
+                text: 'The manager often rolls its own gain into the new vehicle and agrees a new fee and carry arrangement with the new investors.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What each side watches',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Sellers in an LP-led sale** watch the discount to NAV, how old the NAV is, and whether a deferral is worth a slightly higher headline price.',
+              '**Buyers in an LP-led sale** watch the unfunded commitment, the quality of the underlying companies and when they expect cash back.',
+              '**Existing investors in a GP-led deal** watch the price, the time they are given to decide, and whether rolling means new fees.',
+              '**New investors in a GP-led deal** watch concentration: a continuation vehicle can hold a single company, so the bet is narrower than a fund.',
+            ],
+          },
+          'For how a secondary trade in a single private company’s shares settles, which is different again, see [a pre-IPO secondary trade walkthrough](/playbooks/pre-ipo-secondary-trade-walkthrough-rofr-transfer-approval-and-settlement).',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Secondary processes move through many conversations at once: a seller on LinkedIn, buyers on Telegram and WhatsApp, an advisor in Slack. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Jefferies, Global Secondary Market Review, July 2026 (H1 2026 volume, LP-led and GP-led split, pricing by strategy, deferrals)',
+        href: 'https://www.jefferies.com/wp-content/uploads/sites/4/2026/07/Jefferies-Global-Secondary-Market-Review-July-2026.pdf',
+        accessed: '2026-12-04',
+      },
+      {
+        label: 'Carta, GP-led secondaries, explained',
+        href: 'https://carta.com/learn/private-funds/private-equity/strategies/secondaries/gp-led-secondaries/',
+        accessed: '2026-12-04',
+      },
+      {
+        label: 'Cooley, A primer on continuation funds in private equity and venture capital',
+        href: 'https://thefundlawyer.cooley.com/primer-continuation-funds-in-private-equity-and-venture-capital/',
+        accessed: '2026-12-04',
+      },
+    ],
+  },
   // ── 2026-11-13 ───────────────────────────────────────────────────────────
   {
     slug: 'what-to-put-in-a-blind-teaser-you-send-in-chat',
