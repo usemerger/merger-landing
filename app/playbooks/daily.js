@@ -4825,4 +4825,253 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-05 ───────────────────────────────────────────────────────────
+  {
+    slug: 'search-fund-walkthrough-from-raising-search-capital-to-buying-a-company',
+    type: T.useCase,
+    audience: 'Search funds and ETA',
+    title: 'A search fund, step by step: from raising search capital to buying one company',
+    description:
+      'An illustrative search fund walkthrough: raising search capital, the roughly 20-month search, the LOI, financing the purchase and the first year as CEO. With Stanford GSB data.',
+    dek: 'A first-time searcher raises money to spend up to two years looking for one business to buy and run. Most of the work happens in conversations with owners, brokers and investors.',
+    published: '2026-12-05',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'What a search fund is',
+        blocks: [
+          'A search fund is a way for an operator, often a recent business school graduate, to buy and run a single small company. Instead of raising a fund to make many investments, the searcher raises a small pool of money just to pay for the search: a salary, travel, legal work and diligence. When the searcher finds a company, the same investors usually get the first chance to fund the purchase.',
+          'Stanford GSB has tracked these funds since 1996. In its 2026 study, published in July 2026, about 58% of search funds since 1996 acquired a company, acquiring one typically took around 20 months, and the median purchase price in 2024 and 2025 was 16 million dollars. As of December 31, 2025, search funds as a group had produced an aggregate IRR of 33.9% and a 4.75x return on invested capital. Those are aggregates across many funds; plenty of individual searches never buy anything, and some acquisitions lose money.',
+          'The walkthrough below is illustrative. It is not investment, legal or tax advice.',
+        ],
+      },
+      {
+        heading: 'Raising search capital: month 0',
+        blocks: [
+          'Maya spent six years in operations at a logistics company and finished business school in May. She wants to run a profitable, unglamorous business with steady customers. She writes a short memo on what she will look for: a company with a long record of profits, recurring revenue, a fragmented industry and an owner who wants to retire.',
+          'She sends the memo to investors who specialize in search funds, mostly through warm introductions on LinkedIn and email. Over two months, about a dozen investors each buy a unit of the search capital. In return they get two things: their search money back with a premium if a deal closes, and the right, not the obligation, to invest in the acquisition.',
+          {
+            type: 'callout',
+            title: 'Search capital is the cheap part',
+            text: 'The money raised for the search is small compared with the price of the company. Its job is to buy time and diligence. The acquisition itself is financed later, with a mix of investor equity, bank or SBA debt and often a seller note.',
+          },
+        ],
+      },
+      {
+        heading: 'The search: months 1 to 18',
+        blocks: [
+          'Maya builds her own pipeline. She calls and messages owners directly, works with business brokers who list companies in her target size, and asks her investors for introductions. The first months are mostly no: wrong industry, too small, an owner who is curious but not ready.',
+          {
+            type: 'list',
+            items: [
+              '**Owner outreach.** Short, specific messages to owners in her chosen industries. A few reply. Some prefer WhatsApp, some a phone call, a few LinkedIn.',
+              '**Broker deal flow.** Brokers send teasers, and Maya signs NDAs to see the full information memorandum.',
+              '**Investor updates.** She sends her investors a short update every month or two: companies reviewed, calls taken, LOIs sent.',
+            ],
+          },
+          'By month 14 she has looked at hundreds of companies, had first calls with dozens of owners, and submitted three indications of interest. Two go nowhere: one owner decides not to sell, and in the other the numbers do not hold up.',
+        ],
+      },
+      {
+        heading: 'The LOI: month 18',
+        blocks: [
+          'The third conversation started in a message to the founder of a regional commercial cleaning company. He is 64, has run the business for 25 years, and his children do not want it. After four calls and a site visit, Maya sends a letter of intent.',
+          'The LOI names a price based on a multiple of adjusted earnings, sets a period of exclusivity, and lays out the structure: most of the price in cash at closing, part as a seller note, and an expectation that the owner stays for a transition period. For how those pieces usually work, see [seller note vs earnout](/playbooks/seller-note-vs-earnout-how-each-pays-the-seller) and [how a seller transition period works](/playbooks/how-a-seller-transition-period-works-after-a-business-sale).',
+        ],
+      },
+      {
+        heading: 'Diligence and financing: months 18 to 21',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Quality of earnings',
+                text: 'An accounting firm tests whether the earnings the price is based on are real and repeatable. See [a quality of earnings walkthrough](/playbooks/quality-of-earnings-review-walkthrough-for-a-small-business-sale).',
+              },
+              {
+                title: 'Legal and customer diligence',
+                text: 'Lawyers review contracts and leases. Maya speaks with the largest customers, with the owner’s permission, to understand how the relationships work.',
+              },
+              {
+                title: 'The equity round',
+                text: 'Maya sends her search investors an acquisition memo. Most choose to invest. A couple pass, and their share goes to others in the group.',
+              },
+              {
+                title: 'The debt',
+                text: 'A lender provides senior debt and the seller note sits behind it. The purchase agreement is negotiated and signed.',
+              },
+            ],
+          },
+          'The deal closes in month 21, close to the typical timeline in the Stanford data.',
+        ],
+      },
+      {
+        heading: 'How the searcher gets paid',
+        blocks: [
+          'Maya draws a salary as CEO. Her real upside is equity: searchers commonly earn a share of the company’s common equity that vests in stages, part at closing, part over time and part when investor returns pass agreed levels. The exact terms vary by deal, which is why searchers and investors negotiate them carefully before the acquisition closes.',
+        ],
+      },
+      {
+        heading: 'The first year as CEO',
+        blocks: [
+          'Most experienced investors give new searcher-CEOs the same advice: change very little in the first months. Maya spends her time with employees and customers, learns how the work gets done, and keeps the former owner close during the transition period.',
+          {
+            type: 'list',
+            items: [
+              '**Keep customers.** Meet the top accounts in person in the first 90 days.',
+              '**Keep people.** The supervisors know how the business actually runs.',
+              '**Report to the board.** Search investors usually sit on the board and expect regular, plain updates.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A search runs on hundreds of conversations: owners on WhatsApp and LinkedIn, brokers in Telegram groups, investors on Slack. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Stanford GSB, Search funds keep offering a proven path to ownership, July 13, 2026 (2026 Search Fund Study: acquisition rate, time to acquire, median price, IRR and ROI)',
+        href: 'https://gsb.stanford.edu/insights/search-funds-keep-offering-proven-path-ownership',
+        accessed: '2026-12-05',
+      },
+      {
+        label: 'Stanford GSB, 2024 Search Fund Study',
+        href: 'https://gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study',
+        accessed: '2026-12-05',
+      },
+    ],
+  },
+  {
+    slug: 'how-a-capital-call-works-in-a-private-fund',
+    type: T.guide,
+    audience: 'Fund investors, family offices and fund managers',
+    title: 'How a capital call works in a private fund',
+    description:
+      'How private equity and venture funds call capital: the commitment, the notice, the typical 10 to 14 day window, what a missed call costs, and how credit lines change the timing.',
+    dek: 'An investor commits money to a fund on day one but sends it in pieces over years, each time the manager asks. Here is how those requests work.',
+    published: '2026-12-05',
+    readMinutes: 6,
+    sections: [
+      {
+        heading: 'Commitment first, money later',
+        blocks: [
+          'When an investor, the limited partner or LP, joins a private equity or venture fund, it signs a commitment: a promise to provide up to a set amount over the life of the fund. Very little of that money moves on day one. The manager, the general partner or GP, asks for it when it needs it. Each request is a capital call, also called a drawdown.',
+          'The part of the commitment not yet called is the unfunded commitment. An LP that commits 5 million dollars and has sent 2 million has 3 million unfunded, and must be ready to send it when asked.',
+          'Why work this way? A fund buys companies one at a time, often over several years. Calling money only when a deal is ready means investors are not paying fees on, or earning nothing from, cash that sits idle in the fund.',
+        ],
+      },
+      {
+        heading: 'What a call is used for',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**New investments.** The main reason. The fund has agreed to buy a company and needs the equity for closing.',
+              '**Follow-on investments.** More money for companies the fund already owns.',
+              '**Fees and expenses.** Management fees and fund costs such as legal and audit work, as the fund agreement allows.',
+            ],
+          },
+          'Most calls happen during the investment period, the early years when the fund is still buying. Carta describes the deployment period as usually about five years, with many funds putting most of their capital to work within 18 to 36 months. After that, calls slow down and are mostly for follow-ons and expenses.',
+        ],
+      },
+      {
+        heading: 'How a call works, step by step',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The GP sends a notice',
+                text: 'The notice states how much each LP owes, the due date, the purpose, and wire instructions. Each LP’s share is its commitment as a percentage of the fund.',
+              },
+              {
+                title: 'The LP has a set window',
+                text: 'The fund agreement fixes the notice period. Merrill describes it as often about two weeks, Carta as typically 10 to 14 days, and a Morgan Lewis deskbook as 10 business days for many funds. It varies by fund.',
+              },
+              {
+                title: 'The LP wires the money',
+                text: 'Large LPs plan for calls in advance. Individuals and family offices may need to sell other holdings to have cash ready, which is one reason the notice period exists.',
+              },
+              {
+                title: 'The fund records it',
+                text: 'The called amount moves from unfunded to contributed capital on the LP’s account, and later distributions are measured against it.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What happens if an LP misses a call',
+        blocks: [
+          'Missing a call is a default, and fund agreements treat it seriously because one missing investor can put a whole closing at risk. Common remedies described by Merrill and Carta include:',
+          {
+            type: 'list',
+            items: [
+              '**Penalty interest** on the late amount.',
+              '**Forfeiture or dilution** of part of the LP’s interest in the fund.',
+              '**A forced sale** of the LP’s stake to other investors or a third party, often at a reduced value.',
+              '**Suspended distributions** to the defaulting LP.',
+              '**Legal action** to recover the amount and any losses it caused.',
+            ],
+          },
+          'In practice, as Carta notes, LPs rarely fail to meet a call. The remedies are written to be severe so that they almost never need to be used.',
+        ],
+      },
+      {
+        heading: 'Credit lines change the timing',
+        blocks: [
+          'Many funds keep a subscription or capital call line of credit: a short-term loan backed by the LPs’ unfunded commitments. When a deal must close fast, the fund borrows on the line, sometimes the same day, and calls capital from LPs later to repay it.',
+          'For LPs this means fewer, larger and more predictable calls. It also changes the numbers: because money goes in later, a fund’s IRR can look higher than it would without the line, even though the total profit is similar. Investors reviewing a fund’s returns often ask how much of the history used a credit line.',
+        ],
+      },
+      {
+        heading: 'What to check in a fund agreement',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Notice period.** How many days, and calendar or business days.',
+              '**Investment period.** How long the GP can call capital for new deals.',
+              '**Recallable distributions.** Whether money paid back can be called again.',
+              '**Default remedies.** Which of the remedies above apply, and how much discretion the GP has.',
+              '**Credit lines.** Whether the fund can use one, for how long a draw may stay open, and how it is disclosed.',
+            ],
+          },
+          'For how an LP can sell a fund stake before the fund ends, including the unfunded commitment, see [LP-led vs GP-led secondaries](/playbooks/lp-led-vs-gp-led-secondaries-selling-a-fund-stake-vs-a-continuation-vehicle).',
+          'Terms differ by fund and by jurisdiction. This guide explains common practice and is not investment or legal advice.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Fund managers and LPs coordinate a lot of this in chat: a co-investor on WhatsApp, an LP question on LinkedIn, the deal team in Slack. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Merrill Lynch, How do capital calls work?, October 22, 2026',
+        href: 'https://www.ml.com/lets-talk-alts-essentials/how-do-capital-calls-work.html',
+        accessed: '2026-12-05',
+      },
+      {
+        label: 'Carta, Capital calls',
+        href: 'https://carta.com/learn/private-funds/management/capital-calls/',
+        accessed: '2026-12-05',
+      },
+      {
+        label: 'Morgan Lewis, Venture Capital and Private Equity Funds Deskbook: capital calls',
+        href: 'https://www.morganlewis.com/-/media/files/special-topics/vcpefdeskbook/fundoperation/vcpefdeskbook_capitalcalls.pdf',
+        accessed: '2026-12-05',
+      },
+    ],
+  },
 ];
