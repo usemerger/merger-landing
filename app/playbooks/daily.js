@@ -5074,6 +5074,202 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-06 ───────────────────────────────────────────────────────────
+  {
+    slug: 'due-diligence-request-list-explained-what-a-buyer-asks-for-after-the-loi',
+    type: T.list,
+    audience: 'Business buyers, sellers and brokers',
+    title: 'The due diligence request list, explained: what a buyer asks for after the LOI',
+    description:
+      'Financial, tax, legal, contracts, people, IP, operations and insurance: the eight sections of a typical due diligence request list, what each asks for and why.',
+    dek: 'The letter of intent is signed. Within days, the seller gets a spreadsheet with a hundred or more lines on it. Here is what those lines are, and what the buyer is really checking.',
+    published: '2026-12-06',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What the list is for',
+        blocks: [
+          'A letter of intent sets the price and the main terms, but it is usually based on what the seller has said so far. Due diligence is where the buyer checks it. The request list is the buyer’s index of everything it wants to see before it signs a purchase agreement.',
+          'Papermark, a data room provider, describes lists of about 80 to 150 items for lower middle market deals, sent within days of the signed LOI, with buyers expecting a first delivery within one to two weeks. Larger and regulated deals can run to several hundred lines.',
+          'The seller answers by uploading documents to a shared folder, the data room, and by answering questions in writing. The list is long, but most of it falls into eight sections.',
+          'This is a plain-language overview of common practice. Lists differ by industry, deal size and buyer. It is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'The eight sections, one by one',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**1. Financial.** Annual profit and loss statements, balance sheets and cash flow statements, commonly for the last three to five years, plus monthly figures for the last 24 to 36 months. Bank statements, revenue by customer, receivables and payables aging, a debt schedule, and the support for every add-back in the adjusted EBITDA the price was based on. This section is where the price gets tested.',
+              '**2. Tax.** Federal and state income tax returns, commonly three to five years, sales and use tax filings, payroll tax filings and the entity’s tax classification. The buyer is looking for liabilities that could follow the business after closing, especially in a stock purchase.',
+              '**3. Legal and corporate.** Formation documents, bylaws or the operating agreement, the cap table, shareholder and buy-sell agreements, any convertible notes or SAFEs, and a list of the consents the sale needs. The buyer is confirming who owns what and who has to say yes.',
+              '**4. Contracts and customers.** The largest customer and supplier contracts, often the top 10 to 20, with a schedule of any change of control or anti-assignment clauses, and a customer concentration analysis. A key contract that can be ended when the company is sold changes the value of the deal.',
+              '**5. People.** An employee census, an org chart, agreements with key employees, the contractor list and how each contractor is classified, benefit plans, and any severance or change of control payments the sale would trigger.',
+              '**6. IP and technology.** Patents and trademarks, agreements showing employees and contractors assigned their work to the company, software and open source inventories, security policies and any record of data incidents, and privacy policies.',
+              '**7. Operations and regulatory.** Business licenses and permits, and whether they transfer to a new owner, a map of the supply chain and a list of key equipment.',
+              '**8. Insurance, litigation, real estate and environmental.** Insurance policies and loss history, a summary of any pending or threatened claims, property leases, and environmental reports where the business owns or uses property that calls for one.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How the work is staged',
+        blocks: [
+          'Not everything is due on day one. Buyers usually mark each line by priority. Papermark’s sample list puts about a quarter of the items in week one: the core financials, tax returns, the cap table and the largest contracts, because those decide whether the deal still works at the agreed price. The rest follows over the next weeks, with questions coming back as the buyer’s accountants and lawyers read.',
+          {
+            type: 'callout',
+            title: 'Illustrative timeline',
+            text: 'An LOI is signed on day 0. The request list arrives on day 3. The seller uploads the week-one items by day 14, while the buyer’s accountants start a quality of earnings review. Follow-up questions arrive in batches through weeks three to six. Open items narrow until the purchase agreement and its disclosure schedules are ready to sign. Timing is illustrative; many deals take longer.',
+          },
+          'For what the accountants do with the financial section, see the [quality of earnings walkthrough](/playbooks/quality-of-earnings-review-walkthrough-for-a-small-business-sale). For how diligence fits into the whole sale, see the [asset sale vs stock sale comparison](/playbooks/asset-sale-vs-stock-sale-what-the-buyer-actually-buys).',
+        ],
+      },
+      {
+        heading: 'What sellers can do before the list arrives',
+        blocks: [
+          'Most delays in diligence come from documents that exist but cannot be found, or numbers that do not match from one report to the next. Sellers and their brokers can shorten the process by preparing before the LOI:',
+          {
+            type: 'list',
+            items: [
+              '**Close the books monthly.** Three years of clean annual statements and two to three years of monthly figures answer the first and most important section.',
+              '**Write down the add-backs.** Every adjustment to EBITDA needs a reason and a receipt.',
+              '**Collect the contracts.** Signed copies of customer, supplier and lease agreements, with renewal and change of control terms noted.',
+              '**Check the cap table.** Every holder, every grant and every convertible instrument, matched to signed documents.',
+              '**Name one owner for the process.** One person who tracks each request, who answered it and what is still open.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What the buyer does with the answers',
+        blocks: [
+          'Diligence ends in one of four ways. The deal closes on the agreed terms. The price or structure changes, for example a lower price, a larger escrow or part of the price moved into an earnout. The purchase agreement adds specific protections for something the buyer found. Or the buyer walks away, which is why many LOIs give it that right during the exclusivity period.',
+          'Whatever the result, the answers become part of the deal record. Statements the seller made in diligence often reappear as representations in the purchase agreement, and the disclosure schedules list the exceptions.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Diligence questions rarely stay in the data room. The buyer’s accountant asks on WhatsApp, the broker follows up on LinkedIn, the seller answers from Telegram at night. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Papermark, Due diligence request list in 2026: the 120 documents buyers ask for (October 15, 2026)',
+        href: 'https://www.papermark.com/blog/due-diligence-request-list',
+        accessed: '2026-12-06',
+      },
+    ],
+  },
+  {
+    slug: 'safe-vs-convertible-note-how-each-converts-into-equity',
+    type: T.comparison,
+    audience: 'Founders, angels and early-stage investors',
+    title: 'SAFE vs convertible note: how each one turns into equity',
+    description:
+      'Both let a startup raise money now and set the price later. One is debt with interest and a maturity date, the other is not. How each converts, with illustrative math.',
+    dek: 'At the earliest rounds, most startups do not sell shares at a fixed price. They sell a promise of shares later. The two common versions look similar and behave differently.',
+    published: '2026-12-06',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The shared idea',
+        blocks: [
+          'A priced round needs a valuation, a new class of preferred stock and a full set of documents. For a company raising its first few hundred thousand dollars, that is slow and expensive. So most early rounds use a convertible instrument instead: the investor pays now, and receives shares later, when the company raises a priced round.',
+          'Two terms decide how many shares the investor eventually gets. The **valuation cap** sets the highest valuation at which the money converts. The **discount** gives the investor a lower price than the new round’s investors pay. Many instruments have one or both.',
+          'The two common instruments are the convertible note and the SAFE, the simple agreement for future equity that Y Combinator published. CRV, citing Carta, says about 90% of pre-seed rounds now use SAFEs.',
+          'This is a plain-language comparison. Terms vary, and this is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**What it is.** A convertible note is a loan that converts into equity. A SAFE is not debt; it is a right to future shares.',
+              '**Interest.** A note accrues interest, often between 2% and 8% a year according to Y Combinator, and the interest usually converts into shares too. A SAFE has no interest.',
+              '**Maturity.** A note has a maturity date, commonly 18 to 24 months. If no priced round has happened by then, the investor can in principle ask to be repaid, which forces a negotiation. A SAFE has no maturity date.',
+              '**Discount.** Notes commonly carry a discount of 10% to 20%, according to CRV. SAFEs can carry a discount, a cap, or both.',
+              '**Ownership math.** The standard YC SAFE today is post-money: the investor’s ownership is the amount invested divided by the post-money valuation cap, fixed at signing. A note’s ownership is only an estimate until it converts, because interest and the cap math depend on the later round.',
+              '**Rank if the company fails or sells early.** As debt, a note ranks ahead of equity. Y Combinator describes the SAFE as junior to debt and on par with preferred stock.',
+              '**Paperwork.** A SAFE is one short standard document. A note is longer and often negotiated.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Illustrative math: the same 500,000 two ways',
+        blocks: [
+          'A startup has 5 million shares. An angel invests 500,000. Eighteen months later the company raises a Series A at a 10 million pre-money valuation, a price of 2.00 per share.',
+          {
+            type: 'callout',
+            title: 'As a convertible note',
+            text: 'The note carries 6% simple interest, a 20% discount and a 5 million cap. After 18 months it has grown to about 545,000. The discount price is 1.60 per share; the cap price is 5 million divided by 5 million shares, 1.00 per share. The note converts at the lower of the two, 1.00, into about 545,000 shares. Figures are illustrative.',
+          },
+          {
+            type: 'callout',
+            title: 'As a post-money SAFE',
+            text: 'The SAFE has a 5 million post-money cap and no discount. 500,000 divided by 5 million is 10%. The angel knows from day one that the SAFE converts into 10% of the company as it stands just before the Series A, before the new money dilutes everyone. Figures are illustrative.',
+          },
+          'The difference matters most when a company raises several rounds of SAFEs. Y Combinator’s example: five 100,000 SAFEs at a 5 million post-money cap sell 10% of the company in total, not 2%. Founders who track each SAFE separately can be surprised by how much they have sold.',
+        ],
+      },
+      {
+        heading: 'Which one, and when',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**SAFEs suit** quick, small, early checks where both sides want a standard document and no repayment date hanging over the company.',
+              '**Notes suit** investors who want the protection of debt and interest, and situations where a bridge loan between rounds is expected to convert soon.',
+              '**Either way, model the round.** Before signing, put every SAFE and note into the cap table and run the next priced round to see what each holder ends up with.',
+            ],
+          },
+          'Once a SAFE or note converts, the investor usually holds the same preferred stock as the new round, so the Series A terms, such as the liquidation preference, then apply to that money too.',
+        ],
+      },
+      {
+        heading: 'Questions to ask before signing either one',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'Is the cap pre-money or post-money, and does the investor understand which?',
+              'Is there a discount, a cap, or both, and does the investor get the better of the two at conversion?',
+              'For a note: what is the interest rate, when is the maturity date, and what happens if no priced round has closed by then?',
+              'What happens if the company is sold before a priced round? Most instruments give the investor a choice between getting the money back and converting.',
+              'Is there a side letter, for example a pro rata right in the next round or a most favored nation clause that matches better terms given to later investors?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Early rounds come together in messages: an angel on WhatsApp, a scout on X, a fund partner on LinkedIn. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Y Combinator, SAFE vs convertible note vs priced equity round',
+        href: 'https://www.ycombinator.com/safe/safe-vs-convertible-note',
+        accessed: '2026-12-06',
+      },
+      {
+        label: 'CRV, SAFE vs convertible note: a complete guide for early-stage founders (February 10, 2026)',
+        href: 'https://crv.com/content/safe-vs-convertible-note',
+        accessed: '2026-12-06',
+      },
+    ],
+  },
   // ── 2026-11-12 ───────────────────────────────────────────────────────────
   {
     slug: 'aircraft-broker-pre-owned-jet-sale-across-messaging-apps',
