@@ -5458,7 +5458,7 @@ export const daily = [
       {
         heading: 'Where Merger fits',
         blocks: [
-          'Draw questions travel fast and in every direction: the lender’s draw desk in Slack, the general contractor on WhatsApp, the inspector by text in another app. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached.',
+          'Draw questions travel fast and in every direction: the lender’s draw desk in Slack, the general contractor on WhatsApp, the inspector on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached.',
           WORTH_KNOWING,
         ],
       },
