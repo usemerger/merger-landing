@@ -5271,6 +5271,217 @@ export const daily = [
     ],
   },
 
+  // ── 2026-12-07 ───────────────────────────────────────────────────────────
+  {
+    slug: 'employee-tender-offer-walkthrough-how-startup-employees-sell-shares-before-an-ipo',
+    type: T.useCase,
+    audience: 'Founders, startup employees and secondaries investors',
+    title: 'A tender offer, step by step: how startup employees sell shares before an IPO',
+    description:
+      'An illustrative tender offer walkthrough: the buyer, board approval, the offer documents, the 20-business-day window, caps, pricing and settlement. With Carta data.',
+    dek: 'A late-stage company lets employees sell some of their shares, years before any IPO. Here is how one round of selling works, from the first investor conversation to cash in the account.',
+    published: '2026-12-07',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'What a tender offer is',
+        blocks: [
+          'Employees at a private startup usually hold stock or options they cannot easily sell. There is no public market, and most companies restrict transfers. A tender offer is one of the few organized ways out before an IPO or acquisition.',
+          'Carta describes a tender offer as a structured liquidity event that lets many holders, usually employees and early investors, sell shares at a set price, either back to the company or to an outside investor. When the company buys, it is a buyback. When an investor buys, it is a third-party tender, run with the company’s approval.',
+          'The walkthrough below is an illustrative composite. Names, firms and figures are invented. It is not legal, tax or investment advice, and every tender has its own documents.',
+        ],
+      },
+      {
+        heading: 'Month 0: an investor wants in',
+        blocks: [
+          'Harrow Labs is a Series D software company with about 300 employees. A growth fund that missed the last round asks the CFO, first on LinkedIn and then on a call, whether it could buy common stock from employees. The fund wants a bigger position. Many employees, some with the company for six years, want to turn part of their equity into cash.',
+          'The CFO brings it to the board. The board has to agree on three things before anything is announced: how much stock can be sold in total, at what price, and who may sell.',
+          {
+            type: 'callout',
+            title: 'Why the company runs it',
+            text: 'Letting employees sell one by one to whoever asks would scatter the cap table and could raise the company’s 409A valuation in unpredictable ways. One organized tender, on the company’s terms, keeps control in one place.',
+          },
+        ],
+      },
+      {
+        heading: 'Setting the price, the size and the caps',
+        blocks: [
+          '**Price.** Carta notes tenders are often priced in line with the last primary round or at a discount, because employees sell common stock while the last round’s investors bought preferred stock with more rights. In Carta’s data for the first half of 2025, the median tender was priced at no discount to the last round, while a quarter of tenders were at a discount of 15% or more.',
+          '**Size.** In the same Carta data, the median tender at Series C or later companies was 27.6 million dollars, and at Series B or earlier 5 million dollars. Harrow sets its tender at 30 million.',
+          '**Caps.** Most companies limit how much each person can sell. Carta’s data shows a median cap of 25% of an employee’s shares in company buybacks and 20% in third-party tenders. Harrow chooses 20%, so an engineer holding 40,000 vested shares can sell up to 8,000.',
+          '**Eligibility.** The company also decides who qualifies: current employees only, or former employees and early investors too, and whether shares from recently exercised options count. Carta gives the example of requiring shares to have been held for at least six months after exercise.',
+        ],
+      },
+      {
+        heading: 'The offer opens: 20 business days',
+        blocks: [
+          'Counsel and the buyer prepare the offer documents, including an Offer to Purchase that explains the price, the process, the risks and a summary of the tax consequences, along with financial information about the company.',
+          'Under SEC rules, a tender offer must stay open for at least 20 business days. That window gives every eligible holder time to read the documents, ask questions, talk to an advisor and decide. Harrow holds two internal Q and A sessions and posts a written FAQ so every employee gets the same answers.',
+          'Lena, a senior engineer, has vested options and some shares she exercised two years ago. She has three choices: sell nothing, sell up to her cap, or sell part of it. She talks to a tax advisor first, because how each block of stock is taxed depends on what kind it is and how long she has held it.',
+        ],
+      },
+      {
+        heading: 'The tax questions every seller should ask',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Is the tender treated as compensation?** Carta notes that when a tender is compensatory, any amount above the company’s fair market value, its 409A price, can be taxed as ordinary income and withheld.',
+              '**Am I selling shares I already own, or exercising and selling in one step?** Exercising and selling at once can mean ordinary income on the spread and can give up favorable treatment for incentive stock options.',
+              '**How long have I held them?** For shares already owned, holding periods decide whether a gain is taxed at long-term or short-term rates.',
+            ],
+          },
+          'These rules depend on the person, the type of equity and the country. The company’s documents summarize them, but each seller should get their own advice.',
+        ],
+      },
+      {
+        heading: 'How many people sell',
+        blocks: [
+          'Not everyone sells, and many who sell do not sell their full cap. Carta’s data puts median participation at 56% of eligible holders across stages in the first half of 2025, up from about 37% in early 2021. At Series C and later, the median tender was fully subscribed.',
+          'If more shares are offered than the buyer agreed to purchase, the documents say how the excess is handled, usually a pro rata cut so each seller sells a proportional amount. Harrow’s tender is slightly oversubscribed, so each seller’s accepted amount is scaled down a little.',
+        ],
+      },
+      {
+        heading: 'Settlement',
+        blocks: [
+          'When the window closes, the company confirms the final numbers, the buyer wires the purchase money, any withholding is taken out and sellers receive their proceeds. The cap table is updated: the fund now owns common stock, and the employees who sold own less.',
+          'Lena sells 8,000 shares, scaled back slightly for the oversubscription. She keeps most of her equity and pays off a loan. The fund gets the position it wanted. The board has one clean record of who sold, at what price and when.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Tenders start in conversations: a fund partner on LinkedIn, a board member on WhatsApp, a secondaries broker on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, A founder’s guide to the tender offer (December 15, 2023)',
+        href: 'https://carta.com/learn/equity/liquidity-events/tender-offer/',
+        accessed: '2026-12-07',
+      },
+      {
+        label: 'Carta, Tender offers are helping fill the gap left by venture capital’s IPO lull (H1 2025 data)',
+        href: 'https://carta.com/data/tender-offers-q2-2025',
+        accessed: '2026-12-07',
+      },
+    ],
+  },
+  {
+    slug: 'how-a-construction-loan-draw-works',
+    type: T.guide,
+    audience: 'Real estate developers, builders and lenders',
+    title: 'How a construction loan draw works, from budget to funded draw',
+    description:
+      'A construction loan is paid out in draws, not all at once. The budget, the draw request, the inspection, lien waivers, retainage and interest, explained step by step.',
+    dek: 'A construction lender commits the full loan at closing and then pays it out piece by piece, only after it sees the work. Here is what happens between “the framing is done” and money in the account.',
+    published: '2026-12-07',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Why construction loans pay out in pieces',
+        blocks: [
+          'A mortgage on a finished building funds the whole amount at closing. A construction loan cannot, because on day one there is nothing to lend against but land and plans. So the lender commits a total amount and releases it in **draws** as the work is completed and verified.',
+          'This protects both sides. The lender only advances money against work that exists. The borrower, according to Built, pays interest only on what has been disbursed, not on the full commitment. Built says construction loan terms typically run 12 to 18 months.',
+          'This is a general explainer. Every lender has its own process and documents, and this is not legal or financial advice.',
+        ],
+      },
+      {
+        heading: 'Step 1: the approved budget',
+        blocks: [
+          'Before the first draw, the lender reviews and approves the construction budget, broken into line items: site work, foundation, framing, roofing, mechanical, finishes and so on. Every later draw is measured against this budget.',
+          'Lima One, a lender to investors and builders, describes its analysts reviewing the construction or rehab budget up front, and each draw request then marking which budget line items are complete.',
+          {
+            type: 'callout',
+            title: 'The budget is the contract with the lender',
+            text: 'If a line item runs over, the money usually has to come from savings elsewhere, a contingency line or the borrower’s own pocket. Moving money between lines often needs the lender’s approval.',
+          },
+        ],
+      },
+      {
+        heading: 'Step 2: the draw request',
+        blocks: [
+          'When a stage of work is done, the borrower or general contractor submits a draw request. On commercial projects Built describes the package as a completed AIA G702 and G703, the industry forms for the application for payment and the schedule of values, together with updated budget documents and lien waivers.',
+          'The request says, line by line, how much of each item is complete and how much money is being asked for.',
+        ],
+      },
+      {
+        heading: 'Step 3: the inspection',
+        blocks: [
+          'The lender checks the request against the approved budget and orders a site inspection. In Built’s description, the inspector visits and reports the percentage of work completed. If the inspector finds less done than claimed, the draw is cut to match.',
+          'Some lenders use faster methods for smaller projects. Lima One says its FastTrack process can verify work and fund a draw in as little as one business day.',
+        ],
+      },
+      {
+        heading: 'Step 4: lien waivers and retainage',
+        blocks: [
+          'Before releasing money, the lender wants proof that the people who did the work have been paid, so that no unpaid subcontractor can put a lien on the property. That proof is the **lien waiver**, collected from the contractor and often from subcontractors and suppliers too.',
+          'Most construction contracts also hold back **retainage**, a share of each payment kept until the job is finished. Built puts retainage usually at 5% to 10%, and notes many contracts step it down, often from 10% to 5% once the project passes 50% complete. Retainage is commonly released at substantial completion, after the punch list, final inspections and final lien waivers.',
+          'Illustrative math: a framing draw of 200,000 with 10% retainage funds 180,000 now. The other 20,000 stays in the undisbursed loan balance until the end of the job. Figures are illustrative.',
+          'State law can cap how much may be withheld, and the rules differ from state to state.',
+        ],
+      },
+      {
+        heading: 'Step 5: funding',
+        blocks: [
+          'Once the package is reviewed, the inspection matches and the waivers are in, the lender approves or adjusts the amount and releases the funds. Built gives an industry baseline of 5 to 15 or more business days from draw submission to funding.',
+          'Then the cycle repeats at the next milestone until the building is complete. Lima One describes the process continuing until the project is finished.',
+        ],
+      },
+      {
+        heading: 'How interest works during construction',
+        blocks: [
+          'Interest is usually charged only on the money drawn so far, so the interest bill starts small and grows as the loan is drawn. Lima One calls this non-Dutch interest. A Dutch interest loan, by contrast, charges interest on the full commitment from day one, which is why the term is worth checking on any term sheet.',
+          'Because a building under construction earns no rent, many construction budgets include an **interest reserve**, a line item set aside to pay the loan’s own interest during the build. Whether a reserve is required, and how big it is, depends on the lender and the project.',
+        ],
+      },
+      {
+        heading: 'Questions to ask a construction lender',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'How long from draw request to funding, and how many draws per month are allowed?',
+              'Who does the inspections, and who pays for them?',
+              'What documents does each draw need: forms, invoices, lien waivers, photos?',
+              'Is interest charged on drawn funds only, or on the full commitment?',
+              'How much retainage is held, and when is it released?',
+              'Can money move between budget lines, and who must approve it?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Draw questions travel fast and in every direction: the lender’s draw desk in Slack, the general contractor on WhatsApp, the inspector on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Built, What is retainage in construction? How it works, state laws and release rules (October 13, 2026)',
+        href: 'https://getbuilt.com/blog/what-is-retainage-in-construction/',
+        accessed: '2026-12-07',
+      },
+      {
+        label: 'Built, What to know about construction loans: a primer for lenders (June 4, 2026)',
+        href: 'https://getbuilt.com/blog/what-to-know-about-construction-loans-a-primer-for-lenders/',
+        accessed: '2026-12-07',
+      },
+      {
+        label: 'Lima One Capital, The construction draw process explained',
+        href: 'https://www.limaone.com/construction-draw-process-explained/',
+        accessed: '2026-12-07',
+      },
+    ],
+  },
+
   // ── 2026-11-06 ───────────────────────────────────────────────────────────
   {
     slug: 'co-brokers-splitting-one-business-sale-across-messaging-apps',
