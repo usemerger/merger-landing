@@ -5481,6 +5481,217 @@ export const daily = [
       },
     ],
   },
+
+  // ── 2026-12-08 ───────────────────────────────────────────────────────────
+  {
+    slug: 'letter-of-intent-terms-explained-what-a-business-purchase-loi-covers',
+    type: T.list,
+    audience: 'Business buyers, sellers, brokers and search funders',
+    title: 'Letter of intent terms explained: what a business purchase LOI covers',
+    description:
+      'The terms in a typical LOI to buy a business, from price and structure to working capital, exclusivity and the few clauses that bind on signing. Plain language.',
+    dek: 'An LOI is usually two to five pages and mostly non-binding. It still sets the shape of everything that follows. Here is what each section does.',
+    published: '2026-12-08',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What an LOI is for',
+        blocks: [
+          'A letter of intent, sometimes called a term sheet or an indication of terms, is the document a buyer and seller sign once they agree on the main points of a sale. It comes after the first calls and the seller’s financials, and before the buyer spends serious money on lawyers, accountants and a lender.',
+          'Most of it does not bind anyone. Varnum’s guide notes that either party can usually walk away at any point before the definitive purchase agreement is signed. But the LOI is where the price, the structure and the timetable get written down for the first time, and those points rarely get better for the side that left them vague.',
+          'This is a plain-language list of the terms most LOIs cover. Every deal is different, rules vary by state and country, and this is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'The terms, one by one',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Price, and what it buys.** The headline number, plus what it assumes. FE International points out that a price only means something next to its definition: is it an enterprise value on a cash-free, debt-free basis, and which items count as debt?',
+              '**Consideration mix.** How the price is paid: cash at closing, a seller note paid over time, an earnout tied to future results, or rollover equity the seller keeps in the new company. Two offers with the same headline price can be worth very different amounts to the seller.',
+              '**Structure.** Whether the buyer buys the company’s assets or its shares. The choice changes which liabilities move with the business and how each side is taxed, so it is worth settling here, not later.',
+              '**Working capital target.** Many LOIs name a normal level of working capital, often called the peg, that the business should be delivered with. If it comes in below the peg at closing, the price usually goes down; above, it goes up. A target written as a number, or a clear method, avoids a fight months later.',
+              '**Debt-like items.** Things the buyer may want treated as debt and taken off the price: deferred revenue, unpaid bonuses, customer deposits, accrued taxes. FE International lists these as one of the terms sellers most often overlook.',
+              '**Exclusivity.** The seller agrees to stop talking to other buyers for a set period. Varnum puts the typical range at 30 to 90 days. FE International’s review of 25 LOIs and term sheets filed with the SEC in 2026 found a median of 63 days, with 60 days the most common, and suggests a fixed end date counted from signature with no automatic extension.',
+              '**Due diligence.** What the buyer will review, roughly how long it will take, and sometimes who pays for the quality of earnings report.',
+              '**Financing.** Whether the buyer needs a loan to close and, if so, what kind. A deal that depends on a bank or SBA-backed loan carries a different risk for the seller than an all-equity buyer.',
+              '**Escrow and indemnity.** How much of the price may be held back after closing to cover broken promises in the purchase agreement, and for how long.',
+              '**Closing conditions and timing.** Third-party consents, landlord approvals, licenses, and a target closing date.',
+              '**The seller’s role after closing.** A transition period, an employment or consulting agreement, a non-compete. These shape the seller’s life for years, so they belong in the LOI in outline.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'The clauses that do bind',
+        blocks: [
+          'Most LOIs say plainly that the business terms are not binding. A few clauses are written to bind on signature, because they only work if they do. Both FE International and Varnum list them in similar terms:',
+          {
+            type: 'list',
+            items: [
+              '**Exclusivity, or the no-shop.** The seller’s promise not to solicit or negotiate with other buyers during the exclusivity period.',
+              '**Confidentiality.** Often by reference to the NDA already signed.',
+              '**Expenses.** Usually each side pays its own costs, whatever happens.',
+              '**Governing law.** Which state’s or country’s law applies to the binding parts.',
+              '**The non-binding statement itself.** The paragraph that says which terms bind and which do not.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Why the split matters',
+            text: 'A seller who signs an LOI gives up leverage on day one, through exclusivity, while the buyer’s price stays non-binding. That is normal, but it is the reason sellers and their advisors push for the important economics, such as the working capital target and the consideration mix, to be written into the LOI rather than left for the purchase agreement.',
+          },
+        ],
+      },
+      {
+        heading: 'Illustrative example: two LOIs at the same price',
+        blocks: [
+          'A seller receives two LOIs for her distribution business, both at 8 million.',
+          'The first offers 7 million in cash at closing and a 1 million seller note over four years, with a working capital target stated as an amount and 60 days of exclusivity.',
+          'The second offers 5.5 million at closing, a 1.5 million earnout tied to revenue growth over three years, a 1 million seller note, a working capital target to be agreed later and 120 days of exclusivity.',
+          'On paper the price is equal. In practice, the first puts far more cash in the seller’s hands on day one, leaves less to future performance, and ties up the business for half as long. Figures are illustrative.',
+        ],
+      },
+      {
+        heading: 'Questions to ask before signing',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'Is the price on a cash-free, debt-free basis, and which items count as debt?',
+              'How much arrives at closing, and how much depends on a note, an earnout or rollover equity?',
+              'Is the working capital target a number, a method or a blank?',
+              'How long is exclusivity, when exactly does it end, and can it extend itself?',
+              'Does the deal depend on a loan, and has the lender seen the numbers?',
+              'Which paragraphs bind on signing?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'The terms of an LOI are usually negotiated in messages long before they reach a document: a counter on WhatsApp, a question about the peg on LinkedIn, an exclusivity date agreed on a call and confirmed on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and add to the Deal Desk, with the messages attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'FE International, The letter of intent: 12 terms sellers should check before signing',
+        href: 'https://www.feinternational.com/blog/the-letter-of-intent-12-terms-sellers-should-check-before-signing',
+        accessed: '2026-12-08',
+      },
+      {
+        label: 'Varnum LLP via The National Law Review, M&A letters of intent: top tips for successful deals (September 17, 2025)',
+        href: 'https://natlawreview.com/article/ma-letters-intent-top-tips-successful-deals',
+        accessed: '2026-12-08',
+      },
+    ],
+  },
+  {
+    slug: 'yield-maintenance-vs-defeasance-how-prepaying-a-commercial-mortgage-works',
+    type: T.comparison,
+    audience: 'Commercial real estate owners, buyers and brokers',
+    title: 'Yield maintenance vs defeasance: how prepaying a commercial mortgage works',
+    description:
+      'Selling or refinancing a building with a fixed-rate loan? How yield maintenance, defeasance and step-down prepayment work, which loans use which, and illustrative math.',
+    dek: 'A fixed-rate commercial loan is a promise to pay interest for years. Paying it off early means compensating the lender for that promise. There are three common ways to do it.',
+    published: '2026-12-08',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Why prepayment costs money',
+        blocks: [
+          'A lender that makes a ten-year fixed-rate loan on a building, or the investors who buy that loan, are counting on a stream of interest payments for ten years. If the owner sells or refinances in year four, that stream stops early. If rates have fallen in the meantime, the lender can only reinvest the money at a lower rate.',
+          'So most fixed-rate commercial mortgages say what it costs to leave early. The three structures you will see most often are yield maintenance, defeasance and a step-down schedule. Which one a loan uses matters a great deal when a building is sold, because the cost can decide whether a buyer assumes the loan or the seller pays it off.',
+          'This is a plain-language comparison. Loan documents differ, and this is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Yield maintenance',
+        blocks: [
+          'Under yield maintenance, the borrower pays off the loan and adds a lump-sum premium meant to leave the lender as well off as if the loan had run to term.',
+          'The premium is based on the gap between the loan’s rate and the current yield on a Treasury of similar remaining term, applied to the payments still to come and discounted to today. The SmartAsset explainer published on Nasdaq gives the simplified form: the present value of the remaining payments times the loan rate minus the Treasury yield.',
+          'Two consequences follow. When Treasury yields are well below the loan’s rate, the premium is large. When they are close to or above it, the premium shrinks, and many loans then charge a minimum, commonly 1% of the outstanding balance according to CLS CRE.',
+          'CLS CRE notes that yield maintenance is common on agency multifamily loans and some life company loans. Once the payment is made, the lien on the property is released and the loan is gone.',
+        ],
+      },
+      {
+        heading: 'Defeasance',
+        blocks: [
+          'Defeasance does not pay the loan off. It replaces the collateral.',
+          'The borrower buys a portfolio of Treasury or similar government securities whose payments match the loan’s remaining payments, date by date. That portfolio becomes the lender’s collateral, the building is released from the mortgage, and a successor entity takes over the loan and keeps paying it from the securities until maturity.',
+          'According to CLS CRE, defeasance is the standard on CMBS loans, the loans pooled and sold to bond investors, because those investors expect their scheduled payments to continue. The process often takes 30 to 45 days and involves a defeasance consultant, a securities intermediary and legal work, with consultant fees CLS CRE puts in the tens of thousands of dollars.',
+          'The cost moves with rates in the same direction as yield maintenance: when Treasury yields are below the loan rate, buying enough securities costs more than the loan balance. When Treasury yields are above the loan rate, the securities can cost less than the balance, and CLS CRE notes that most CMBS documents have no contractual floor, so the borrower can come out ahead.',
+        ],
+      },
+      {
+        heading: 'Step-down prepayment',
+        blocks: [
+          'The simplest of the three is a fixed schedule of percentages that falls over time. A common pattern is 5-4-3-2-1: 5% of the balance if the loan is repaid in year one, 4% in year two, and so on, with no penalty after year five.',
+          'A step-down does not depend on where rates are, so the cost is known on the day the loan closes. CLS CRE says it appears on select agency and portfolio loans rather than on CMBS.',
+        ],
+      },
+      {
+        heading: 'Side by side, with illustrative math',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**What happens to the loan.** Yield maintenance and step-down: repaid and gone. Defeasance: stays in place, backed by securities instead of the building.',
+              '**What sets the cost.** Yield maintenance and defeasance: the gap between the loan rate and Treasury yields, and the time left. Step-down: a fixed percentage by year.',
+              '**When rates have fallen.** Yield maintenance and defeasance are both expensive. Step-down costs what the schedule says.',
+              '**When rates have risen.** Yield maintenance often falls to its minimum. Defeasance can cost less than the balance. Step-down still costs what the schedule says.',
+              '**Time and fees.** Yield maintenance and step-down are a payoff calculation. Defeasance is a transaction with outside parties and its own fees.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Illustrative: a 10 million loan in year three',
+            text: 'Under a 5-4-3-2-1 step-down, paying off in year three costs 3%, or 300,000. Under yield maintenance with Treasury yields well below the loan rate, the premium could be several times that; if yields are above the loan rate, it may fall to a 1% floor, 100,000. Under defeasance in the same high-rate case, the securities portfolio could cost less than 10 million before fees. Figures are illustrative.',
+          },
+        ],
+      },
+      {
+        heading: 'Questions to ask before you sell or refinance',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'Which prepayment structure does the loan use, and is there a lockout period when it cannot be prepaid at all?',
+              'Is there a minimum premium, and is there an open period near maturity with no penalty?',
+              'Can a buyer assume the loan instead, and what does the servicer charge to approve that?',
+              'For defeasance: who chooses the consultant and the successor borrower, and how long will the process take?',
+              'Have you had the servicer or a consultant run the actual number for your closing date?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Prepayment questions tend to surface in messages between a broker, a buyer, the owner and the lender, often in different apps on the same afternoon. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'CLS CRE, Yield maintenance vs defeasance: the two dominant CRE permanent loan prepayment structures',
+        href: 'https://clscre.com/comparisons/yield-maintenance-vs-defeasance-prepayment.html',
+        accessed: '2026-12-08',
+      },
+      {
+        label: 'SmartAsset via Nasdaq, Differences of yield maintenance vs defeasance (December 13, 2024)',
+        href: 'https://www.nasdaq.com/articles/differences-yield-maintenance-vs-defeasance',
+        accessed: '2026-12-08',
+      },
+    ],
+  },
   // ── 2026-11-07 ───────────────────────────────────────────────────────────
   {
     slug: 'proof-of-funds-in-chat-what-to-ask-a-buyer-for',
