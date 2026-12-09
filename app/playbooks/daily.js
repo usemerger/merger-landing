@@ -5692,6 +5692,259 @@ export const daily = [
       },
     ],
   },
+
+  // ── 2026-12-09 ───────────────────────────────────────────────────────────
+  {
+    slug: 'dividend-recap-walkthrough-how-a-private-equity-owner-takes-cash-out-without-selling',
+    type: T.useCase,
+    audience: 'Private equity, lenders and company owners',
+    title: 'A dividend recap, step by step: how a private equity owner takes cash out without selling',
+    description:
+      'An illustrative dividend recapitalization walkthrough: debt capacity, the new loan, covenants, the solvency check, the payout and the risks. With sources.',
+    dek: 'Four years after a buyout, the company has paid down its debt and grown its earnings. The fund wants to return money to its investors, but not sell yet. Here is how one recap works.',
+    published: '2026-12-09',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'What a dividend recap is',
+        blocks: [
+          'In a dividend recapitalization, a company takes on new debt and uses it to pay a large, one-time dividend to its shareholders. Carta describes it as a form of leveraged recapitalization. Wall Street Prep frames it as a way for private equity firms to get money back from a buyout before they sell the company.',
+          'Nothing changes hands. The fund still owns the company. The company simply owes more, and the owners have been paid part of their investment back early.',
+          'The walkthrough below is an illustrative composite. Names, firms and figures are invented. It is not legal, tax or investment advice, and every deal has its own documents.',
+        ],
+      },
+      {
+        heading: 'Year four: the question',
+        blocks: [
+          'Northgate Partners bought Cedar Valve, a maker of industrial valves, four years ago. The buyout was financed with a bank loan and the fund’s own equity. Since then Cedar Valve has paid down a large share of that loan and its earnings have grown.',
+          'Northgate’s investors, the limited partners, want distributions. A sale is possible, but the deal team believes the company will be worth more in two or three years. A partner raises the alternative on a call with the CFO: borrow against the company’s improved earnings and pay a dividend now.',
+          {
+            type: 'callout',
+            title: 'Why the timing matters',
+            text: 'Wall Street Prep notes that recaps usually come after the portfolio company has paid down a substantial portion of its original buyout debt. Debt paid down plus higher earnings is what creates room to borrow again.',
+          },
+        ],
+      },
+      {
+        heading: 'Step 1: how much can the company borrow?',
+        blocks: [
+          'The deal team and the fund’s CFO start with debt capacity. Carta describes this as modeling how much the company can carry, often measured against EBITDA, and then modeling what the recap would do to the fund’s returns, its IRR and its multiple on invested capital.',
+          'Illustrative math: Cedar Valve now earns 20 million in EBITDA and owes 40 million, or 2 times EBITDA. Lenders indicate they would lend up to about 4 times, or 80 million. Refinancing the existing 40 million and adding 40 million more would leave room, after fees, for a dividend of roughly 38 million. Figures are illustrative.',
+          'The team also checks the existing loan documents. Wall Street Prep notes a recap has to be done without breaching existing debt covenants, which often means refinancing the old loan rather than borrowing on top of it.',
+        ],
+      },
+      {
+        heading: 'Step 2: the new loan',
+        blocks: [
+          'Cedar Valve’s CFO runs a process with lenders. Carta lists banks, private credit funds and investment banks as the usual counterparties. Term sheets arrive with different prices, amortization and covenants.',
+          'The covenants matter as much as the rate. Carta gives examples: a maximum net debt to EBITDA ratio, or a fixed-charge coverage ratio. If earnings fall and the company breaches one, that can be a technical default even if every payment has been made.',
+          'Northgate picks a lender that offers a little more room on the leverage covenant in exchange for a slightly higher spread. The new loan pays off the old one in full.',
+        ],
+      },
+      {
+        heading: 'Step 3: the solvency check',
+        blocks: [
+          'A dividend that leaves a company unable to pay its debts can be challenged later. Carta flags the risk of a fraudulent conveyance claim if the company turns out to have been insolvent after the payout, and suggests getting a third-party solvency opinion before paying the dividend.',
+          'Cedar Valve’s board hires a valuation firm, which tests whether the company’s assets exceed its debts after the recap, whether it can pay its debts as they come due, and whether it is left with enough capital to run the business. The opinion comes back clean, and the board approves the dividend.',
+        ],
+      },
+      {
+        heading: 'Step 4: the payout',
+        blocks: [
+          'At closing, the new loan funds, the old loan is repaid and the dividend is paid to Cedar Valve’s shareholders. Carta describes the proceeds flowing to the fund and on to its limited partners under the fund’s distribution waterfall.',
+          'Northgate’s investors receive cash four years in, while the fund keeps full ownership of the company. Wall Street Prep notes this earlier return can lift a fund’s IRR, because money returned sooner counts for more in that measure.',
+          'Recaps are not rare. Carta cites data that over 40% of newly issued loans in the first quarter of 2024 included a dividend recap component.',
+        ],
+      },
+      {
+        heading: 'Step 5: living with more debt',
+        blocks: [
+          'Cedar Valve now owes twice what it did a month ago. Its interest bill is higher, and its covenants are tighter. Carta notes recaps typically have a negative effect on a company’s credit rating.',
+          'This is the core criticism. Wikipedia’s summary of the debate puts it plainly: the extra debt makes a company more vulnerable to recessions and unexpected business problems. Carta cites research finding recaps raised the likelihood of bankruptcy over the following years. Wall Street Prep adds that a recap that goes wrong can also hurt the sponsor’s reputation with future investors.',
+          'For Cedar Valve, the plan holds: earnings keep growing, the new loan is paid down on schedule, and Northgate sells the company three years later.',
+        ],
+      },
+      {
+        heading: 'Questions each side asks',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**The fund:** how much does the recap add to IRR, and how much risk does it add to the eventual sale?',
+              '**The lender:** what leverage and coverage covenants keep enough cushion if earnings dip?',
+              '**The board:** does an independent solvency opinion support the dividend?',
+              '**Management:** what does the higher interest bill mean for hiring, capital spending and bonuses?',
+              '**Minority holders:** do they receive the dividend pro rata, and do their agreements give them a say?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Recaps run on conversations across many parties: the deal team in Slack, lenders on WhatsApp and LinkedIn, the valuation firm on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, The dividend recapitalization process for fund managers',
+        href: 'https://carta.com/learn/private-funds/management/dividend-recapitalization/',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'Wall Street Prep, Dividend recap',
+        href: 'https://www.wallstreetprep.com/knowledge/dividend-recap/',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'Wikipedia, Dividend recapitalization',
+        href: 'https://en.wikipedia.org/wiki/Dividend_recapitalization',
+        accessed: '2026-12-09',
+      },
+    ],
+  },
+  {
+    slug: 'how-selling-a-company-to-an-esop-works',
+    type: T.guide,
+    audience: 'Business owners, advisors and lenders',
+    title: 'How selling a company to an ESOP works, from feasibility study to closing',
+    description:
+      'Selling to an employee stock ownership plan, explained: feasibility, the trustee, the fair market value cap, seller notes, timing, costs, Section 1042 and repurchase.',
+    dek: 'An owner who wants to sell to the people who built the business can sell to an ESOP, a trust that buys the shares for the employees. Here is how that sale works, step by step.',
+    published: '2026-12-09',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What an ESOP sale is',
+        blocks: [
+          'An employee stock ownership plan, or ESOP, is a retirement plan that owns company stock on behalf of employees. In an ESOP sale, the owner sells some or all of the company’s shares to a trust set up for that plan. Employees usually pay nothing themselves. Shares are allocated to their accounts over time.',
+          'It is a real sale with a real price, but the buyer is unusual: a trust run by a fiduciary who must act for the employees, financed largely by the company itself.',
+          'This is a general explainer of US practice. ESOP rules are detailed and the tax treatment depends on the company and the seller. It is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Step 1: feasibility',
+        blocks: [
+          'The NCEO, a nonprofit that tracks employee ownership, describes the path as pre-feasibility, feasibility, design and then the transaction. The feasibility study answers the basic questions: roughly what the company is worth, how much debt it can carry, whether cash flow can repay that debt and still fund the business, and whether a C or S corporation structure fits.',
+          'CBIZ calls this the go or no-go moment. Many companies stop here, because the numbers show the ESOP cannot pay the price the owner needs.',
+        ],
+      },
+      {
+        heading: 'Step 2: the trustee and the appraisal',
+        blocks: [
+          'The company sets up the ESOP trust and appoints a trustee. CBIZ describes the trustee as the ESOP’s independent fiduciary, hired by the company. Chase notes the trustee must act for the exclusive benefit of the participants under ERISA, the federal law that governs retirement plans.',
+          'The trustee hires its own appraisal firm. This is the key difference from a normal sale: the ESOP is not allowed to pay more than fair market value. Chase notes the IRS and the Department of Labor require it, and an independent appraiser’s opinion that the ESOP is not overpaying is part of every deal.',
+          {
+            type: 'callout',
+            title: 'Why there is no bidding war',
+            text: 'The NCEO points out that an ESOP price is capped at appraised fair market value, based on what a willing financial buyer would pay. A strategic buyer may pay a premium for synergies. An ESOP cannot.',
+          },
+        ],
+      },
+      {
+        heading: 'Step 3: negotiation and financing',
+        blocks: [
+          'The seller’s advisor and the trustee negotiate the price and terms within the appraised range. Then the money has to come from somewhere, because the trust has none of its own.',
+          'PCE notes most ESOPs use a mix of bank financing and seller notes. A bank lends to the company, which lends to the trust. The owner takes the rest of the price as a **seller note**, paid over time. The NCEO notes the seller note usually carries an interest rate above senior debt levels, and sellers may also receive warrants, which let them share in the company’s growth after the sale.',
+          'The company then makes tax-deductible contributions to the ESOP each year, and the ESOP uses them to repay the loans.',
+          'Illustrative math: a company appraised at 20 million sells 100% to its ESOP. A bank lends 12 million and the owner takes an 8 million seller note. The owner receives 12 million at closing and the rest over the following years, with interest. Figures are illustrative.',
+        ],
+      },
+      {
+        heading: 'Step 4: closing and employee shares',
+        blocks: [
+          'At closing, the trust buys the shares and the company announces the ESOP to employees. Chase describes how, as the loan is repaid, shares held by the ESOP are released and allocated to employee accounts, usually in proportion to pay.',
+          'Employees vest in their accounts over time, on either a cliff schedule or a graded one. BizBuySell notes unvested shares are typically forfeited when someone leaves early.',
+          'Timelines vary by source. The NCEO puts a typical ESOP sale at four to six months once the owner has decided, and CBIZ at five to seven months. The NCEO compares that with a median of about 10 months from formal offer to sale in a conventional deal.',
+        ],
+      },
+      {
+        heading: 'What it costs',
+        blocks: [
+          'The NCEO estimates overall ESOP transaction costs typically run 2% to 4% of the transaction price, with separate fees for the feasibility study, legal work, the valuation and the trustee. Chase puts costs at about 1.5% to 2.5% for larger deals. The NCEO contrasts this with broker fees on conventional sales of generally 4% to 9% of the price.',
+        ],
+      },
+      {
+        heading: 'Tax points owners ask about',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Section 1042.** The NCEO notes that if the company is a C corporation at the time of sale and the ESOP buys at least 30% of the shares, the seller may be able to defer capital gains tax by reinvesting in stocks and bonds of US operating companies.',
+              '**S corporations.** Chase notes an ESOP can own an S corporation, and a company wholly owned by an ESOP pays no federal income tax on its corporate income, subject to additional rules and limits.',
+              '**Deduction limits.** Chase notes contributions are generally deductible up to 25% of covered payroll, with different rules for loan interest in C and S corporations.',
+            ],
+          },
+          'Every point here has conditions. Owners work through them with their own tax advisor during the feasibility study.',
+        ],
+      },
+      {
+        heading: 'Partial sales and the repurchase obligation',
+        blocks: [
+          'An owner does not have to sell everything. The NCEO notes an ESOP can buy any percentage from any number of sellers, while most outside buyers want the whole company. Some owners sell 30% or more first and the rest later.',
+          'The long-term cost to plan for is the **repurchase obligation**. When employees leave or retire, a private ESOP company must buy back the shares distributed to them at appraised value. Chase notes payments can be spread over up to five years, and that this liability grows over time and has to be planned for.',
+        ],
+      },
+      {
+        heading: 'Questions to ask before choosing an ESOP',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'What does the feasibility study say the company can borrow and still run well?',
+              'How much of the price comes at closing, and how much as a seller note?',
+              'Is the company a C or S corporation, and does Section 1042 apply?',
+              'Who will serve as trustee, and who are the appraiser and counsel?',
+              'How will the company fund repurchases as employees retire?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'An ESOP sale involves the owner, the advisor, the trustee, the bank and counsel, and the conversations rarely stay in one app. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'NCEO, Start here: ESOP transactions',
+        href: 'https://nceo.org/article/start-here-esop-transactions',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'NCEO, Selling to an ESOP versus a conventional sale',
+        href: 'https://www.nceo.org/what-is-employee-ownership/selling-to-an-esop-versus-conventional-sale',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'Chase, ESOP FAQ',
+        href: 'https://www.chase.com/snippets/commercial-bank/modular/esop-faq',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'CBIZ, ESOPs explained: a practical guide for business leaders (November 7, 2025)',
+        href: 'https://www.cbiz.com/insights/article/esops-explained-a-practical-guide-for-business-leaders',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'PCE Companies, The ESOP transaction process (updated February 3, 2026)',
+        href: 'https://pcecompanies.com/resources/esop-transaction-process',
+        accessed: '2026-12-09',
+      },
+      {
+        label: 'BizBuySell, What is an ESOP?',
+        href: 'https://www.bizbuysell.com/learning-center/article/what-is-an-esop/',
+        accessed: '2026-12-09',
+      },
+    ],
+  },
   // ── 2026-11-07 ───────────────────────────────────────────────────────────
   {
     slug: 'proof-of-funds-in-chat-what-to-ask-a-buyer-for',
