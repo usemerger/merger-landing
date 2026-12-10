@@ -5945,6 +5945,240 @@ export const daily = [
       },
     ],
   },
+  {
+    slug: 'limited-partnership-agreement-terms-explained-what-a-fund-investor-signs',
+    type: T.list,
+    audience: 'Fund investors, emerging managers and their advisors',
+    title: 'Limited partnership agreement terms explained: what a private fund investor signs',
+    description:
+      'The LPA of a private equity or venture fund, explained term by term: capital calls, fund term, management fee, preferred return, carry, waterfall, clawback and key person.',
+    dek: 'Every private fund runs on one long document, the limited partnership agreement. Investors who skim it tend to learn what it says the hard way. Here are the terms that decide how the money moves.',
+    published: '2026-12-10',
+    readMinutes: 8,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What the LPA is',
+        blocks: [
+          'Most private equity, venture and real estate funds are set up as limited partnerships. The manager, the general partner or GP, runs the fund. The investors, the limited partners or LPs, commit money and have limited say in day-to-day decisions. The limited partnership agreement, or LPA, is the contract between them.',
+          'It sets how much each investor puts in and when, what the manager is paid, how profits are split, and what investors can do if things go wrong. ILPA, the trade body for institutional fund investors, publishes a model LPA so that investors have a standard to compare drafts against.',
+          'This is a plain-language guide to the terms you will see most often. Every fund negotiates its own, and this is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'The money in',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Commitment.** An investor promises a total amount, but does not wire it on day one. The fund draws it down over time.',
+              '**Capital calls.** When the manager needs money for a deal or for fees, it sends a call notice and investors pay their share within the stated window. Umbrex notes that the remedies for an investor who does not pay can include interest, dilution or a forced transfer of the investor’s interest, depending on the agreement and the law.',
+              '**Fund term.** The life of the fund. V7 Labs describes it as typically ten years, sometimes longer, usually with extensions that need some form of approval.',
+              '**Investment period.** The first few years, when the manager may make new investments. Five years is a common example (Umbrex uses it in its illustration). After that, the fund mainly manages and sells what it owns.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What the manager is paid',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Management fee.** An annual fee for running the fund, paid whatever the results. V7 Labs, citing Preqin, puts the market standard during the investment period at 1.5% to 2.0% of committed capital a year, stepping down afterwards to 1.0% to 1.5% of invested capital, the money actually still at work.',
+              '**Fee offsets.** Managers sometimes earn other fees, for example from portfolio companies. An offset credits part of those fees against the management fee. V7 Labs notes that ILPA asks for a 100% offset, while many funds use lower percentages.',
+              '**Carried interest.** The manager’s share of profits, commonly 20%. V7 Labs calls 20% carry with an 8% preferred return close to universal in buyout funds.',
+              '**GP commitment.** The manager’s own money in the fund. Natixis notes the historical benchmark has been 1% of fund size, with many managers now committing more.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How profits are split: the waterfall',
+        blocks: [
+          'The waterfall is the order in which money coming back from investments is paid out. Umbrex sets out the usual order: investors first get their capital back, then a preferred return, then the manager’s catch-up, then the remaining profit is split.',
+          {
+            type: 'list',
+            items: [
+              '**Preferred return, or hurdle.** The return investors receive before the manager earns carry. Natixis puts it often around 7% to 8%, and V7 Labs describes 8% a year, compounded, in the ILPA model.',
+              '**Catch-up.** Once the hurdle is met, the manager receives a larger share of the next profits until it has caught up to its full carry percentage. V7 Labs notes the ILPA model uses an 80% catch-up, and a 100% catch-up appears regularly.',
+              '**Whole-fund vs deal-by-deal.** In a whole-fund (often called European) waterfall, investors get back all their capital and the preferred return across the whole fund before the manager takes carry. In a deal-by-deal (American) waterfall, carry can be paid as each investment is sold. Natixis reports that over 80% of buyout, growth, infrastructure, real estate and venture funds use the whole-fund structure.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Illustrative math',
+            text: 'Umbrex works a simple example. Investors put in 10 million and receive 14 million a year later, a 4 million profit. With an 8% preferred return, investors first take 800,000. With no catch-up, the manager takes 20% of the remaining 3.2 million, which is 640,000. With a 100% catch-up, the manager ends up with 20% of the whole 4 million profit, which is 800,000. Figures are illustrative.',
+          },
+        ],
+      },
+      {
+        heading: 'Protections for investors',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Clawback.** If the manager has taken more carry than it was entitled to by the end of the fund, it must return the excess. Reinhart Boerner notes the GP clawback is usually tested once, at the end of the fund’s life, and the amount returned is generally limited to what the manager kept after taxes. Escrows and guarantees make it easier to collect.',
+              '**Key person.** Names the senior people investors are backing. V7 Labs says it typically covers two to four people. The ILPA model suspends the investment period automatically if a key person event happens.',
+              '**Removal.** Investors can remove the manager for cause, and in many funds without cause by a large vote. Natixis notes no-fault removal typically needs a supermajority, often 75%.',
+              '**Advisory committee (LPAC).** A small group of investors that reviews conflicts of interest. V7 Labs says it typically has five to seven seats held by the largest investors, and the ILPA model requires its approval for affiliate transactions.',
+              '**Side letters.** Separate agreements that give one investor particular terms. A most favored nation clause lets other investors see and elect terms granted to others, often with carve-outs.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Questions to ask before you sign',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'What does the management fee step down to after the investment period, and on what base?',
+              'Is the waterfall whole-fund or deal-by-deal, and is there a carry escrow?',
+              'What is the preferred return, and how does the catch-up work?',
+              'How is the clawback secured, and when is it tested?',
+              'Who are the key persons, and what happens automatically if one leaves?',
+              'What happens if I miss a capital call?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Fundraising and investor relations rarely stay in one inbox: LPs on LinkedIn, co-investors on WhatsApp, the placement agent on Signal. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'ILPA, Model limited partnership agreement overview (October 2019)',
+        href: 'https://ilpa.org/wp-content/uploads/2019/10/ILPA-Model-LPA-Overview-October-2019.pdf',
+        accessed: '2026-12-10',
+      },
+      {
+        label: 'V7 Labs, LPA in private equity: key terms and how to review one (March 23, 2026)',
+        href: 'https://www.v7labs.com/blog/lpa-private-equity',
+        accessed: '2026-12-10',
+      },
+      {
+        label: 'Natixis Investment Managers, Private capital fund terms',
+        href: 'https://www.im.natixis.com/en-ch/investments/private-assets/private-assets-training-academy/private-capital-lessons/private-capital-fund-terms',
+        accessed: '2026-12-10',
+      },
+      {
+        label: 'Umbrex, Limited partnership agreement (LPA)',
+        href: 'https://umbrex.com/resources/private-equity-glossary/limited-partnership-agreement/',
+        accessed: '2026-12-10',
+      },
+      {
+        label: 'Reinhart Boerner Van Deuren, General partner clawback provisions in private equity agreements',
+        href: 'https://www.reinhartlaw.com/news-insights/general-partner-clawback-provisions-private-equity-agreements',
+        accessed: '2026-12-10',
+      },
+    ],
+  },
+  {
+    slug: 'preferred-equity-vs-mezzanine-debt-in-commercial-real-estate',
+    type: T.comparison,
+    audience: 'Commercial real estate sponsors, investors and brokers',
+    title: 'Preferred equity vs mezzanine debt: two ways to fill the gap in a real estate deal',
+    description:
+      'Mezzanine debt and preferred equity both sit between the senior loan and the sponsor’s equity. How each works, what it costs, what happens in default, and illustrative math.',
+    dek: 'The bank lends most of the price. The sponsor brings some cash. Between the two there is often a gap, and two kinds of capital compete to fill it.',
+    published: '2026-12-10',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The gap in the capital stack',
+        blocks: [
+          'A commercial property purchase is usually paid for in layers, called the capital stack. At the bottom, paid first and safest, is the senior mortgage. At the top, paid last and taking the first loss, is the sponsor’s common equity.',
+          'Lev notes that senior lenders will often finance up to about 75% of a property’s value. If the sponsor cannot or does not want to fund the rest, something has to sit in between. The two common answers are **mezzanine debt** and **preferred equity**.',
+          'Fundrise sums up the shared idea: both sit between the senior debt and common equity, both are more protected than the sponsor’s equity, and both are paid a higher return than the senior loan for taking more risk.',
+          'This is a plain-language comparison. Every deal is documented differently, and this is not legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Mezzanine debt',
+        blocks: [
+          'A mezzanine loan is a loan. It ranks behind the senior mortgage and ahead of all equity. It is usually not secured by the building itself, which the senior lender holds, but by the ownership interests in the company that owns the building.',
+          'That shapes what happens in a default. Lev describes how, if things go wrong, the mezzanine lender can take control of the owning company, and with it the property, subject to the senior lender’s rights.',
+          'Because two lenders now have claims, Lev notes most senior lenders require an intercreditor agreement with the mezzanine lender. It sets who can do what, and when, if the borrower runs into trouble.',
+          'For the borrower, mezzanine interest is generally treated as interest expense, which Lev notes can be deductible. Tax treatment depends on the structure, so sponsors work it through with their own advisors.',
+        ],
+      },
+      {
+        heading: 'Preferred equity',
+        blocks: [
+          'Preferred equity is not a loan. Fundrise describes it as an equity investment in the property-owning entity. The preferred investor becomes a member of the company, with a right to be paid its return, and usually its capital back, before the sponsor.',
+          'It ranks below all debt, including any mezzanine loan, and above the sponsor’s common equity. Lev notes that because it sits lower, it is usually slightly more expensive than mezzanine debt.',
+          'A preferred equity investor cannot foreclose like a lender. Its protection comes from the company’s operating agreement instead. Lev describes the typical remedy: if the sponsor fails to pay or breaks the terms, the preferred investor can take over the sponsor’s control rights in the company. Preferred investors also often get a vote on major decisions.',
+          'Some senior loans restrict additional borrowing. Because preferred equity is equity, not debt, it can sometimes be used where a second loan would not be allowed, though senior lenders often still want to review the terms.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['Point', 'Mezzanine debt', 'Preferred equity'],
+            rows: [
+              ['What it is', 'A loan to the owner', 'An ownership stake in the owning company'],
+              ['Rank', 'Behind the senior loan, ahead of all equity', 'Behind all debt, ahead of common equity'],
+              ['Security', 'A pledge of the ownership interests', 'Rights in the operating agreement'],
+              ['If things go wrong', 'Foreclose on the ownership interests', 'Take over the sponsor’s control rights'],
+              ['Agreement with the senior lender', 'Intercreditor agreement, usually required', 'Depends on the loan; often reviewed by the senior lender'],
+              ['Typical cost', 'Lev: about 10% to 15% on average for both', 'Usually slightly more than mezzanine'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Illustrative math',
+        blocks: [
+          'A sponsor buys an apartment building for 20 million. The senior lender lends 65%, which is 13 million. The sponsor has 4 million of equity. That leaves a 3 million gap.',
+          'With mezzanine debt, a lender provides the 3 million as a loan at, say, 12% a year, which is 360,000 of interest a year, paid after the senior loan and before any cash reaches the sponsor.',
+          'With preferred equity, an investor provides the same 3 million for a preferred return of, say, 13% a year, which is 390,000 a year, paid after all debt service and before the sponsor’s share. The higher rate reflects its lower rank.',
+          'In both cases the sponsor’s 4 million controls a 20 million building, and in both cases the sponsor is paid last. Figures are illustrative, not a quote for any deal.',
+        ],
+      },
+      {
+        heading: 'How sponsors choose',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**What the senior loan allows.** If the mortgage prohibits a second lien or more debt, preferred equity may be the only option.',
+              '**Cost.** Both are cheaper than raising more common equity, which Lev notes can target returns above 20%. Mezzanine is usually the cheaper of the two.',
+              '**Control.** Read the remedies closely. A mezzanine foreclosure and a preferred equity takeover can both remove the sponsor from the deal.',
+              '**Tax and accounting.** Interest and preferred returns are treated differently. The structure decides, and it is worth getting advice before signing.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Filling the gap in a capital stack means talking to senior lenders, mezzanine funds and preferred equity investors at the same time, usually across several apps. In Merger, the messaging accounts you connect sit in one inbox, intros can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Fundrise, Mezzanine debt vs preferred equity',
+        href: 'https://fundrise.com/glossary/mezzanine-debt-vs-preferred-equity',
+        accessed: '2026-12-10',
+      },
+      {
+        label: 'Lev, Preferred equity vs mezzanine debt (April 2, 2024)',
+        href: 'https://www.lev.com/blog/preferred-equity-vs-mezzanine-debt',
+        accessed: '2026-12-10',
+      },
+    ],
+  },
   // ── 2026-11-12 ───────────────────────────────────────────────────────────
   {
     slug: 'aircraft-broker-pre-owned-jet-sale-across-messaging-apps',
