@@ -6179,6 +6179,267 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-11 ───────────────────────────────────────────────────────────
+  {
+    slug: 'receivership-sale-walkthrough-buying-a-property-from-a-court-appointed-receiver',
+    type: T.useCase,
+    audience: 'Commercial real estate investors, lenders and brokers',
+    title: 'Buying a building from a court-appointed receiver, step by step',
+    description:
+      'An illustrative receivership sale walkthrough: why a receiver is appointed, how the court approves the sale, what as-is really means, and where title work matters. With sources.',
+    dek: 'The owner defaulted, the lender went to court, and a neutral officer now runs the building. A buyer can still purchase it, but the seller is not the owner and the judge has the last word.',
+    published: '2026-12-11',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'What a receiver is',
+        blocks: [
+          'When a commercial property owner defaults on a loan, foreclosure is not the only path. A lender can ask a court to appoint a receiver. The Buchalter overview on Lexis describes a receiver as a court-appointed officer who acts as a neutral to manage assets. MultiHousing News notes the appointment comes at the request of a party in a pending court action, often the lender, under the loan documents and state law.',
+          'The receiver reports to the judge, not to the owner or the lender. Its first job is usually to stabilize the property: collect rents, pay bills, fix what is urgent. First American describes the appeal for lenders as a quicker, cheaper alternative to foreclosure that keeps the property generating income and protected from deterioration.',
+          'Sometimes the court also lets the receiver sell. That is the deal this walkthrough follows. It is an illustrative composite. Names, firms and figures are invented, rules differ by state and by court, and nothing here is legal advice.',
+        ],
+      },
+      {
+        heading: 'The building',
+        blocks: [
+          'Ridgeline Flats is a 48-unit apartment building whose owner stopped paying its mortgage after a refinance fell through. The lender filed suit and asked the court to appoint a receiver. The judge appointed Carla Benton, a receiver who handles distressed multifamily properties.',
+          'For the first months Carla does what receivers do. She takes over the rent roll, replaces a failing boiler, catches up on insurance and reports to the court. Occupancy steadies. The lender, the owner and a junior lienholder all agree that a sale is the cleanest way out.',
+          'Theo Marsh, a buyer who owns a handful of older apartment buildings, hears about Ridgeline from a broker in a WhatsApp group: "Receiver sale. 48 units. Court approval required. Offers due in three weeks."',
+        ],
+      },
+      {
+        heading: 'How the sale moves',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The receiver asks the court for permission to sell',
+                text: 'MultiHousing News describes the receiver filing a request for an order allowing the sale. The parties to the lawsuit are notified of the hearing, and the judge can grant or deny it. First American notes the order should give the receiver clear authority to market and sell the property.',
+              },
+              {
+                title: 'The property is marketed',
+                text: 'The receiver can sell directly or hire a broker. Carla hires one, who sends out a teaser and offering package and runs a short bid process.',
+              },
+              {
+                title: 'A purchase agreement, subject to the court',
+                text: 'Theo wins. His purchase and sale agreement says it is subject to court approval. MultiHousing News notes the receiver should return to court as soon as possible with the signed agreement.',
+              },
+              {
+                title: 'The court confirms the sale',
+                text: 'The judge enters an order approving the sale. The Buchalter overview describes such sales being completed by a court order selling the property as is, where is.',
+              },
+              {
+                title: 'Closing, then the receiver leaves',
+                text: 'Escrow closes under the court order and the receiver signs the deed. Afterwards the receiver winds up the estate and is discharged.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What as is really means',
+        blocks: [
+          'In an ordinary sale, the seller makes representations about the property: the rent roll is accurate, there is no undisclosed litigation, the systems work. A receiver usually makes none of them. MultiHousing News calls the receiver’s purchase agreement one-sided, with no representations or warranties offered, because the receiver signs the deed only by court order and did not run the building before the appointment.',
+          'For Theo that changes diligence. He cannot rely on a seller’s promises, and there will be no one to sue later: once the estate is closed, he is effectively buying from an entity that no longer exists. Receivers also generally enjoy quasi-judicial immunity for court-supervised duties, according to the Buchalter overview.',
+          {
+            type: 'list',
+            items: [
+              '**He verifies the rent roll himself**, unit by unit, against leases and bank deposits.',
+              '**He orders his own inspections**, including the roof and the replaced boiler.',
+              '**He asks what the receiver actually knows.** MultiHousing News warns that a receiver may not have the history to know what should be disclosed.',
+              '**He prices the uncertainty in.** Less information usually means a lower price or a larger contingency budget.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Title comes first',
+        blocks: [
+          'The hardest part of a receiver sale is often the deed and the title policy. MultiHousing News puts it plainly: the buyer’s first call should be to the title company.',
+          'First American suggests asking whether the property is under water and whether there are junior liens, and notes the sale order may need the consent of the lender, the borrower and junior lienholders, with the borrower’s waiver of appeal and redemption rights where the law allows.',
+          'Theo’s title company reviews the appointment order, the sale order and the lien search before he releases his deposit from contingency. The junior lienholder’s consent is in the order. The title company agrees to insure.',
+          {
+            type: 'callout',
+            title: 'Questions for the title company',
+            text: 'Does the order clearly authorize this sale? Which liens does the order address, and which survive? Have the owner and lienholders consented or been heard? Will you insure based on this order?',
+          },
+        ],
+      },
+      {
+        heading: 'Why buyers accept the trade-off',
+        blocks: [
+          'Receiver sales can be slower and less certain than a normal sale. MultiHousing News warns of re-trades and deals falling out of escrow. A judge can say no.',
+          'The other side is access. Distressed properties sold through a receiver may never reach the open market as an ordinary listing, and a receiver’s first months often leave the building in better operating shape than the owner did. First American also notes that a lender may let a buyer assume a modified version of the defaulted loan, which can matter when new financing is expensive.',
+          'Theo closes on Ridgeline about two months after his offer was accepted. Every deal and every court moves at its own pace, and buyers in these sales generally work with counsel who knows the receivership law of that state.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A receiver sale involves the receiver, the broker, the lender’s counsel, your title officer and your own lawyer, and the first word often arrives in a group chat. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Buchalter (Richard P. Ormond) via LexisNexis, Receivership in real estate transactions (June 10, 2021)',
+        href: 'https://www.lexisnexis.com/community/amp-insights/119/receivership-in-real-estate-transactions',
+        accessed: '2026-12-11',
+      },
+      {
+        label: 'First American, The benefit of buying real estate in receivership',
+        href: 'https://blog.firstam.com/commercial/the-benefit-of-buying-real-estate-in-receivership',
+        accessed: '2026-12-11',
+      },
+      {
+        label: 'MultiHousing News, Receivers: the new link to buying distressed properties (March 17, 2011)',
+        href: 'https://www.multihousingnews.com/receivers-the-new-link-to-buying-distressed-properties/',
+        accessed: '2026-12-11',
+      },
+    ],
+  },
+  {
+    slug: 'how-a-loan-commitment-letter-works-from-term-sheet-to-closing',
+    type: T.guide,
+    audience: 'Business buyers, real estate investors and borrowers',
+    title: 'How a loan commitment letter works, from term sheet to closing',
+    description:
+      'A term sheet is a conversation. A commitment letter is a promise, with conditions. What each contains, what binds whom, what expires, and what borrowers negotiate. With sources.',
+    dek: 'Every financed deal reaches the moment a seller asks whether the money is real. The honest answer depends on which lender document you hold.',
+    published: '2026-12-11',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Two documents that look alike',
+        blocks: [
+          'When you borrow to buy a business or a building, the lender usually sends two documents at different times. Both list the loan amount, the rate and the term. They mean very different things.',
+          'A **term sheet** comes early. Poyner Spruill describes it as a summary of the main business terms and possible options for a prospective financing, under which the parties are generally under no financial or legal obligation. Wealth Management calls it a non-binding representation of the negotiated terms.',
+          'A **commitment letter** comes after the lender has underwritten the loan and its credit committee has approved it. Poyner Spruill describes it as creating a binding agreement on the part of the lender to make the loan on the stated terms. BizBuySell adds the important qualifier: binding, provided all stated conditions are met.',
+          'This guide is general information. Loan documents vary by lender and by deal, and none of this is legal or financial advice.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['Point', 'Term sheet', 'Commitment letter'],
+            rows: [
+              ['When', 'Early, before full underwriting', 'After underwriting and credit approval'],
+              ['Binding?', 'Generally no', 'Yes for the lender, subject to its conditions'],
+              ['Detail', 'Main business terms and options', 'Final terms, conditions, deadlines and fees'],
+              ['Deadline', 'Often none', 'An accept-by date and a close-by date'],
+              ['Money from the borrower', 'Sometimes a deposit to start underwriting', 'Often non-refundable fees or deposits, plus lender costs'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How a loan moves from one to the other',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Term sheet',
+                text: 'The lender outlines amount, rate, term, collateral and guarantees. You compare it with other lenders and pick one.',
+              },
+              {
+                title: 'Application and underwriting',
+                text: 'You submit financial statements, tax returns, the purchase agreement and anything else the lender asks for. The lender orders third-party reports such as an appraisal.',
+              },
+              {
+                title: 'Credit approval',
+                text: 'The loan goes to the lender’s committee. For SBA loans, BizBuySell says the commitment letter typically arrives four to six weeks after a complete application.',
+              },
+              {
+                title: 'Commitment letter',
+                text: 'The lender issues its commitment. You sign and return it by the accept-by date, often with a fee or deposit.',
+              },
+              {
+                title: 'Conditions and closing',
+                text: 'You satisfy each condition, the lawyers draft the loan documents, and the loan funds before the close-by date.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What a commitment letter contains',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**The economics.** Loan amount, interest rate, fixed or variable, repayment terms and amortization, as BizBuySell lists them.',
+              '**Collateral and guarantees.** What secures the loan and who personally stands behind it.',
+              '**Conditions precedent.** What must happen before the lender funds. Poyner Spruill gives examples such as receipt and approval of third-party appraisals.',
+              '**No material adverse change.** If the business or property gets materially worse before closing, the lender can step back.',
+              '**Deadlines.** Poyner Spruill describes an accept-by date and a close-by date, after which the commitment expires.',
+              '**Costs.** The borrower generally reimburses the lender’s out-of-pocket expenses, and may owe a break-up fee if the loan does not close.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Binding, with a catch',
+        blocks: [
+          'A commitment letter binds the lender only as far as its conditions are met. BizBuySell says the lender is obligated to disburse funds only if every condition listed in the letter is met, and may withdraw the offer if conditions are not satisfied or if material changes occur.',
+          'That is why a buyer who says “we have a commitment” should be able to answer the next question: what conditions are still open? An appraisal that has not come back, a lease that has not been assigned or a missing environmental report can each stop the money.',
+          {
+            type: 'callout',
+            title: 'For sellers and brokers',
+            text: 'A term sheet tells you a lender is interested. A signed commitment letter with a short list of open conditions and a close-by date after your closing date tells you much more. Ask to see which one the buyer holds.',
+          },
+        ],
+      },
+      {
+        heading: 'What borrowers negotiate',
+        blocks: [
+          'Wealth Management makes the point that a borrower’s negotiating position is strongest at the commitment stage, before the deposit is paid and the clock is running, and that commitments are generally one-sided in favor of the lender. Items worth reading closely:',
+          {
+            type: 'list',
+            items: [
+              '**Fees.** Whether each fee and deposit is refundable or not, and in which situations.',
+              '**Conditions.** Whether each one is realistic, and within your control, before the close-by date.',
+              '**Deadlines.** Whether the close-by date leaves room for the purchase agreement’s own timeline, and how an extension works.',
+              '**Prepayment.** Whether you can repay early, and at what cost.',
+              '**Recourse carve-outs.** On non-recourse loans, the “bad boy” events that make the borrower personally liable.',
+              '**Transfers.** Whether ownership can change without the lender’s consent.',
+            ],
+          },
+          'Lining up the dates matters most. The purchase agreement’s financing contingency, the commitment’s close-by date and the outside date for closing should all fit together.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Financing a deal means keeping lenders, the seller, the broker and counsel moving at the same time, often across several apps. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Poyner Spruill, A refresher on term sheets and commitment letters (August 13, 2015)',
+        href: 'https://www.poynerspruill.com/thought-leadership/a-refresher-on-term-sheets-and-commitment-letters/',
+        accessed: '2026-12-11',
+      },
+      {
+        label: 'WealthManagement.com, Negotiating loan commitments from the borrower’s perspective (July 20, 2015)',
+        href: 'https://www.wealthmanagement.com/investing-strategies/negotiating-loan-commitments-from-the-borrower-s-perspective',
+        accessed: '2026-12-11',
+      },
+      {
+        label: 'BizBuySell, SBA commitment letter',
+        href: 'https://www.bizbuysell.com/learning-center/article/sba-commitment-letter/',
+        accessed: '2026-12-11',
+      },
+    ],
+  },
   // ── 2026-11-11 ───────────────────────────────────────────────────────────
   {
     slug: 'updates-to-send-the-person-who-introduced-you',
