@@ -6440,6 +6440,234 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-12 ───────────────────────────────────────────────────────────
+  {
+    slug: 'private-placement-memorandum-sections-explained-what-a-syndication-investor-reads',
+    type: T.list,
+    audience: 'Real estate syndication investors, sponsors and fund managers',
+    title: 'Private placement memorandum sections explained: what a syndication investor should read',
+    description:
+      'A private placement memorandum, section by section: offering terms, risk factors, use of proceeds, the sponsor, fees, the waterfall, transfer limits and the subscription documents.',
+    dek: 'Before you wire money into a private real estate deal or fund, you are handed a long document called a PPM. Most investors skim it. Here is what each section is for, and which ones to read twice.',
+    published: '2026-12-12',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What a PPM is',
+        blocks: [
+          'A private placement memorandum, or PPM, is the disclosure document a sponsor gives investors when it raises money privately instead of through a public offering. Carta describes it as a legal disclosure document provided to prospective investors when a company or fund raises capital through a private securities offering. It is not filed with the SEC. The offering relies on an exemption from registration, most commonly Regulation D.',
+          'In real estate syndications, the PPM is usually prepared by a securities attorney and handed to investors by the sponsor, as Alina Trigub describes it on BiggerPockets. It sits alongside the operating agreement and the subscription agreement, and together they decide what you own and what you can do with it.',
+          'Is a PPM required? Not always. Carta notes it is not mandated by law for every private offering but is the industry standard. One case where formal disclosure matters is a Rule 506(b) offering that admits non-accredited investors: the SEC says those investors must receive disclosure documents that are generally the same as those used in registered offerings, including financial statements.',
+          'This is a plain-language guide to the sections you will see. Every document is different, and none of this is legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'The sections, in the order you usually meet them',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Introduction and summary of the offering.** One or two pages that say what is being sold, to whom, the minimum investment and the target raise. Read it first, then check that the rest of the document matches it.',
+              '**Offering terms.** The economics of the security you are buying. BiggerPockets lists items such as liquidation and conversion rights and voting rights. For a fund, Carta adds target fund size, investment minimums, management fees and carried interest, fund term and key person clauses.',
+              '**Risk factors.** Usually the longest section. Carta lists market, strategy, liquidity and key person risk among the usual categories. Much of it is standard language, but the deal-specific risks are often buried in the middle: a tenant concentration, a loan that matures in two years, a property that needs a large renovation.',
+              '**Description of the company and management.** Who the sponsor is, its track record, and who makes decisions. This is where to look for the people you are actually backing.',
+              '**Use of proceeds.** Where every dollar raised goes: purchase price, closing costs, reserves, renovation budget, and fees paid to the sponsor. Add up the fee lines yourself.',
+              '**Description of the securities.** What kind of interest you get, for example membership units in an LLC, and what rights come with it.',
+              '**Subscription procedures.** How to invest: completing the subscription agreement, confirming that you qualify, and wiring funds. Carta notes the PPM also defines the criteria for eligible investors.',
+              '**Exhibits.** BiggerPockets lists what often sits at the back: investment contracts, the pro forma and projected returns, financial statements, the issuer’s organizational documents and licenses. The operating agreement is usually here, and it controls if the summary and the agreement disagree.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Fees: read them in one place',
+        blocks: [
+          'Sponsor compensation is often spread across several sections: an acquisition fee in the use of proceeds, an asset management fee in the offering terms, a disposition fee in the operating agreement. BiggerPockets names acquisition, asset management and disposition fees as the ones to look for, and suggests checking that what the sponsor tells you matches the PPM.',
+          'A useful exercise is to list every fee on one page: what it is, what it is calculated on, and when it is paid. Then compare the total with the profit split. A deal with modest fees and a large share of profit for the sponsor is a different bet from one with large fees and a small profit share, even if the projected returns look the same.',
+        ],
+      },
+      {
+        heading: 'The waterfall: how profit is split',
+        blocks: [
+          'The distribution waterfall decides who is paid first. BiggerPockets describes the usual order: investors get their principal back, then any preferred return that has built up, and then the remaining profit is split, often with a split that changes once a certain IRR is reached. Carta notes that a fund’s PPM sets out its waterfall too.',
+          {
+            type: 'callout',
+            title: 'Illustrative math',
+            text: 'A syndication raises 5 million with an 8% preferred return and a 70/30 split above it. If the building sells and returns 7 million in total, investors first get their 5 million back plus any unpaid preferred return. The rest is split 70% to investors and 30% to the sponsor. Change the split to 80/20 and the investors keep 80% of that remainder instead of 70%. Figures are illustrative, and real waterfalls often have more tiers.',
+          },
+        ],
+      },
+      {
+        heading: 'Transfer limits and liability',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**You usually cannot sell when you want to.** BiggerPockets puts it plainly: after you sign, you need the sponsor’s permission to sell your shares. Securities sold in a private offering are also restricted under federal securities law. Plan on holding for the full projected term, and longer.',
+              '**Sponsor liability and indemnification.** The operating agreement often limits when the sponsor can be held liable and requires the company to cover the sponsor’s legal costs in many situations. BiggerPockets suggests making sure you understand this before you invest.',
+              '**Conflicts of interest.** If the sponsor or its affiliates also manage the property, lend to the deal or earn brokerage fees, the document should say so. Read what it discloses and how those fees are set.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Questions to answer before you sign',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              'What is the total of all fees, and when is each one paid?',
+              'How is profit split, and at what return does the split change?',
+              'Can I sell my interest, and with whose permission?',
+              'What happens if the sponsor needs more money: a capital call, dilution, or a new loan?',
+              'Which document controls if the summary and the operating agreement disagree?',
+              'Have I had my own advisor read the operating agreement?',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A raise runs on conversations: investors asking questions on WhatsApp and LinkedIn, the attorney on Signal, a co-sponsor on Slack. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, The private placement memorandum, explained',
+        href: 'https://carta.com/learn/private-funds/management/ppm/',
+        accessed: '2026-12-12',
+      },
+      {
+        label: 'BiggerPockets, Interpreting the private placement memorandum (Alina Trigub)',
+        href: 'https://www.biggerpockets.com/member-blogs/10850/blog_posts/87614-interpreting-the-private-placement-memorandum-ppm',
+        accessed: '2026-12-12',
+      },
+      {
+        label: 'U.S. Securities and Exchange Commission, Private placements: Rule 506(b)',
+        href: 'https://www.sec.gov/resources-small-businesses/exempt-offerings/private-placements-rule-506b',
+        accessed: '2026-12-12',
+      },
+    ],
+  },
+  {
+    slug: 'minority-vs-majority-recapitalization-selling-part-of-a-company-to-private-equity',
+    type: T.comparison,
+    audience: 'Founders, business owners, M&A advisors and investors',
+    title: 'Minority vs majority recapitalization: two ways to sell part of a company to private equity',
+    description:
+      'A recapitalization lets an owner take cash out without selling everything. How a minority and a majority recap differ on stake, control, cash today and the second bite, with illustrative math.',
+    dek: 'An owner wants some money off the table but is not ready to walk away. Private equity offers two versions of the same idea. The difference is who runs the company afterwards.',
+    published: '2026-12-12',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What a recap is',
+        blocks: [
+          'In a full sale, the owner sells the whole company and leaves, sometimes after a transition period. A recapitalization is a partial sale. Vista Point Advisors describes it as a founder exchanging a portion of their equity in a business for cash, instead of for new capital that goes onto the balance sheet. The only difference between a minority and a majority recap, it says, is how much equity you sell: less or more than 50%.',
+          'That one line decides almost everything else: who controls the board, how much cash the owner takes today, and how much is left for a later sale.',
+          'This is a plain-language comparison. Every deal is negotiated, tax treatment depends on the structure, and nothing here is legal, tax or investment advice.',
+        ],
+      },
+      {
+        heading: 'Minority recapitalization',
+        blocks: [
+          'In a minority recap the investor buys less than half. Flippa says the stake most commonly lies somewhere between 20% and 49%, and Clearly Acquired gives the same range.',
+          'The owner keeps control of the business. That does not mean the investor is silent. Clearly Acquired notes that the investor usually receives board seats or observer rights, and can veto specified decisions on financing, equity or the direction of the business. Brown Brothers Harriman, which makes minority investments itself, says those consent rights are typically not about routine day-to-day operating decisions.',
+          'The deal can also bring in money for the company itself, not just for the owner. Flippa notes the proceeds can be used for shareholder liquidity, for growth, or both.',
+        ],
+      },
+      {
+        heading: 'Majority recapitalization',
+        blocks: [
+          'In a majority recap the investor buys more than half and takes control. Clearly Acquired describes the investor usually controlling the board and appointing a majority of directors, while the owner may stay on as CEO and keep a minority stake, known as rollover equity.',
+          'The owner takes more cash up front and gives up control in exchange. Brown Brothers Harriman notes that majority recaps can solve several needs at once but often involve ceding control and meaningful use of debt.',
+          'The rollover is the point. Vista Point Advisors notes the investor will have its own exit in mind three to seven years later, and at that sale the owner can sell some or all of the remaining stake. It calls this the second bite of the apple, and says it can be even bigger than the first.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['Point', 'Minority recap', 'Majority recap'],
+            rows: [
+              ['Stake sold', 'Under 50%, commonly 20% to 49%', 'Over 50%'],
+              ['Who controls the board', 'Owner, with investor seats or observers', 'Investor, owner may keep a seat'],
+              ['Investor protections', 'Consent rights on specified decisions', 'Control, plus drag-along rights in many deals'],
+              ['Cash to the owner today', 'Less', 'More'],
+              ['What the owner keeps', 'Most of the equity and control', 'Rollover equity for a second sale'],
+              ['Later exit', 'Owner and investor agree on timing', 'Investor usually decides, often 3 to 7 years out'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Illustrative math',
+        blocks: [
+          'An owner has a company worth 40 million in equity value. To keep it simple, ignore debt, fees, taxes and any preferred terms.',
+          {
+            type: 'list',
+            items: [
+              '**Full sale today.** The owner receives 40 million and is done.',
+              '**Majority recap.** The investor buys 70% for 28 million. The owner rolls 30%, worth 12 million on paper. Five years later the company sells for 80 million, and the owner’s 30% brings 24 million. Total: 52 million, of which 28 million arrived on day one.',
+              '**Minority recap.** The investor buys 30% for 12 million. The owner keeps 70% and control. At the same 80 million sale, the owner’s 70% brings 56 million. Total: 68 million, but only 12 million arrived on day one, and more of the outcome depends on the company actually doubling.',
+            ],
+          },
+          'If the company does not grow, the order flips: the full sale or the majority recap leaves the owner with more certain money. Clearly Acquired suggests modeling three-, five- and seven-year cases with different valuations, debt levels and preference terms before choosing. Figures are illustrative.',
+        ],
+      },
+      {
+        heading: 'Where the cash goes, and what to read',
+        blocks: [
+          'Clearly Acquired draws a useful line. Primary capital funds the business. Secondary capital pays existing shareholders and does not add cash to the company. Many recaps mix the two, so ask how much of the headline number reaches you and how much stays in the company.',
+          {
+            type: 'list',
+            items: [
+              '**Consent rights.** In a minority deal, list exactly which decisions need the investor’s approval.',
+              '**Board composition.** Who appoints whom, and what happens if you step back from the CEO role.',
+              '**Drag-along.** Clearly Acquired notes a majority sponsor may be able to require rollover holders to join its sale.',
+              '**Preferences on the rollover.** Whether your rolled equity ranks equally with the investor’s, or behind it.',
+              '**Debt.** How much the deal borrows, because debt repaid at exit comes out before your second bite.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A recap process means weeks of conversations with advisors, investors, lenders and lawyers, often in several apps at once. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Flippa, Minority and majority recaps (updated November 28, 2025)',
+        href: 'https://flippa.com/blog/minority-and-majority-recaps/',
+        accessed: '2026-12-12',
+      },
+      {
+        label: 'Vista Point Advisors, Minority and majority recapitalization',
+        href: 'https://vistapointadvisors.com/news/minority-majority-recapitalization',
+        accessed: '2026-12-12',
+      },
+      {
+        label: 'Clearly Acquired, Minority recap vs majority recap (October 2026)',
+        href: 'https://www.clearlyacquired.com/blog/minority-recap-vs-majority-recap',
+        accessed: '2026-12-12',
+      },
+      {
+        label: 'Brown Brothers Harriman, When taking capital doesn’t mean selling (October 27, 2026)',
+        href: 'https://www.bbh.com/us/en/insights/capital-partners-insights/when-taking-capital-doesnt-mean-selling.html',
+        accessed: '2026-12-12',
+      },
+    ],
+  },
   // ── 2026-11-02 ───────────────────────────────────────────────────────────
   {
     slug: 'angel-syndicate-lead-filling-an-allocation-across-messaging-apps',
