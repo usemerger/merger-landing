@@ -6668,6 +6668,290 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-13 ───────────────────────────────────────────────────────────
+  {
+    slug: 'franchise-resale-walkthrough-buying-an-existing-franchise-location',
+    type: T.useCase,
+    audience: 'Business buyers, franchisees and business brokers',
+    title: 'Buying an existing franchise location, step by step',
+    description:
+      'An illustrative franchise resale walkthrough: the transfer clause, franchisor approval and right of first refusal, the transfer fee, the new agreement and the seller’s release. With sources.',
+    dek: 'A franchise resale has three parties, not two. The seller and the buyer can agree on everything and still need a yes from the brand.',
+    published: '2026-12-13',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'Why a resale is different',
+        blocks: [
+          'Buying an existing franchise location looks like any small business purchase: a seller, a buyer, a price, a closing. The difference is the franchise agreement. It belongs to the seller, but its terms bind the location, and almost every franchise agreement says the seller cannot transfer the business without the franchisor’s consent.',
+          'Franchising.com, in a piece on franchise transfers, puts the risk plainly: a transfer that does not follow the agreement is typically treated as an event of default, without any opportunity to cure. So the franchisor is a third party at the table from the first conversation.',
+          'This walkthrough follows one resale. It is an illustrative composite. Names, brands and figures are invented, every franchise system has its own rules, and nothing here is legal or financial advice.',
+        ],
+      },
+      {
+        heading: 'The location',
+        blocks: [
+          'Nora Pike has owned a home-cleaning franchise territory for nine years. She wants to retire. Her broker lists the business, and within a few weeks Sam Ortiz, a former operations manager who has been looking for a business to buy, messages the broker on LinkedIn: "Interested in the cleaning territory. Can I see the last three years?"',
+          'Sam likes what a resale offers. BizBuySell lists the usual advantages over opening a new unit: an existing customer base, the potential for immediate cash flow, trained staff already in place and historical financials to review. A new unit, by contrast, starts from zero customers and has a ramp-up period before it is profitable.',
+          'The trade-offs are real too. BizBuySell notes a higher upfront cost than a new location, ongoing royalties, possible transfer fees, and the chance that equipment or the facility no longer meets current franchise standards.',
+        ],
+      },
+      {
+        heading: 'How the resale moves',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Read the transfer clause first',
+                text: 'Before pricing anything, Nora’s broker pulls the transfer section of her franchise agreement. BizBuySell suggests sellers check for a minimum price, a minimum ownership period and whether the franchisor has a right of first refusal.',
+              },
+              {
+                title: 'Sam reviews the books and the brand',
+                text: 'BizBuySell recommends looking at at least three years of financial statements. Sam also reads the franchisor’s current Franchise Disclosure Document, because he will sign a new franchise agreement, not simply take over Nora’s.',
+              },
+              {
+                title: 'A purchase agreement, subject to approval',
+                text: 'Nora and Sam agree on a price and sign a purchase agreement that says closing depends on the franchisor approving Sam and the transfer.',
+              },
+              {
+                title: 'The franchisor reviews the buyer',
+                text: 'Sam applies to the franchisor like any new franchisee: background, experience, finances. The franchisor can also decide whether to use its right of first refusal.',
+              },
+              {
+                title: 'Closing',
+                text: 'With approval in hand, Sam signs the franchise agreement, Nora signs her release, the transfer fee is paid, and the business changes hands.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'The franchisor’s two levers',
+        blocks: [
+          '**Consent.** Franchise agreements set the standard the franchisor uses to approve a buyer. A 2014 ABA Forum on Franchising paper on transfers describes the range, from complete discretion to consent that may not be unreasonably withheld, the most common form, to approval of anyone comparably qualified to existing franchisees. Some states also limit what a franchisor can demand. The same paper cites Iowa, where a franchisor may impose a reasonable training program and may not require a release broader than the one it gives.',
+          '**Right of first refusal.** Many agreements let the franchisor buy the location itself on the same terms the buyer offered. In a typical clause the franchisor gets a short window after notice of the offer to decide. If it passes, the seller may close with that buyer on those terms. If the terms change, it can count as a new offer, and the clock starts again.',
+          'For Sam the right of first refusal is a timing risk more than a pricing one. Until the window closes, he knows the deal could go to the brand instead of him. He and Nora put the notice date and the response deadline in the purchase agreement so neither of them is guessing.',
+        ],
+      },
+      {
+        heading: 'What the transfer costs, and what the buyer signs',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**A transfer fee.** Franchise Management For Dummies describes it as usually a percentage of the existing franchise fee or a set amount. The FDD discloses it, and the ABA paper notes it is often meant to cover the franchisor’s costs of reviewing the buyer, preparing documents and training.',
+              '**The current franchise agreement.** The same Dummies chapter notes franchisors typically require new franchisees to sign the then-current form of agreement. Royalty rates, territory and renewal terms can differ from what the seller had.',
+              '**A term that may be shorter.** Some franchisors let a buyer take over only the remaining years of the seller’s term; others grant a full new term. Sam checks that the remaining term is long enough to earn back what he is paying.',
+              '**Training.** The buyer usually has to complete the franchisor’s training before or soon after closing.',
+              '**Upgrades.** A transfer is a common time for a franchisor to require a remodel or new equipment to meet current standards. Buyers and sellers often handle that cost in the price.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'A note on disclosure',
+            text: 'Under the FTC Franchise Rule, a transfer by an existing franchisee is generally not a sale of a franchise unless the franchisor is significantly involved, and simply approving or disapproving the transfer is not significant involvement. Many franchisors still give the buyer a current FDD. Ask for it.',
+          },
+        ],
+      },
+      {
+        heading: 'Paying for it',
+        blocks: [
+          'BizBuySell notes that resale buyers often use an SBA loan, and some negotiate seller financing if the current owner agrees. Sam does both: a bank loan for most of the price and a small note from Nora.',
+          'One detail catches many sellers out. If the seller has an existing business loan, the ABA paper notes that loan agreements often treat a change of control as a default, so the lender has to consent unless the loan is paid off at closing. Nora’s broker asks her lender for a payoff letter early.',
+          'The seller’s release is the last negotiation. Franchisors commonly ask the departing franchisee to sign a general release of claims as a condition of consent. Nora’s attorney asks for a carve-out for anything that happens after closing, one of the compromises the ABA paper describes.',
+        ],
+      },
+      {
+        heading: 'What Sam checks before he signs',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Three years of the location’s numbers**, tied to bank statements and royalty reports.',
+              '**The transfer clause**, including the consent standard and any right of first refusal deadline.',
+              '**The current FDD and franchise agreement** he will sign, compared line by line with the seller’s.',
+              '**The transfer fee, training and any required upgrades**, written into the purchase agreement.',
+              '**How many years are left** on the term he is buying, and the renewal conditions.',
+            ],
+          },
+          'Sam closes about three months after his first message to the broker. Every franchise system moves at its own pace, and buyers and sellers in these deals generally work with a franchise attorney who reads both agreements.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A resale runs through the seller, the broker, the franchisor’s development team, a lender and two attorneys, and much of it happens in messages. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'BizBuySell, Franchise resale vs. new franchise',
+        href: 'https://www.bizbuysell.com/learning-center/franchises/franchise-resale-vs-new-franchise/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'BizBuySell, How to sell a franchise business',
+        href: 'https://www.bizbuysell.com/learning-center/franchises/how-to-sell-franchise-business/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Franchise Management For Dummies, Buying an existing franchise',
+        href: 'https://www.dummies.com/article/business-careers-money/careers/franchise-management/buy-existing-franchise-243623',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Beyer and Truby, Fundamentals 201: Transfers, ABA Forum on Franchising (2014)',
+        href: 'https://www.quarles.com/media/publication/77_2014-ABA-Forum-on-Franchising-FINAL-PAPER-by-David-Beyer-and-Phyllis-Truby-Fundamentals-201-Tran.pdf',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Franchising.com, A successful handoff: smart business transfers protect buyers and sellers',
+        href: 'https://www.franchising.com/articles/20261127_a_successful_handoff_smart_business_transfers_protect_buyers_and_seller.html',
+        accessed: '2026-12-13',
+      },
+    ],
+  },
+  {
+    slug: 'how-disclosure-schedules-work-in-a-business-purchase-agreement',
+    type: T.guide,
+    audience: 'Business sellers, buyers, brokers and M&A advisors',
+    title: 'How disclosure schedules work in a business purchase agreement',
+    description:
+      'The reps say what is true about the business. The disclosure schedules say what is not, and list what the reps ask for. How they work, who writes them, and where they go wrong. With sources.',
+    dek: 'Half of a purchase agreement is promises about the company. The schedules attached to it decide which of those promises the seller actually made.',
+    published: '2026-12-13',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What they are',
+        blocks: [
+          'Pillsbury, writing on JD Supra, estimates that about half of a purchase agreement is representations and warranties: statements by the seller about the company. There is no litigation. The financial statements are accurate. The material contracts are listed. The company owns its intellectual property.',
+          'Real businesses rarely match those statements perfectly. Disclosure schedules close the gap. Chambers and Partners describes them as documents attached to the purchase agreement to supplement, qualify and disclose exceptions to the representations and warranties.',
+          'The practical effect is about risk. Thompson Coburn explains that if pending litigation is disclosed on a schedule, the buyer generally takes that risk unless it negotiates a special indemnity. If it is not disclosed and turns out to be true, the seller may face an indemnification claim. Pillsbury describes the reps, as modified by the schedules, as the basis for indemnification.',
+          'This guide is general information. Purchase agreements vary, and none of this is legal advice.',
+        ],
+      },
+      {
+        heading: 'The two kinds',
+        blocks: [
+          'Most schedules do one of two jobs, and the difference matters when something goes wrong.',
+          {
+            type: 'table',
+            head: ['', 'Exception schedule', 'List schedule'],
+            rows: [
+              ['What it does', 'Shows where a rep is not fully true', 'Supplies information a rep asks for'],
+              ['Example rep', 'No litigation in the last five years', 'All material contracts are listed on Schedule 3.12'],
+              ['Example entry', 'A wrongful termination claim filed by a former employee', 'The top customer contracts, leases and supplier agreements'],
+              ['Effect', 'Narrows the seller’s promise', 'Becomes a promise that the list is complete'],
+            ],
+          },
+          'The examples follow Pillsbury and Thompson Coburn. Common list schedules cover owned and leased real estate, registered intellectual property, insurance policies, employee benefit plans, permits, debt and the largest customers and suppliers.',
+        ],
+      },
+      {
+        heading: 'How they get written',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The draft agreement sets the questions',
+                text: 'Each rep that says “except as set forth on Schedule X” or “Schedule X lists” creates a schedule to fill. The seller’s counsel maps them out once the buyer’s draft arrives.',
+              },
+              {
+                title: 'The people who know the business answer',
+                text: 'Thompson Coburn advises that those with knowledge of the business prepare the schedules, with tax, environmental, IP and benefits specialists on their sections. Pillsbury calls them one of the most time-consuming deliverables on the sell side.',
+              },
+              {
+                title: 'Counsel shapes the wording',
+                text: 'Lawyers make sure each disclosure matches the rep it qualifies. UpCounsel suggests matching each disclosure to the corresponding section and starting early, alongside the main agreement.',
+              },
+              {
+                title: 'The buyer reviews them against diligence',
+                text: 'The buyer’s team compares the schedules with what it saw in the data room. Epstein Becker Green warns that inconsistencies between the two can lead to indemnity claims or a failure to close.',
+              },
+              {
+                title: 'They are final at signing',
+                text: 'The schedules are attached when the agreement is signed. Whether they can change before closing is a negotiated point, covered below.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Updates between signing and closing',
+        blocks: [
+          'Many deals sign on one day and close weeks later. In between, new facts can appear: a customer gives notice, a claim is filed. The seller may want to update the schedules so it is not in breach at closing.',
+          'UpCounsel notes that updates are generally allowed only if the purchase agreement permits them, and often require the buyer’s consent. It adds that buyers are usually more open to updates that add required information than to new exceptions.',
+          'The key question is what an update does. If a new exception cures the breach for indemnification purposes, the risk moves to the buyer. Buyers often respond by keeping the right to walk away if the update is material, or by keeping their indemnity claim even after an update.',
+        ],
+      },
+      {
+        heading: 'Where schedules go wrong',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Vague entries.** Epstein Becker Green tells buyers to be wary of broadly drafted or ambiguous disclosures. UpCounsel suggests naming parties, dates and amounts.',
+              '**Data room, not schedule.** Chambers notes that disclosures made during diligence do not substitute for the schedules. An issue raised in the data room still needs to appear on the schedule.',
+              '**Incomplete or outdated lists.** Chambers lists incomplete information, missing the scope of a rep and not involving the right employees among the common mistakes.',
+              '**Too much, or too little.** Pillsbury notes that over-disclosure lowers the seller’s risk but can alarm a buyer, while under-disclosure creates indemnification exposure.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask your counsel',
+            text: 'Which reps call for a schedule? Does a disclosure in one schedule count against other reps? Can the schedules be updated before closing, and what does an update do to indemnification? Who on our team owns each schedule?',
+          },
+        ],
+      },
+      {
+        heading: 'Why it matters early',
+        blocks: [
+          'For a seller, the schedules are the last chance to tell the buyer what the business really looks like, on paper that will be read again if something goes wrong. For a buyer, they are the list of risks it agreed to take. Both sides do better when the schedules are started early and checked against diligence, not assembled the night before signing.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Schedule questions tend to arrive as messages: the CFO on Slack, the landlord on WhatsApp, the buyer’s counsel on LinkedIn. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Pillsbury via JD Supra, Disclosure schedules: what are they and why do they matter (May 22, 2024)',
+        href: 'https://www.jdsupra.com/legalnews/disclosure-schedules-what-are-they-and-6449034/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Thompson Coburn, Buying and selling a business: disclosure schedules and why they matter (November 22, 2019)',
+        href: 'https://thompsoncoburn.com/insights/publications/item/2019-11-22/buying-and-selling-a-business-disclosure-schedules-and-why-they-matter',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Chambers and Partners, What you need to know about disclosure schedules (February 6, 2023)',
+        href: 'https://chambers.com/articles/what-you-need-to-know-about-disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Epstein Becker Green, Proven strategies to avoid potential landmines in disclosure schedules (2012)',
+        href: 'https://www.ebglaw.com/health-law-advisor/proven-strategies-to-avoid-potential-landmines-in-disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'UpCounsel, Disclosure schedules',
+        href: 'https://upcounsel.com/disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+    ],
+  },
   // ── 2026-11-07 ───────────────────────────────────────────────────────────
   {
     slug: 'proof-of-funds-in-chat-what-to-ask-a-buyer-for',
