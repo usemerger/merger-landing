@@ -6668,6 +6668,597 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-13 ───────────────────────────────────────────────────────────
+  {
+    slug: 'franchise-resale-walkthrough-buying-an-existing-franchise-location',
+    type: T.useCase,
+    audience: 'Business buyers, franchisees and business brokers',
+    title: 'Buying an existing franchise location, step by step',
+    description:
+      'An illustrative franchise resale walkthrough: the transfer clause, franchisor approval and right of first refusal, the transfer fee, the new agreement and the seller’s release. With sources.',
+    dek: 'A franchise resale has three parties, not two. The seller and the buyer can agree on everything and still need a yes from the brand.',
+    published: '2026-12-13',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'Why a resale is different',
+        blocks: [
+          'Buying an existing franchise location looks like any small business purchase: a seller, a buyer, a price, a closing. The difference is the franchise agreement. It belongs to the seller, but its terms bind the location, and almost every franchise agreement says the seller cannot transfer the business without the franchisor’s consent.',
+          'Franchising.com, in a piece on franchise transfers, puts the risk plainly: a transfer that does not follow the agreement is typically treated as an event of default, without any opportunity to cure. So the franchisor is a third party at the table from the first conversation.',
+          'This walkthrough follows one resale. It is an illustrative composite. Names, brands and figures are invented, every franchise system has its own rules, and nothing here is legal or financial advice.',
+        ],
+      },
+      {
+        heading: 'The location',
+        blocks: [
+          'Nora Pike has owned a home-cleaning franchise territory for nine years. She wants to retire. Her broker lists the business, and within a few weeks Sam Ortiz, a former operations manager who has been looking for a business to buy, messages the broker on LinkedIn: "Interested in the cleaning territory. Can I see the last three years?"',
+          'Sam likes what a resale offers. BizBuySell lists the usual advantages over opening a new unit: an existing customer base, the potential for immediate cash flow, trained staff already in place and historical financials to review. A new unit, by contrast, starts from zero customers and has a ramp-up period before it is profitable.',
+          'The trade-offs are real too. BizBuySell notes a higher upfront cost than a new location, ongoing royalties, possible transfer fees, and the chance that equipment or the facility no longer meets current franchise standards.',
+        ],
+      },
+      {
+        heading: 'How the resale moves',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Read the transfer clause first',
+                text: 'Before pricing anything, Nora’s broker pulls the transfer section of her franchise agreement. BizBuySell suggests sellers check for a minimum price, a minimum ownership period and whether the franchisor has a right of first refusal.',
+              },
+              {
+                title: 'Sam reviews the books and the brand',
+                text: 'BizBuySell recommends looking at at least three years of financial statements. Sam also reads the franchisor’s current Franchise Disclosure Document, because he will sign a new franchise agreement, not simply take over Nora’s.',
+              },
+              {
+                title: 'A purchase agreement, subject to approval',
+                text: 'Nora and Sam agree on a price and sign a purchase agreement that says closing depends on the franchisor approving Sam and the transfer.',
+              },
+              {
+                title: 'The franchisor reviews the buyer',
+                text: 'Sam applies to the franchisor like any new franchisee: background, experience, finances. The franchisor can also decide whether to use its right of first refusal.',
+              },
+              {
+                title: 'Closing',
+                text: 'With approval in hand, Sam signs the franchise agreement, Nora signs her release, the transfer fee is paid, and the business changes hands.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'The franchisor’s two levers',
+        blocks: [
+          '**Consent.** Franchise agreements set the standard the franchisor uses to approve a buyer. A 2014 ABA Forum on Franchising paper on transfers describes the range, from complete discretion to consent that may not be unreasonably withheld, the most common form, to approval of anyone comparably qualified to existing franchisees. Some states also limit what a franchisor can demand. The same paper cites Iowa, where a franchisor may impose a reasonable training program and may not require a release broader than the one it gives.',
+          '**Right of first refusal.** Many agreements let the franchisor buy the location itself on the same terms the buyer offered. In a typical clause the franchisor gets a short window after notice of the offer to decide. If it passes, the seller may close with that buyer on those terms. If the terms change, it can count as a new offer, and the clock starts again.',
+          'For Sam the right of first refusal is a timing risk more than a pricing one. Until the window closes, he knows the deal could go to the brand instead of him. He and Nora put the notice date and the response deadline in the purchase agreement so neither of them is guessing.',
+        ],
+      },
+      {
+        heading: 'What the transfer costs, and what the buyer signs',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**A transfer fee.** Franchise Management For Dummies describes it as usually a percentage of the existing franchise fee or a set amount. The FDD discloses it, and the ABA paper notes it is often meant to cover the franchisor’s costs of reviewing the buyer, preparing documents and training.',
+              '**The current franchise agreement.** The same Dummies chapter notes franchisors typically require new franchisees to sign the then-current form of agreement. Royalty rates, territory and renewal terms can differ from what the seller had.',
+              '**A term that may be shorter.** Some franchisors let a buyer take over only the remaining years of the seller’s term; others grant a full new term. Sam checks that the remaining term is long enough to earn back what he is paying.',
+              '**Training.** The buyer usually has to complete the franchisor’s training before or soon after closing.',
+              '**Upgrades.** A transfer is a common time for a franchisor to require a remodel or new equipment to meet current standards. Buyers and sellers often handle that cost in the price.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'A note on disclosure',
+            text: 'Under the FTC Franchise Rule, a transfer by an existing franchisee is generally not a sale of a franchise unless the franchisor is significantly involved, and simply approving or disapproving the transfer is not significant involvement. Many franchisors still give the buyer a current FDD. Ask for it.',
+          },
+        ],
+      },
+      {
+        heading: 'Paying for it',
+        blocks: [
+          'BizBuySell notes that resale buyers often use an SBA loan, and some negotiate seller financing if the current owner agrees. Sam does both: a bank loan for most of the price and a small note from Nora.',
+          'One detail catches many sellers out. If the seller has an existing business loan, the ABA paper notes that loan agreements often treat a change of control as a default, so the lender has to consent unless the loan is paid off at closing. Nora’s broker asks her lender for a payoff letter early.',
+          'The seller’s release is the last negotiation. Franchisors commonly ask the departing franchisee to sign a general release of claims as a condition of consent. Nora’s attorney asks for a carve-out for anything that happens after closing, one of the compromises the ABA paper describes.',
+        ],
+      },
+      {
+        heading: 'What Sam checks before he signs',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Three years of the location’s numbers**, tied to bank statements and royalty reports.',
+              '**The transfer clause**, including the consent standard and any right of first refusal deadline.',
+              '**The current FDD and franchise agreement** he will sign, compared line by line with the seller’s.',
+              '**The transfer fee, training and any required upgrades**, written into the purchase agreement.',
+              '**How many years are left** on the term he is buying, and the renewal conditions.',
+            ],
+          },
+          'Sam closes about three months after his first message to the broker. Every franchise system moves at its own pace, and buyers and sellers in these deals generally work with a franchise attorney who reads both agreements.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A resale runs through the seller, the broker, the franchisor’s development team, a lender and two attorneys, and much of it happens in messages. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'BizBuySell, Franchise resale vs. new franchise',
+        href: 'https://www.bizbuysell.com/learning-center/franchises/franchise-resale-vs-new-franchise/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'BizBuySell, How to sell a franchise business',
+        href: 'https://www.bizbuysell.com/learning-center/franchises/how-to-sell-franchise-business/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Franchise Management For Dummies, Buying an existing franchise',
+        href: 'https://www.dummies.com/article/business-careers-money/careers/franchise-management/buy-existing-franchise-243623',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Beyer and Truby, Fundamentals 201: Transfers, ABA Forum on Franchising (2014)',
+        href: 'https://www.quarles.com/media/publication/77_2014-ABA-Forum-on-Franchising-FINAL-PAPER-by-David-Beyer-and-Phyllis-Truby-Fundamentals-201-Tran.pdf',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Franchising.com, A successful handoff: smart business transfers protect buyers and sellers',
+        href: 'https://www.franchising.com/articles/20261127_a_successful_handoff_smart_business_transfers_protect_buyers_and_seller.html',
+        accessed: '2026-12-13',
+      },
+    ],
+  },
+  {
+    slug: 'how-disclosure-schedules-work-in-a-business-purchase-agreement',
+    type: T.guide,
+    audience: 'Business sellers, buyers, brokers and M&A advisors',
+    title: 'How disclosure schedules work in a business purchase agreement',
+    description:
+      'The reps say what is true about the business. The disclosure schedules say what is not, and list what the reps ask for. How they work, who writes them, and where they go wrong. With sources.',
+    dek: 'Half of a purchase agreement is promises about the company. The schedules attached to it decide which of those promises the seller actually made.',
+    published: '2026-12-13',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What they are',
+        blocks: [
+          'Pillsbury, writing on JD Supra, estimates that about half of a purchase agreement is representations and warranties: statements by the seller about the company. There is no litigation. The financial statements are accurate. The material contracts are listed. The company owns its intellectual property.',
+          'Real businesses rarely match those statements perfectly. Disclosure schedules close the gap. Chambers and Partners describes them as documents attached to the purchase agreement to supplement, qualify and disclose exceptions to the representations and warranties.',
+          'The practical effect is about risk. Thompson Coburn explains that if pending litigation is disclosed on a schedule, the buyer generally takes that risk unless it negotiates a special indemnity. If it is not disclosed and turns out to be true, the seller may face an indemnification claim. Pillsbury describes the reps, as modified by the schedules, as the basis for indemnification.',
+          'This guide is general information. Purchase agreements vary, and none of this is legal advice.',
+        ],
+      },
+      {
+        heading: 'The two kinds',
+        blocks: [
+          'Most schedules do one of two jobs, and the difference matters when something goes wrong.',
+          {
+            type: 'table',
+            head: ['', 'Exception schedule', 'List schedule'],
+            rows: [
+              ['What it does', 'Shows where a rep is not fully true', 'Supplies information a rep asks for'],
+              ['Example rep', 'No litigation in the last five years', 'All material contracts are listed on Schedule 3.12'],
+              ['Example entry', 'A wrongful termination claim filed by a former employee', 'The top customer contracts, leases and supplier agreements'],
+              ['Effect', 'Narrows the seller’s promise', 'Becomes a promise that the list is complete'],
+            ],
+          },
+          'The examples follow Pillsbury and Thompson Coburn. Common list schedules cover owned and leased real estate, registered intellectual property, insurance policies, employee benefit plans, permits, debt and the largest customers and suppliers.',
+        ],
+      },
+      {
+        heading: 'How they get written',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'The draft agreement sets the questions',
+                text: 'Each rep that says “except as set forth on Schedule X” or “Schedule X lists” creates a schedule to fill. The seller’s counsel maps them out once the buyer’s draft arrives.',
+              },
+              {
+                title: 'The people who know the business answer',
+                text: 'Thompson Coburn advises that those with knowledge of the business prepare the schedules, with tax, environmental, IP and benefits specialists on their sections. Pillsbury calls them one of the most time-consuming deliverables on the sell side.',
+              },
+              {
+                title: 'Counsel shapes the wording',
+                text: 'Lawyers make sure each disclosure matches the rep it qualifies. UpCounsel suggests matching each disclosure to the corresponding section and starting early, alongside the main agreement.',
+              },
+              {
+                title: 'The buyer reviews them against diligence',
+                text: 'The buyer’s team compares the schedules with what it saw in the data room. Epstein Becker Green warns that inconsistencies between the two can lead to indemnity claims or a failure to close.',
+              },
+              {
+                title: 'They are final at signing',
+                text: 'The schedules are attached when the agreement is signed. Whether they can change before closing is a negotiated point, covered below.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Updates between signing and closing',
+        blocks: [
+          'Many deals sign on one day and close weeks later. In between, new facts can appear: a customer gives notice, a claim is filed. The seller may want to update the schedules so it is not in breach at closing.',
+          'UpCounsel notes that updates are generally allowed only if the purchase agreement permits them, and often require the buyer’s consent. It adds that buyers are usually more open to updates that add required information than to new exceptions.',
+          'The key question is what an update does. If a new exception cures the breach for indemnification purposes, the risk moves to the buyer. Buyers often respond by keeping the right to walk away if the update is material, or by keeping their indemnity claim even after an update.',
+        ],
+      },
+      {
+        heading: 'Where schedules go wrong',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Vague entries.** Epstein Becker Green tells buyers to be wary of broadly drafted or ambiguous disclosures. UpCounsel suggests naming parties, dates and amounts.',
+              '**Data room, not schedule.** Chambers notes that disclosures made during diligence do not substitute for the schedules. An issue raised in the data room still needs to appear on the schedule.',
+              '**Incomplete or outdated lists.** Chambers lists incomplete information, missing the scope of a rep and not involving the right employees among the common mistakes.',
+              '**Too much, or too little.** Pillsbury notes that over-disclosure lowers the seller’s risk but can alarm a buyer, while under-disclosure creates indemnification exposure.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask your counsel',
+            text: 'Which reps call for a schedule? Does a disclosure in one schedule count against other reps? Can the schedules be updated before closing, and what does an update do to indemnification? Who on our team owns each schedule?',
+          },
+        ],
+      },
+      {
+        heading: 'Why it matters early',
+        blocks: [
+          'For a seller, the schedules are the last chance to tell the buyer what the business really looks like, on paper that will be read again if something goes wrong. For a buyer, they are the list of risks it agreed to take. Both sides do better when the schedules are started early and checked against diligence, not assembled the night before signing.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Schedule questions tend to arrive as messages: the CFO on Slack, the landlord on WhatsApp, the buyer’s counsel on LinkedIn. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Pillsbury via JD Supra, Disclosure schedules: what are they and why do they matter (May 22, 2024)',
+        href: 'https://www.jdsupra.com/legalnews/disclosure-schedules-what-are-they-and-6449034/',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Thompson Coburn, Buying and selling a business: disclosure schedules and why they matter (November 22, 2019)',
+        href: 'https://thompsoncoburn.com/insights/publications/item/2019-11-22/buying-and-selling-a-business-disclosure-schedules-and-why-they-matter',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Chambers and Partners, What you need to know about disclosure schedules (February 6, 2023)',
+        href: 'https://chambers.com/articles/what-you-need-to-know-about-disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'Epstein Becker Green, Proven strategies to avoid potential landmines in disclosure schedules (2012)',
+        href: 'https://www.ebglaw.com/health-law-advisor/proven-strategies-to-avoid-potential-landmines-in-disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+      {
+        label: 'UpCounsel, Disclosure schedules',
+        href: 'https://upcounsel.com/disclosure-schedules',
+        accessed: '2026-12-13',
+      },
+    ],
+  },
+  // ── 2026-12-15 ───────────────────────────────────────────────────────────
+  {
+    slug: 'commercial-lease-terms-explained-what-a-tenant-and-a-building-buyer-read',
+    type: T.list,
+    audience: 'Commercial tenants, real estate investors and brokers',
+    title: 'Commercial lease terms explained: what a tenant and a building buyer read',
+    description:
+      'Rentable square feet, gross and net, CAM, base year, escalations, improvement allowance, percentage rent, renewal, assignment and holdover, in plain language with illustrative math.',
+    dek: 'The rent on the first page is the start of the number, not the end of it. Ten terms decide what a space really costs, and what a building is really worth.',
+    published: '2026-12-15',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Two people read the same lease',
+        blocks: [
+          'A tenant reads a commercial lease to learn what the space will cost and how hard it is to leave. A buyer of the building reads the same lease to learn how much income it produces and how long that income lasts. They are looking at the same clauses from opposite sides.',
+          'This list covers the terms that move money. Meanings shift by market, property type and country, so the definition in the lease itself always wins. This is general information, not legal advice, and the figures are illustrative.',
+        ],
+      },
+      {
+        heading: '1. Rentable and usable square feet',
+        blocks: [
+          'REMAX describes usable square footage as the actual space inside the suite. Rentable square footage adds a share of common areas such as lobbies and hallways. The difference between the two is called the load factor.',
+          'Rent is usually charged on the rentable number. Say a suite has 5,000 usable square feet and a 15% load. The tenant pays on 5,750. At 30 dollars a foot per year that is 172,500 dollars, not 150,000. Two suites with the same quoted rate can cost different amounts for the same working space.',
+        ],
+      },
+      {
+        heading: '2. Gross, modified gross and net',
+        blocks: [
+          'These words say who pays the building’s running costs.',
+          {
+            type: 'table',
+            head: ['Lease type', 'What the tenant pays', 'Who carries cost increases'],
+            rows: [
+              ['Full-service gross', 'One amount that covers rent and the incidental costs', 'Mostly the landlord, unless there is a base year'],
+              ['Modified gross', 'Rent plus a negotiated share of certain costs', 'Split, as the lease says'],
+              ['Single or double net', 'Rent plus one or two costs, such as property tax and insurance', 'The tenant, for those items'],
+              ['Triple net (NNN)', 'Rent plus taxes, insurance and maintenance', 'Mostly the tenant'],
+            ],
+          },
+          'BDC, the Canadian business development bank, describes triple net as a lease where the landlord carries no costs other than structural repairs. The labels are shorthand. Two leases both called modified gross can split costs in very different ways, so read the list of expenses and not just the title.',
+        ],
+      },
+      {
+        heading: '3. CAM',
+        blocks: [
+          'Common area maintenance is the cost of looking after the shared parts of a property: landscaping, snow removal, cleaning, parking areas. Area Development explains that the charge is usually based on the square footage a tenant leases as a percentage of the whole facility.',
+          'The useful questions are what counts as CAM, whether yearly increases are capped, and whether the tenant can see the records behind the bill. LoopNet notes that some landlords also pass through the spread-out cost of replacing big items such as roofs and HVAC systems.',
+        ],
+      },
+      {
+        heading: '4. Base year',
+        blocks: [
+          'In many gross leases the landlord covers operating costs at the level of the first year, and the tenant pays its share of any increase after that. That first year is the base year.',
+          'If a tenant’s share of costs is 40,000 dollars in the base year and 46,000 in year three, the tenant owes 6,000 on top of rent that year. A base year with unusually low costs makes every later year look more expensive, so tenants often ask how it was calculated.',
+        ],
+      },
+      {
+        heading: '5. Escalations',
+        blocks: [
+          'An escalation clause raises the rent over time. REMAX lists the common forms: a fixed percentage each year, increases at scheduled points, or a change tied to a measure such as the consumer price index.',
+          'A 3% annual increase takes 100,000 dollars of rent to about 115,900 in year six. For the tenant that is a budget line. For a building buyer it is growth already written into the income.',
+        ],
+      },
+      {
+        heading: '6. Tenant improvement allowance',
+        blocks: [
+          'A tenant improvement allowance is money the landlord puts toward building out the space, usually quoted in dollars per square foot. REMAX notes it covers permanent improvements, not furniture. The tenant typically pays anything above the allowance.',
+          'Ask what condition the space is delivered in, what the allowance can be spent on, and when it is paid. BDC adds a detail many tenants miss: improvements attached to the building usually become the landlord’s property unless the lease says otherwise.',
+        ],
+      },
+      {
+        heading: '7. Percentage rent',
+        blocks: [
+          'Common in malls and multi-tenant retail. BDC describes it as base rent plus a percentage of gross sales over a certain minimum. That minimum is often called the breakpoint.',
+          'Illustrative: a shop has a breakpoint of 1.5 million dollars in sales and pays 6% above it. If it sells 2 million, it owes 6% of 500,000, or 30,000 dollars, on top of base rent. The definition of gross sales matters as much as the percentage. Check how returns and online orders are treated.',
+        ],
+      },
+      {
+        heading: '8. Renewal options',
+        blocks: [
+          'A renewal option gives the tenant the right to stay after the first term ends. Area Development notes the rate is usually set one of three ways: on the existing lease terms, by a set adjustment, or at market.',
+          'Options often have a notice window. Miss it and the right can be lost. A buyer reads options differently: a renewal at a rate well below market helps the tenant and limits the income of whoever owns the building next.',
+        ],
+      },
+      {
+        heading: '9. Assignment and sublease',
+        blocks: [
+          'An assignment transfers the lease to someone else. In a sublease the original tenant stays on the lease and rents the space to another party. REMAX notes the landlord usually has to approve either one.',
+          'This clause matters on the day a business is sold. If the location is valuable, the buyer of the business needs the lease to come with it. Sellers are better off reading the consent language before they go to market than after a letter of intent is signed.',
+        ],
+      },
+      {
+        heading: '10. Holdover',
+        blocks: [
+          'Holdover is what happens when a tenant stays past the end of the lease. The rent usually jumps. Area Development, writing about industrial leases in 2007, described 200% of the last month’s rent as a typical landlord requirement. The figure is negotiated and varies, but the direction does not: staying late is expensive.',
+        ],
+      },
+      {
+        heading: 'How a building buyer uses the same list',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Income:** base rent, escalations and percentage rent show what the building earns and how it grows.',
+              '**Costs:** gross or net, CAM caps and base years show which increases the owner can pass on.',
+              '**Length:** end dates and renewal options show how long the income lasts, and at what rate.',
+              '**Cash still owed:** unpaid improvement allowances are a bill that may follow the building to its new owner.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask before signing',
+            text: 'What is the total yearly cost, including every pass-through? Which number of square feet is the rent based on? What could make the cost rise, and is there a cap? When is the last day to renew? Who has to agree if the business is sold?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Lease terms are often discussed in messages before they reach a draft: a rate on WhatsApp, an allowance on LinkedIn, a renewal question on Slack. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'REMAX, Commercial lease terms (April 16, 2026)',
+        href: 'https://blog.remax.com/commercial-lease-terms/',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'BDC, 13 terms you need to understand before signing your commercial real estate lease',
+        href: 'https://www.bdc.ca/en/articles-tools/money-finance/buy-lease-commercial-real-estate/13-terms-you-need-to-understand-before-signing-your-commercial-real-estate-lease',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'LoopNet, Lease terms commercial investors need to know',
+        href: 'https://www.loopnet.com/learn/lease-terms-you-need-to-know/1213924847',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Area Development, A commercial tenant’s guide to lease terms (December 2007 / January 2008)',
+        href: 'https://www.areadevelopment.com/AssetManagement/dec07/commercialTenants.shtml',
+        accessed: '2026-12-15',
+      },
+    ],
+  },
+  {
+    slug: 'venture-debt-vs-revenue-based-financing-how-each-is-repaid',
+    type: T.comparison,
+    audience: 'Founders, operators and private credit',
+    title: 'Venture debt vs revenue-based financing: how each is repaid',
+    description:
+      'One is a term loan sized on your last round. The other takes a share of monthly revenue until a cap is reached. Cost, covenants, warrants and fit, with sources and illustrative math.',
+    dek: 'Both put cash in a growing company without a new equity round. They are sized differently, repaid differently, and hurt in different ways when growth slows.',
+    published: '2026-12-15',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The short version',
+        blocks: [
+          'Venture debt is a loan to a company that has already raised venture capital. It has an interest rate, a schedule and a maturity date. The lender is mostly betting on the investors behind the company and on its next round.',
+          'Revenue-based financing is an advance repaid as a share of monthly revenue until the company has paid back a fixed multiple of what it received. The funder is betting on the revenue itself.',
+          'This guide compares them for a founder choosing between the two. Most published ranges come from lenders and finance platforms that sell these products, so treat them as typical and not as a quote. Nothing here is financial advice.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['', 'Venture debt', 'Revenue-based financing'],
+            rows: [
+              ['Sized on', 'The last equity round, often 20% to 35% of it (Carta, Shopify); Ramp says 25% to 50%', 'Monthly revenue; amounts are usually smaller'],
+              ['Repaid by', 'Interest first, then fixed monthly principal', 'A share of monthly revenue, typically 1% to 15%, sometimes up to 25% (NerdWallet)'],
+              ['Total cost', 'Interest, fees and often warrants', 'A cap, typically 1.2 to 3 times the advance (NerdWallet, Shopify)'],
+              ['Length', 'Often two to four years', 'Often no fixed end date; it ends when the cap is paid'],
+              ['Equity', 'Warrants are common', 'Usually none; some funders ask for a small warrant or success fee (Flow Capital)'],
+              ['Best fit', 'Venture-backed, recently funded', 'Steady or recurring revenue, with or without venture investors'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How venture debt works',
+        blocks: [
+          'Carta notes that venture debt is usually offered when a company is also closing an equity round. A company that raises 10 million dollars might borrow another 2 to 3.5 million alongside it. The goal is more runway before the next round, with less dilution than selling more shares.',
+          'Shopify describes terms of three to four years, with interest-only payments for the first six to twelve months. Ramp gives a range of 24 to 48 months, with six to eighteen months of interest only. Published interest rates differ by source and year: Shopify cites 7% to 12%, and Ramp cites 10% to 13.5%.',
+          'Then come the parts that are easy to skip:',
+          {
+            type: 'list',
+            items: [
+              '**Warrants.** The lender gets the right to buy shares at a set price. Ramp cites coverage of 5% to 30% of the loan amount, which it puts at about 1% to 2% of the equity once exercised.',
+              '**Covenants.** Ramp lists revenue targets, limits on burn and minimum cash balances. Carta says they tend to be lighter than in other loans, but a miss can still mean default.',
+              '**Fees.** Expect an upfront fee and often a final payment fee.',
+              '**Place in line.** If the company fails or is sold, lenders are paid before shareholders.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How revenue-based financing works',
+        blocks: [
+          'The contract has three numbers: the advance, the share of revenue, and the cap. The company pays the share every month. In a strong month it pays more. In a weak month it pays less. When total payments reach the cap, it is done.',
+          'That flexibility is the main appeal. There is usually no equity to give up, and Shopify and Flow Capital both describe it as having no personal guarantee. Confirm that in the contract, because terms vary by funder.',
+          'The main drawback is cost. The cap is fixed, so paying it off quickly does not make it cheaper. It makes the same cost land in less time, which raises the effective annual rate. NerdWallet adds that monthly payments can strain cash flow and lists companies with tight margins as a poor fit, since the payment comes off revenue, not profit.',
+        ],
+      },
+      {
+        heading: 'The same million, two ways',
+        blocks: [
+          'Illustrative numbers, rounded, before fees.',
+          '**Venture debt.** A company borrows 1 million dollars at 12%. It pays interest only for twelve months, 10,000 a month. Then it repays principal and interest over the next 24 months, about 47,000 a month. Over three years it pays about 1.25 million. If the lender also has 10% warrant coverage, it can buy 100,000 dollars of stock at the set price.',
+          '**Revenue-based financing.** A company takes a 1 million dollar advance with a 1.4 cap and pays 7% of monthly revenue. It owes 1.4 million in total.',
+          {
+            type: 'list',
+            items: [
+              'At 500,000 dollars of monthly revenue it pays 35,000 a month and finishes in 40 months.',
+              'At 800,000 dollars a month it pays 56,000 and finishes in 25 months.',
+              'If revenue falls to 300,000, the payment drops to 21,000 and the end date moves out.',
+            ],
+          },
+          'The loan is cheaper in cash if everything goes to plan. The advance costs more but bends with the business. The warrants are the part of the loan that is hard to price today, because their cost depends on what the company is worth later.',
+        ],
+      },
+      {
+        heading: 'What happens when growth slows',
+        blocks: [
+          'This is the question that separates them. With venture debt the monthly payment does not change when revenue drops, and a covenant may be tested at the worst moment. The company may have to ask the lender for a waiver while it is also trying to raise money.',
+          'With revenue-based financing the payment shrinks on its own. The obligation does not go away, though, and a share of every sale keeps leaving the business before payroll and suppliers are paid.',
+        ],
+      },
+      {
+        heading: 'Which one fits',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Did you raise equity in the past year?',
+                text: 'Ramp says venture lenders typically want an institutional round within the past twelve months. Without one, venture debt is harder to get.',
+              },
+              {
+                title: 'Is revenue steady enough to share?',
+                text: 'Revenue-based funders look for recurring or predictable sales. A company with no revenue yet is not a fit.',
+              },
+              {
+                title: 'What are your margins?',
+                text: 'Giving up 7% of revenue is manageable with high gross margins and painful with thin ones.',
+              },
+              {
+                title: 'What is the money for?',
+                text: 'Marketing or inventory that pays back in months suits an advance. Extending runway to the next milestone is the usual case for venture debt.',
+              },
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask either funder',
+            text: 'What is the total I will repay, in dollars, under three revenue scenarios? What counts as a default? Is there any warrant, success fee or personal guarantee? What happens if I repay early, sell the company or raise another round?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Founders often talk to several lenders at once, and the terms arrive across LinkedIn, WhatsApp and Slack. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, Venture debt (March 6, 2025)',
+        href: 'https://carta.com/learn/startups/fundraising/debt-financing/venture-debt/',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Shopify, Venture debt (June 20, 2025)',
+        href: 'https://www.shopify.com/blog/venture-debt',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Ramp, What is venture debt (updated October 8, 2026)',
+        href: 'https://www.ramp.com/blog/what-is-venture-debt',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'NerdWallet, Revenue-based financing: what it is, pros, cons (updated March 5, 2026)',
+        href: 'https://www.nerdwallet.com/business/loans/learn/revenue-based-financing',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Shopify, What is revenue-based financing? (June 23, 2025)',
+        href: 'https://www.shopify.com/blog/revenue-based-financing',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Flow Capital, Pros and cons of RBF vs. venture debt',
+        href: 'https://www.flowcap.com/resources/pros-cons-of-rbf',
+        accessed: '2026-12-15',
+      },
+    ],
+  },
   // ── 2026-11-02 ───────────────────────────────────────────────────────────
   {
     slug: 'angel-syndicate-lead-filling-an-allocation-across-messaging-apps',
