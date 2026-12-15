@@ -6952,6 +6952,313 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-15 ───────────────────────────────────────────────────────────
+  {
+    slug: 'commercial-lease-terms-explained-what-a-tenant-and-a-building-buyer-read',
+    type: T.list,
+    audience: 'Commercial tenants, real estate investors and brokers',
+    title: 'Commercial lease terms explained: what a tenant and a building buyer read',
+    description:
+      'Rentable square feet, gross and net, CAM, base year, escalations, improvement allowance, percentage rent, renewal, assignment and holdover, in plain language with illustrative math.',
+    dek: 'The rent on the first page is the start of the number, not the end of it. Ten terms decide what a space really costs, and what a building is really worth.',
+    published: '2026-12-15',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'Two people read the same lease',
+        blocks: [
+          'A tenant reads a commercial lease to learn what the space will cost and how hard it is to leave. A buyer of the building reads the same lease to learn how much income it produces and how long that income lasts. They are looking at the same clauses from opposite sides.',
+          'This list covers the terms that move money. Meanings shift by market, property type and country, so the definition in the lease itself always wins. This is general information, not legal advice, and the figures are illustrative.',
+        ],
+      },
+      {
+        heading: '1. Rentable and usable square feet',
+        blocks: [
+          'REMAX describes usable square footage as the actual space inside the suite. Rentable square footage adds a share of common areas such as lobbies and hallways. The difference between the two is called the load factor.',
+          'Rent is usually charged on the rentable number. Say a suite has 5,000 usable square feet and a 15% load. The tenant pays on 5,750. At 30 dollars a foot per year that is 172,500 dollars, not 150,000. Two suites with the same quoted rate can cost different amounts for the same working space.',
+        ],
+      },
+      {
+        heading: '2. Gross, modified gross and net',
+        blocks: [
+          'These words say who pays the building’s running costs.',
+          {
+            type: 'table',
+            head: ['Lease type', 'What the tenant pays', 'Who carries cost increases'],
+            rows: [
+              ['Full-service gross', 'One amount that covers rent and the incidental costs', 'Mostly the landlord, unless there is a base year'],
+              ['Modified gross', 'Rent plus a negotiated share of certain costs', 'Split, as the lease says'],
+              ['Single or double net', 'Rent plus one or two costs, such as property tax and insurance', 'The tenant, for those items'],
+              ['Triple net (NNN)', 'Rent plus taxes, insurance and maintenance', 'Mostly the tenant'],
+            ],
+          },
+          'BDC, the Canadian business development bank, describes triple net as a lease where the landlord carries no costs other than structural repairs. The labels are shorthand. Two leases both called modified gross can split costs in very different ways, so read the list of expenses and not just the title.',
+        ],
+      },
+      {
+        heading: '3. CAM',
+        blocks: [
+          'Common area maintenance is the cost of looking after the shared parts of a property: landscaping, snow removal, cleaning, parking areas. Area Development explains that the charge is usually based on the square footage a tenant leases as a percentage of the whole facility.',
+          'The useful questions are what counts as CAM, whether yearly increases are capped, and whether the tenant can see the records behind the bill. LoopNet notes that some landlords also pass through the spread-out cost of replacing big items such as roofs and HVAC systems.',
+        ],
+      },
+      {
+        heading: '4. Base year',
+        blocks: [
+          'In many gross leases the landlord covers operating costs at the level of the first year, and the tenant pays its share of any increase after that. That first year is the base year.',
+          'If a tenant’s share of costs is 40,000 dollars in the base year and 46,000 in year three, the tenant owes 6,000 on top of rent that year. A base year with unusually low costs makes every later year look more expensive, so tenants often ask how it was calculated.',
+        ],
+      },
+      {
+        heading: '5. Escalations',
+        blocks: [
+          'An escalation clause raises the rent over time. REMAX lists the common forms: a fixed percentage each year, increases at scheduled points, or a change tied to a measure such as the consumer price index.',
+          'A 3% annual increase takes 100,000 dollars of rent to about 115,900 in year six. For the tenant that is a budget line. For a building buyer it is growth already written into the income.',
+        ],
+      },
+      {
+        heading: '6. Tenant improvement allowance',
+        blocks: [
+          'A tenant improvement allowance is money the landlord puts toward building out the space, usually quoted in dollars per square foot. REMAX notes it covers permanent improvements, not furniture. The tenant typically pays anything above the allowance.',
+          'Ask what condition the space is delivered in, what the allowance can be spent on, and when it is paid. BDC adds a detail many tenants miss: improvements attached to the building usually become the landlord’s property unless the lease says otherwise.',
+        ],
+      },
+      {
+        heading: '7. Percentage rent',
+        blocks: [
+          'Common in malls and multi-tenant retail. BDC describes it as base rent plus a percentage of gross sales over a certain minimum. That minimum is often called the breakpoint.',
+          'Illustrative: a shop has a breakpoint of 1.5 million dollars in sales and pays 6% above it. If it sells 2 million, it owes 6% of 500,000, or 30,000 dollars, on top of base rent. The definition of gross sales matters as much as the percentage. Check how returns and online orders are treated.',
+        ],
+      },
+      {
+        heading: '8. Renewal options',
+        blocks: [
+          'A renewal option gives the tenant the right to stay after the first term ends. Area Development notes the rate is usually set one of three ways: on the existing lease terms, by a set adjustment, or at market.',
+          'Options often have a notice window. Miss it and the right can be lost. A buyer reads options differently: a renewal at a rate well below market helps the tenant and limits the income of whoever owns the building next.',
+        ],
+      },
+      {
+        heading: '9. Assignment and sublease',
+        blocks: [
+          'An assignment transfers the lease to someone else. In a sublease the original tenant stays on the lease and rents the space to another party. REMAX notes the landlord usually has to approve either one.',
+          'This clause matters on the day a business is sold. If the location is valuable, the buyer of the business needs the lease to come with it. Sellers are better off reading the consent language before they go to market than after a letter of intent is signed.',
+        ],
+      },
+      {
+        heading: '10. Holdover',
+        blocks: [
+          'Holdover is what happens when a tenant stays past the end of the lease. The rent usually jumps. Area Development, writing about industrial leases in 2007, described 200% of the last month’s rent as a typical landlord requirement. The figure is negotiated and varies, but the direction does not: staying late is expensive.',
+        ],
+      },
+      {
+        heading: 'How a building buyer uses the same list',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Income:** base rent, escalations and percentage rent show what the building earns and how it grows.',
+              '**Costs:** gross or net, CAM caps and base years show which increases the owner can pass on.',
+              '**Length:** end dates and renewal options show how long the income lasts, and at what rate.',
+              '**Cash still owed:** unpaid improvement allowances are a bill that may follow the building to its new owner.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask before signing',
+            text: 'What is the total yearly cost, including every pass-through? Which number of square feet is the rent based on? What could make the cost rise, and is there a cap? When is the last day to renew? Who has to agree if the business is sold?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Lease terms are often discussed in messages before they reach a draft: a rate on WhatsApp, an allowance on LinkedIn, a renewal question on Slack. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'REMAX, Commercial lease terms (April 16, 2026)',
+        href: 'https://blog.remax.com/commercial-lease-terms/',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'BDC, 13 terms you need to understand before signing your commercial real estate lease',
+        href: 'https://www.bdc.ca/en/articles-tools/money-finance/buy-lease-commercial-real-estate/13-terms-you-need-to-understand-before-signing-your-commercial-real-estate-lease',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'LoopNet, Lease terms commercial investors need to know',
+        href: 'https://www.loopnet.com/learn/lease-terms-you-need-to-know/1213924847',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Area Development, A commercial tenant’s guide to lease terms (December 2007 / January 2008)',
+        href: 'https://www.areadevelopment.com/AssetManagement/dec07/commercialTenants.shtml',
+        accessed: '2026-12-15',
+      },
+    ],
+  },
+  {
+    slug: 'venture-debt-vs-revenue-based-financing-how-each-is-repaid',
+    type: T.comparison,
+    audience: 'Founders, operators and private credit',
+    title: 'Venture debt vs revenue-based financing: how each is repaid',
+    description:
+      'One is a term loan sized on your last round. The other takes a share of monthly revenue until a cap is reached. Cost, covenants, warrants and fit, with sources and illustrative math.',
+    dek: 'Both put cash in a growing company without a new equity round. They are sized differently, repaid differently, and hurt in different ways when growth slows.',
+    published: '2026-12-15',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The short version',
+        blocks: [
+          'Venture debt is a loan to a company that has already raised venture capital. It has an interest rate, a schedule and a maturity date. The lender is mostly betting on the investors behind the company and on its next round.',
+          'Revenue-based financing is an advance repaid as a share of monthly revenue until the company has paid back a fixed multiple of what it received. The funder is betting on the revenue itself.',
+          'This guide compares them for a founder choosing between the two. Most published ranges come from lenders and finance platforms that sell these products, so treat them as typical and not as a quote. Nothing here is financial advice.',
+        ],
+      },
+      {
+        heading: 'Side by side',
+        blocks: [
+          {
+            type: 'table',
+            head: ['', 'Venture debt', 'Revenue-based financing'],
+            rows: [
+              ['Sized on', 'The last equity round, often 20% to 35% of it (Carta, Shopify); Ramp says 25% to 50%', 'Monthly revenue; amounts are usually smaller'],
+              ['Repaid by', 'Interest first, then fixed monthly principal', 'A share of monthly revenue, typically 1% to 15%, sometimes up to 25% (NerdWallet)'],
+              ['Total cost', 'Interest, fees and often warrants', 'A cap, typically 1.2 to 3 times the advance (NerdWallet, Shopify)'],
+              ['Length', 'Often two to four years', 'Often no fixed end date; it ends when the cap is paid'],
+              ['Equity', 'Warrants are common', 'Usually none; some funders ask for a small warrant or success fee (Flow Capital)'],
+              ['Best fit', 'Venture-backed, recently funded', 'Steady or recurring revenue, with or without venture investors'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How venture debt works',
+        blocks: [
+          'Carta notes that venture debt is usually offered when a company is also closing an equity round. A company that raises 10 million dollars might borrow another 2 to 3.5 million alongside it. The goal is more runway before the next round, with less dilution than selling more shares.',
+          'Shopify describes terms of three to four years, with interest-only payments for the first six to twelve months. Ramp gives a range of 24 to 48 months, with six to eighteen months of interest only. Published interest rates differ by source and year: Shopify cites 7% to 12%, and Ramp cites 10% to 13.5%.',
+          'Then come the parts that are easy to skip:',
+          {
+            type: 'list',
+            items: [
+              '**Warrants.** The lender gets the right to buy shares at a set price. Ramp cites coverage of 5% to 30% of the loan amount, which it puts at about 1% to 2% of the equity once exercised.',
+              '**Covenants.** Ramp lists revenue targets, limits on burn and minimum cash balances. Carta says they tend to be lighter than in other loans, but a miss can still mean default.',
+              '**Fees.** Expect an upfront fee and often a final payment fee.',
+              '**Place in line.** If the company fails or is sold, lenders are paid before shareholders.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How revenue-based financing works',
+        blocks: [
+          'The contract has three numbers: the advance, the share of revenue, and the cap. The company pays the share every month. In a strong month it pays more. In a weak month it pays less. When total payments reach the cap, it is done.',
+          'That flexibility is the main appeal. There is usually no equity to give up, and Shopify and Flow Capital both describe it as having no personal guarantee. Confirm that in the contract, because terms vary by funder.',
+          'The main drawback is cost. The cap is fixed, so paying it off quickly does not make it cheaper. It makes the same cost land in less time, which raises the effective annual rate. NerdWallet adds that monthly payments can strain cash flow and lists companies with tight margins as a poor fit, since the payment comes off revenue, not profit.',
+        ],
+      },
+      {
+        heading: 'The same million, two ways',
+        blocks: [
+          'Illustrative numbers, rounded, before fees.',
+          '**Venture debt.** A company borrows 1 million dollars at 12%. It pays interest only for twelve months, 10,000 a month. Then it repays principal and interest over the next 24 months, about 47,000 a month. Over three years it pays about 1.25 million. If the lender also has 10% warrant coverage, it can buy 100,000 dollars of stock at the set price.',
+          '**Revenue-based financing.** A company takes a 1 million dollar advance with a 1.4 cap and pays 7% of monthly revenue. It owes 1.4 million in total.',
+          {
+            type: 'list',
+            items: [
+              'At 500,000 dollars of monthly revenue it pays 35,000 a month and finishes in 40 months.',
+              'At 800,000 dollars a month it pays 56,000 and finishes in 25 months.',
+              'If revenue falls to 300,000, the payment drops to 21,000 and the end date moves out.',
+            ],
+          },
+          'The loan is cheaper in cash if everything goes to plan. The advance costs more but bends with the business. The warrants are the part of the loan that is hard to price today, because their cost depends on what the company is worth later.',
+        ],
+      },
+      {
+        heading: 'What happens when growth slows',
+        blocks: [
+          'This is the question that separates them. With venture debt the monthly payment does not change when revenue drops, and a covenant may be tested at the worst moment. The company may have to ask the lender for a waiver while it is also trying to raise money.',
+          'With revenue-based financing the payment shrinks on its own. The obligation does not go away, though, and a share of every sale keeps leaving the business before payroll and suppliers are paid.',
+        ],
+      },
+      {
+        heading: 'Which one fits',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Did you raise equity in the past year?',
+                text: 'Ramp says venture lenders typically want an institutional round within the past twelve months. Without one, venture debt is harder to get.',
+              },
+              {
+                title: 'Is revenue steady enough to share?',
+                text: 'Revenue-based funders look for recurring or predictable sales. A company with no revenue yet is not a fit.',
+              },
+              {
+                title: 'What are your margins?',
+                text: 'Giving up 7% of revenue is manageable with high gross margins and painful with thin ones.',
+              },
+              {
+                title: 'What is the money for?',
+                text: 'Marketing or inventory that pays back in months suits an advance. Extending runway to the next milestone is the usual case for venture debt.',
+              },
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask either funder',
+            text: 'What is the total I will repay, in dollars, under three revenue scenarios? What counts as a default? Is there any warrant, success fee or personal guarantee? What happens if I repay early, sell the company or raise another round?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Founders often talk to several lenders at once, and the terms arrive across LinkedIn, WhatsApp and Slack. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, Venture debt (March 6, 2025)',
+        href: 'https://carta.com/learn/startups/fundraising/debt-financing/venture-debt/',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Shopify, Venture debt (June 20, 2025)',
+        href: 'https://www.shopify.com/blog/venture-debt',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Ramp, What is venture debt (updated October 8, 2026)',
+        href: 'https://www.ramp.com/blog/what-is-venture-debt',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'NerdWallet, Revenue-based financing: what it is, pros, cons (updated March 5, 2026)',
+        href: 'https://www.nerdwallet.com/business/loans/learn/revenue-based-financing',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Shopify, What is revenue-based financing? (June 23, 2025)',
+        href: 'https://www.shopify.com/blog/revenue-based-financing',
+        accessed: '2026-12-15',
+      },
+      {
+        label: 'Flow Capital, Pros and cons of RBF vs. venture debt',
+        href: 'https://www.flowcap.com/resources/pros-cons-of-rbf',
+        accessed: '2026-12-15',
+      },
+    ],
+  },
   // ── 2026-11-13 ───────────────────────────────────────────────────────────
   {
     slug: 'what-to-put-in-a-blind-teaser-you-send-in-chat',
