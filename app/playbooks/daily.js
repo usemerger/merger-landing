@@ -7259,6 +7259,308 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-16 ───────────────────────────────────────────────────────────
+  {
+    slug: 'non-performing-note-purchase-walkthrough-buying-a-defaulted-commercial-mortgage',
+    type: T.useCase,
+    audience: 'Commercial real estate investors, lenders and brokers',
+    title: 'Non-performing note purchase walkthrough: buying a defaulted commercial mortgage',
+    description:
+      'An illustrative walkthrough of buying a defaulted commercial mortgage from a bank: price, diligence, the loan sale agreement, and the four ways it can end.',
+    dek: 'The building is not for sale, but the loan on it is. A walkthrough of what the buyer of a defaulted mortgage really gets, and why owning the loan is not the same as owning the property.',
+    published: '2026-12-16',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'The deal',
+        blocks: [
+          'Priya invests in small retail centers. A loan broker tells her that a regional bank wants to sell a mortgage on a neighborhood center she has driven past for years. The borrower stopped paying seven months ago. The unpaid balance is 8 million dollars. Her own estimate is that the center would sell for about 7 million today.',
+          'The bank is not selling the center, because the bank does not own it. It is selling the loan. Whoever buys it steps into the bank’s place as lender, with the same rights and the same problems.',
+          'This walkthrough follows that purchase in the United States. Foreclosure law differs a lot from state to state, so treat it as a map and not as legal advice. The figures are illustrative.',
+        ],
+      },
+      {
+        heading: 'Why the bank sells',
+        blocks: [
+          'A bank can foreclose and take the property. Many would prefer not to. An article in Multi-Housing News gives the reasons: by selling the note the bank stays out of the chain of title, avoids liability for the property’s environmental condition, and skips the cost of managing and marketing a building.',
+          'Hunton’s checklist for Practical Law adds that loan sales become more common when real estate markets decline, because lenders want problem loans off their books. Non-performing loans can sell at a substantial discount to the balance.',
+        ],
+      },
+      {
+        heading: 'Step 1: work out a price',
+        blocks: [
+          'Priya starts from the building and not from the balance. An 8 million dollar loan secured by a 7 million dollar property is not worth 8 million. Womble Bond Dickinson’s 2024 checklist suggests the lower of two numbers: the estimated value of the property, and the most a buyer can pay and still reach its minimum return. Then discount for risk.',
+          {
+            type: 'list',
+            items: [
+              'Estimated property value: 7 million dollars.',
+              'Legal costs, unpaid taxes and repairs she expects to cover: 500,000.',
+              'Room for delay, risk and profit: 900,000.',
+              'Her price: 5.6 million, or 70% of the unpaid balance.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Step 2: sign an NDA and read the file',
+        blocks: [
+          'The bank opens the loan file after Priya signs a confidentiality agreement. Diligence is short. Both Mayer Brown and Hunton describe a period of around 30 days. She needs answers to two sets of questions, one about the loan and one about the building.',
+          {
+            type: 'list',
+            items: [
+              '**The original note.** Hunton advises taking possession of the original promissory note and not a copy, because many jurisdictions have refused foreclosure when the lender could not produce it.',
+              '**The chain of transfers.** An allonge is a page attached to the note that endorses it from one holder to the next. Every past transfer should be there.',
+              '**The mortgage and its place in line.** Pillsbury’s checklist says to order a new title report, since new liens may have been recorded, and to check whether property taxes are current.',
+              '**The guaranty.** Is there one, who signed it, and is it capped?',
+              '**The borrower’s side.** Shutts & Bowen’s list asks whether the borrower has known defenses, such as a lender that promised a modification or did not fully fund the loan.',
+              '**The property.** Rent roll, tenants who are actually paying, condition and environmental reports. Contacting the property manager may be off-limits without the seller’s permission.',
+            ],
+          },
+          'Priya finds one surprise. Property taxes are a year behind, at 140,000 dollars. Unpaid property taxes usually rank ahead of a mortgage, so she counts them as her cost and not the borrower’s.',
+        ],
+      },
+      {
+        heading: 'Step 3: sign the loan sale agreement',
+        blocks: [
+          'The agreement looks a lot like a property purchase contract, with one big difference. Hunton describes these sales as being as is. The bank typically confirms that it owns the loan and holds the note, and makes no promise about the condition of the property, the completeness of the file or whether the lien can be enforced.',
+          'Mayer Brown notes that a deal can be signed and closed on the same day. If it is not, the buyer will likely put up a deposit, which the seller keeps if the buyer fails to close. At closing Priya wires 5.6 million dollars and receives the original note, an allonge to her company, an assignment of the mortgage ready to record, and assignments of the rents and the guaranty.',
+          'She is now the lender. The borrower still owns the center.',
+        ],
+      },
+      {
+        heading: 'Step 4: four ways it can end',
+        blocks: [
+          'Priya calls the borrower the same week. What happens next depends on him as much as on her.',
+          {
+            type: 'table',
+            head: ['Outcome', 'What happens', 'Illustrative result for Priya, before costs'],
+            rows: [
+              ['New terms', 'She modifies the loan and the borrower starts paying again', 'Income on 5.6 million invested, with the full balance still owed'],
+              ['Discounted payoff', 'The borrower refinances and pays less than the full balance to settle', 'A payoff of 6.4 million is 800,000 more than she paid'],
+              ['Deed in lieu', 'The borrower hands over the property instead of going through foreclosure', 'She owns the center, with any liens that survive'],
+              ['Foreclosure', 'The property is sold at auction', 'She takes title, or someone outbids her and she is paid'],
+            ],
+          },
+          'The auction deserves a closer look. A foreclosing lender can usually bid the debt it is owed instead of cash, which is called a credit bid. GlobeSt quotes a lawyer who makes the limit plain: you can credit bid up to the amount of the note, but anyone with more cash can outbid you. Foreclosing does not guarantee that you end up with the property.',
+          'In this story the borrower finds a new lender and offers 6.4 million dollars. Priya wanted the building. She takes the payoff, because it is certain and it is now.',
+        ],
+      },
+      {
+        heading: 'What could have gone wrong',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Bankruptcy.** A borrower that files can stop a foreclosure for a time, and a court-approved plan can change the loan’s terms or sell the property. One finance executive told GlobeSt in 2010 that it could delay title by as long as two years.',
+              '**A slow state.** Some states allow foreclosure without a lawsuit and some require a court case. The same loan can take far longer to resolve in one than in the other.',
+              '**Inherited claims.** If the old lender broke a promise to the borrower, the borrower may raise it against the new one.',
+              '**A broken paper trail.** A missing note or a gap in the transfers can stall everything, and an as-is sale leaves the buyer holding the problem.',
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask before you bid',
+            text: 'Does the seller have the original note and every transfer? What ranks ahead of this mortgage? Has the borrower made claims against the lender? How long does foreclosure take in this state? Would I be happy with each of the four outcomes at this price?',
+          },
+        ],
+      },
+      {
+        heading: 'The point',
+        blocks: [
+          'A buyer who only wants the building should think twice about buying the loan. The purchase makes sense when the price works even if the borrower pays, settles, files for bankruptcy or loses the property to a higher bidder.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Note sales often start as a message: a loan broker on LinkedIn, a banker on WhatsApp, a title contact on Slack. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Mayer Brown, US commercial real estate loan purchase and sale considerations (July 16, 2020)',
+        href: 'https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2020/07/us-commercial-real-estate-loan-purchase-and-sale-considerations.pdf%3Frev=-1',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Hunton for Practical Law, Loan purchase due diligence transaction checklist (2020; written for performing loans)',
+        href: 'https://hunton.com/media/publication/73121_loan-purchase-due-diligence-transaction-checklist.pdf',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Pillsbury via JD Supra, Acquiring distressed commercial mortgage loans: a diligence checklist (November 8, 2022)',
+        href: 'https://www.jdsupra.com/legalnews/acquiring-distressed-commercial-7900935/',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Womble Bond Dickinson, Debt purchase transactions: beware of the risks (March 29, 2024)',
+        href: 'https://www.womblebonddickinson.com/us/insights/alerts/debt-purchase-transactions-beware-risks',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Shutts & Bowen, Buying distressed debt to get the underlying property (October 19, 2020; Florida)',
+        href: 'https://www.shutts.com/business-and-legal-insights/buying-distressed-debt-to-get-the-underlying-property',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Multi-Housing News, 6 things to consider before purchasing non-performing notes (2011)',
+        href: 'https://www.multihousingnews.com/?p=1004045315',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'GlobeSt, Loan to own: expect the unexpected (September 1, 2010)',
+        href: 'https://globest.com/2010/09/01/loan-to-own-expect-the-unexpected?amp=1',
+        accessed: '2026-12-16',
+      },
+    ],
+  },
+  {
+    slug: 'how-a-nav-loan-works-when-a-private-equity-fund-borrows-against-its-portfolio',
+    type: T.guide,
+    audience: 'Private equity, fund investors and private credit',
+    title: 'How a NAV loan works: when a private equity fund borrows against its portfolio',
+    description:
+      'A step-by-step guide to net asset value loans: how they are sized, where the money goes, how exits repay them, and what fund investors should ask. With illustrative math.',
+    dek: 'A fund has spent its investors’ money and is not ready to sell. It can still borrow, using the companies it owns as support. Here is how that works, and who is paid first when a company is sold.',
+    published: '2026-12-16',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The idea in one paragraph',
+        blocks: [
+          'Net asset value, or NAV, is what a fund’s investments are worth after its debts. A NAV loan is a loan to the fund, or to a company sitting just below it, backed by the value of those investments. The Institutional Limited Partners Association (ILPA), which represents fund investors, describes these facilities as credit backed by the value of the fund’s investments.',
+          'This guide covers the buyout-style private equity fund, the usual borrower in ILPA’s 2024 guidance. Terms vary by fund and lender. The math is illustrative, and none of this is investment advice.',
+        ],
+      },
+      {
+        heading: 'NAV loan or subscription line',
+        blocks: [
+          'Funds also borrow early in life, through a subscription line. The two are easy to confuse because both are loans to the fund. What stands behind them is different.',
+          {
+            type: 'table',
+            head: ['', 'Subscription line', 'NAV loan'],
+            rows: [
+              ['Backed by', 'Money investors have promised and not yet paid in', 'The companies the fund already owns'],
+              ['When', 'Early, while there are commitments left to call', 'Usually later, after most commitments are drawn'],
+              ['Typical shape', 'A short-term revolving line', 'Usually a term loan, often three to five years (PitchBook, 2023)'],
+              ['Cost', 'Usually lower', 'Usually higher (ILPA)'],
+              ['Repaid from', 'Capital calls', 'Sales of companies and other cash from the portfolio'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Step 1: size the loan',
+        blocks: [
+          'The lender looks at the portfolio and lends a modest share of its value. PitchBook’s 2023 note puts a typical loan-to-value ratio between 10% and 25%.',
+          'Take a fund with six companies and a NAV of 500 million dollars. At 12%, the loan is 60 million. That leaves a wide cushion, and the cushion is there because private company values are estimates and the companies cannot be sold in a week.',
+          'A portfolio of many similar-sized companies supports more borrowing than one where a single company is half the value.',
+        ],
+      },
+      {
+        heading: 'Step 2: set up the borrower and the security',
+        blocks: [
+          'ILPA says NAV facilities often involve two special purpose vehicles. One borrows. It owns a second, which holds the fund’s interests in the companies. If the loan defaults, the lender may be able to take the shares of the holding vehicle.',
+          'Proskauer notes that the security almost always includes the bank accounts where distributions from the companies arrive. In practice that is what matters most: when a company is sold, the cash lands in an account the lender has a claim on.',
+        ],
+      },
+      {
+        heading: 'Step 3: put the money to work',
+        blocks: [
+          'The proceeds usually go one of two ways.',
+          {
+            type: 'list',
+            items: [
+              '**Into the portfolio.** Add-on acquisitions, follow-on investment, or refinancing more expensive debt at one of the companies. ILPA cites a Fund Finance Association estimate that 80% of NAV facilities have supported portfolio companies.',
+              '**Out to investors.** The fund pays a distribution before it has sold anything. The same estimate puts this at 20%.',
+            ],
+          },
+          'The second use gets most of the debate, because investors receive borrowed money and not sale proceeds. ILPA adds that such a distribution can be recallable, and often is. The fund may be able to ask for it back.',
+        ],
+      },
+      {
+        heading: 'Step 4: watch the ratio',
+        blocks: [
+          'The loan agreement sets limits, and loan-to-value is the main one. Keep the 60 million dollar loan and suppose the limit is 20%.',
+          {
+            type: 'list',
+            items: [
+              'NAV of 500 million: the ratio is 12%.',
+              'NAV falls to 400 million: the ratio is 15%. Nothing happens yet.',
+              'NAV falls to 280 million: the ratio is about 21%. The limit is broken.',
+            ],
+          },
+          'At that point, ILPA explains, the fund may have to repay part or all of the loan, or cash from the companies may be swept to the lender until the ratio is back in line. Values tend to fall when selling is hardest, so this pressure can arrive at a bad time.',
+        ],
+      },
+      {
+        heading: 'Step 5: repay it from exits',
+        blocks: [
+          'Suppose interest is 10% a year and is added to the loan instead of paid in cash. After two years the fund owes about 72.6 million dollars. Then it sells a company for 150 million.',
+          'The lender is paid first. 72.6 million goes to the loan, and 77.4 million is left for the fund and its investors. Without the loan, the whole 150 million would have been available, but the fund would not have had 60 million to use two years earlier.',
+          'So the question for the loan is simple to ask and hard to answer. Did the 60 million earn more than the 12.6 million it cost?',
+        ],
+      },
+      {
+        heading: 'What it does to the fund’s numbers',
+        blocks: [
+          'DPI is the cash a fund has paid out divided by the cash investors paid in. Say investors have paid in 400 million dollars and received 100 million. DPI is 0.25.',
+          'The fund borrows 60 million and distributes it. DPI rises to 0.40, and no company has been sold. Subtract the loan that still has to be repaid and it is 0.25 again. PitchBook suggests investors run that second calculation. ILPA says early distributions funded this way have a material effect on both IRR and DPI, and its model disclosure asks for net IRR with and without the facility.',
+        ],
+      },
+      {
+        heading: 'The risk that is easy to miss',
+        blocks: [
+          'In a normal buyout each company carries its own debt. If one fails, the others are not on the hook. A NAV loan can be backed by all of them together. ILPA warns that strong companies could be affected by a default, and that the concern is greater when the money is used to support a struggling one.',
+          'Defaults have been rare, according to PitchBook’s 2023 note. The structure still links companies that were separate before.',
+        ],
+      },
+      {
+        heading: 'Does the fund need permission?',
+        blocks: [
+          'It depends on the limited partnership agreement. ILPA points out that older agreements were often written without NAV loans in mind, and that some managers have relied on a general borrowing clause. Its position is that unless the agreement clearly allows the loan, the manager should get consent from the fund’s advisory committee first, whatever the money is for.',
+          {
+            type: 'callout',
+            title: 'Questions a fund investor can ask',
+            text: 'Why this loan and not a sale? How large is it compared with NAV, and what is the limit? Where does the money go? If it funds a distribution, can that be recalled, and does it trigger carry? Which companies support the loan? What do the returns look like without it?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Fund financing conversations run across many chats: a lender on LinkedIn, an investor on WhatsApp, the finance team on Slack. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'ILPA, Guidance on NAV-based facilities (July 25, 2024)',
+        href: 'https://ilpa.org/wp-content/uploads/2024/07/ILPA-Guidance-on-NAV-Facilities-2024.pdf',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'PitchBook, NAVigating considerations and controversies around NAV loans (December 12, 2023)',
+        href: 'https://files.pitchbook.com/website/files/pdf/Q4_2023_PitchBook_Analyst_Note_NAVigating_Considerations_and_Controversies_Around_NAV_Loans.pdf',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'Proskauer, ILPA guidance on NAV facilities',
+        href: 'https://proskauer.com/alert/ilpa-guidance-on-nav-facilities',
+        accessed: '2026-12-16',
+      },
+      {
+        label: 'DLA Piper, ILPA releases new NAV facilities guidance (August 5, 2024)',
+        href: 'https://www.dlapiper.com/en-pt/insights/publications/2024/08/ilpa-releases-new-nav-facilities-guidance',
+        accessed: '2026-12-16',
+      },
+    ],
+  },
   // ── 2026-11-05 ───────────────────────────────────────────────────────────
   {
     slug: 'what-to-write-down-after-every-deal-call',
