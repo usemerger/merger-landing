@@ -1,8 +1,8 @@
 import LegacyHome from './LegacyHome';
 import FunnelHome from './funnel/FunnelHome';
 import {metadata as legacyMetadata} from './LegacyHome';
-const title='Merger — Keep your deals moving.';
-const description='Keep the conversations, people, and next steps behind every deal together. Discover Merger for iPhone, Mac and Windows.';
+const title='Merger — Unified inbox & deal desk for dealmakers';
+const description='Merger: a unified inbox and deal desk for dealmakers. Bring messaging conversations, contacts and next steps together on iPhone, Mac and Windows.';
 export const metadata=process.env.MERGER_FUNNEL_VERSION==='3'?{
   ...legacyMetadata,title:{absolute:title},description,
   openGraph:{...legacyMetadata.openGraph,title,description},
