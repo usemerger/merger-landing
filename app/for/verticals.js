@@ -13,7 +13,7 @@ export const verticals = [
   {
     slug: 'business-brokers',
     name: 'Business brokers',
-    title: 'Merger for business brokers: every buyer conversation on one deal',
+    title: 'Business broker CRM and deal desk | Merger',
     description: 'Business brokers get buyer inquiries on WhatsApp, LinkedIn and Telegram. Merger puts them in one inbox and keeps every buyer, NDA and next step on the listing.',
     headline: 'Every buyer, every app, one listing.',
     intro: 'A listing goes live and the inquiries come from everywhere: a WhatsApp message from a searcher, a LinkedIn note from a PE associate, a Telegram thread from an independent sponsor. Merger keeps all of them in one inbox and on the listing they belong to.',
@@ -39,7 +39,7 @@ export const verticals = [
   {
     slug: 'search-funds',
     name: 'Search funds',
-    title: 'Merger for search funds: run broker outreach without a CRM habit',
+    title: 'Search fund CRM for broker outreach and listings | Merger',
     description: 'Searchers work dozens of brokers across email, LinkedIn and WhatsApp. Merger keeps the brokers, the listings and the next steps on one desk, built from the conversations.',
     headline: 'Brokers, listings and next steps, without the CRM homework.',
     intro: 'A search lives on volume: dozens of brokers, hundreds of teasers, and a few owners worth a second call. Merger keeps the broker relationships and the listings in one place without asking you to log every touch by hand.',
@@ -65,7 +65,7 @@ export const verticals = [
   {
     slug: 'secondaries',
     name: 'Secondaries brokers',
-    title: 'Merger for secondaries brokers: 40 counterparties, one desk',
+    title: 'Secondaries broker software and deal desk | Merger',
     description: 'Pre-IPO secondaries run on WhatsApp, Telegram, Signal and LinkedIn. Merger keeps every buyer, seller, price and next step on one desk, with the conversation attached.',
     headline: 'Forty counterparties. Five apps. One desk.',
     intro: 'A secondary block can have one seller, dozens of interested buyers, and a price that moves across three threads in a day. Merger puts those conversations in one inbox and keeps the deal, the counterparties and the paperwork together.',
@@ -91,7 +91,7 @@ export const verticals = [
   {
     slug: 'real-estate',
     name: 'Real estate investors and syndicators',
-    title: 'Merger for real estate syndicators: from WhatsApp intro to signed docs',
+    title: 'Real estate syndicator deal tracking software | Merger',
     description: 'Real estate raises start with WhatsApp intros and LinkedIn messages. Merger keeps investors, the raise and the documents in one workspace, with your own DocuSign account.',
     headline: 'From the first intro to the signed subscription.',
     intro: 'A raise starts with introductions: an investor forwarded by a friend on WhatsApp, a LinkedIn connection asking for the deck, a group chat of past LPs. Merger keeps those conversations, the investors and the documents in one place.',
@@ -117,7 +117,7 @@ export const verticals = [
   {
     slug: 'family-offices',
     name: 'Family offices',
-    title: 'Merger for family offices: screen co-investment deal flow from group chats',
+    title: 'Family office deal flow software and co-investment inbox | Merger',
     description: 'Family office principals get co-investment offers in a dozen WhatsApp and Telegram groups. Merger flags them for review and keeps sponsors and passes on one desk.',
     headline: 'Deal flow from a dozen group chats, screened on one desk.',
     intro: 'Co-investment offers arrive in sponsor group chats, forwarded decks and one-line WhatsApp messages. Merger brings those channels into one inbox and gives every offer worth a look a place on your desk.',
@@ -143,7 +143,7 @@ export const verticals = [
   {
     slug: 'private-equity',
     name: 'Private equity',
-    title: 'Merger for private equity: add-on sourcing when owners answer LinkedIn',
+    title: 'Private equity add-on sourcing and deal desk software | Merger',
     description: 'Owners and intermediaries reply on LinkedIn and WhatsApp, not email. Merger keeps add-on targets, owners and the people who introduced them on one desk.',
     headline: 'Add-on sourcing where owners actually reply.',
     intro: 'Owner outreach for a roll-up gets answered on LinkedIn, and the best introductions come over WhatsApp from suppliers and advisers. Merger keeps those conversations, the targets and the introducers in one workspace.',
@@ -169,7 +169,7 @@ export const verticals = [
   {
     slug: 'venture',
     name: 'Venture investors',
-    title: 'Merger for venture investors: founder intros from X, LinkedIn and Telegram',
+    title: 'Venture investor deal flow inbox for founder intros | Merger',
     description: 'Seed and angel investors get founder intros on X, LinkedIn, Telegram and Slack. Merger puts them in one inbox and turns the ones worth a meeting into deals.',
     headline: 'Founder intros from every app, on one desk.',
     intro: 'Founders reach you where they found you: an X DM, a LinkedIn note, a scout’s Telegram message, a Slack community thread. Merger keeps those conversations together and gives the companies worth a meeting a place on your desk.',
