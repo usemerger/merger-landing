@@ -7561,6 +7561,319 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-17 ───────────────────────────────────────────────────────────
+  {
+    slug: 'venture-capital-term-sheet-terms-explained-what-founders-and-investors-sign',
+    type: T.list,
+    audience: 'Founders, angels and venture investors',
+    title: 'Venture capital term sheet terms explained: what founders and investors sign',
+    description:
+      'A plain-language list of the terms in a venture capital term sheet: valuation, option pool, liquidation preference, board seats, protective provisions and more.',
+    dek: 'A term sheet is a few pages long and mostly not binding. It still sets who owns what, who gets paid first and who can say no. Here is each term, with the number or question that matters.',
+    published: '2026-12-17',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'What a term sheet is',
+        blocks: [
+          'A term sheet is the outline of an investment. The lead investor and the company agree on the main points, then lawyers turn them into the long documents everyone signs. Carta describes it as mostly nonbinding, and the round is not done until the definitive agreements are signed and the money is wired.',
+          'This list covers a priced round in a US startup, where investors buy preferred stock. Terms differ by country, stage and deal. The examples are illustrative, and none of this is legal advice.',
+        ],
+      },
+      {
+        heading: 'The parts that do bind you',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**No-shop, or exclusivity.** The company stops looking for other investors for a set time. A guide by Hustle Fund to the December 2026 model term sheet from the National Venture Capital Association (NVCA) says the model shows 45 days in brackets, which means the number is open to negotiation.',
+              '**Confidentiality.** The terms stay private. The same guide notes that the model form restricts what the company can disclose, and does not include a matching promise from the investor.',
+            ],
+          },
+          'Signing starts the clock on both. A founder who wants to compare offers has to do it before that moment.',
+        ],
+      },
+      {
+        heading: 'The price terms',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Pre-money valuation.** What the company is said to be worth before the new money goes in.',
+              '**Post-money valuation.** Pre-money plus the investment. Mercury’s example: 2 million dollars invested at 10 million pre-money gives 12 million post-money, so the investor owns about 16.7%.',
+              '**Option pool.** Shares set aside for employees. Mercury says the pool almost always comes out of the pre-money valuation, with 10% typical at seed and 10% to 15% at Series A.',
+            ],
+          },
+          'The pool changes the price more than it seems to. Take the same 2 million at 10 million pre-money, and add a new pool equal to 10% of the company after the round. The investor still owns 16.7%. The pool takes 10%. The existing holders are left with 73.3%, not 83.3%.',
+          'That missing 10% belongs to the existing holders alone. So a higher valuation with a larger pool can leave them with less than a lower valuation with a smaller one.',
+        ],
+      },
+      {
+        heading: 'The terms that decide who gets paid',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Liquidation preference.** The investor’s right to get money back before common shareholders when the company is sold or wound down. Carta, Mercury and the NVCA model all point to the same standard: 1x, non-participating. The investor takes back the amount invested or converts and takes its percentage, whichever is more.',
+              '**Participation.** A participating investor does both. It takes its money back first and then shares in what is left. Mercury suggests pushing back on this, and on any multiple above 1x.',
+              '**Dividends.** Non-cumulative dividends are paid only if the board declares them. Mercury calls that standard. Cumulative dividends build up every year whether or not anyone declares them, and tend to appear in weaker markets.',
+            ],
+          },
+          'Suppose an investor put in 5 million dollars for 20%, and the company sells for 15 million. With a 1x non-participating preference, 20% of the sale is 3 million, so the investor takes its 5 million back instead. Common holders share 10 million.',
+          'Make it participating. The investor takes 5 million, then 20% of the remaining 10 million. That is 7 million in total, and 8 million for everyone else. One word moved 2 million dollars.',
+        ],
+      },
+      {
+        heading: 'The terms that protect a stake later',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Anti-dilution.** If a later round is priced lower, the investor’s conversion price is adjusted. Mercury calls broad-based weighted average the most founder-friendly version, and full ratchet the investor-friendly one.',
+              '**Pro rata rights.** The right to invest in the next round to keep the same ownership percentage. Under the NVCA model it is given to larger holders, called Major Investors, above a share count the parties choose.',
+              '**Conversion.** Preferred stock can turn into common stock. Conversion is usually required at an IPO that meets a minimum size, or when a set share of preferred holders agrees.',
+              '**Pay-to-play.** Investors who skip a later round can lose some of their preferred rights.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'The terms about control',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Board seats.** Carta describes a common early setup of four: two for founders, one for the lead investor and one for an independent member both sides accept. Mercury describes five at Series A, with two founders, one or two investors, and one or two independents.',
+              '**Protective provisions.** A list of actions that need the investors’ consent, even if the board approves. Typical items are selling the company, issuing new stock, taking on significant debt, changing the charter and changing the size of the board.',
+              '**Drag-along.** If the required holders approve a sale, the rest must go along. Mercury says founders often want a high approval threshold here, such as 75% to 80% of all shares.',
+              '**Information rights.** Regular financial reports, and sometimes the right to inspect the books.',
+            ],
+          },
+          'Protective provisions are worth reading slowly. Consent to sell the company is expected. Consent over the annual budget or executive pay reaches into daily operations, and Mercury suggests pushing back on it.',
+        ],
+      },
+      {
+        heading: 'The terms about people and process',
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              '**Founder vesting.** Founders earn their own shares over time, commonly four years with a one-year cliff. A founder who has already worked on the company for two years can ask for credit.',
+              '**Registration rights.** Rules for selling the investor’s shares to the public one day. They do not promise that day will come.',
+              '**Legal fees.** In the NVCA model the company pays reasonable expenses of one investor counsel at closing, with an optional cap. Ask for the cap.',
+              '**Closing conditions.** What has to be finished before the money moves. Carta says due diligence for a Series A typically takes four to six weeks.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How to read one in ten minutes',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Work out the ownership table',
+                text: 'Put the investment, the pre-money valuation and the pool into a small table and write down what each person owns after closing.',
+              },
+              {
+                title: 'Run a low sale',
+                text: 'Pick a sale price below the post-money valuation and see who gets what. Preferences matter most there.',
+              },
+              {
+                title: 'List who can say no',
+                text: 'Write down every decision that needs investor consent, and who gives it.',
+              },
+              {
+                title: 'Check the dates',
+                text: 'How long is the no-shop, and is the expected closing date inside it?',
+              },
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask before signing',
+            text: 'Is the pool counted before or after the money? Is the preference 1x and non-participating? Which decisions need investor consent? How long is the no-shop? Is there a cap on the investor’s legal fees?',
+          },
+          'A lawyer who works on venture rounds should read it before you sign. The terms agreed here tend to become the starting point for every later round.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A round often runs through many chats at once: one investor on WhatsApp, another on LinkedIn, the team on Slack. In Merger, the messaging accounts you connect sit in one inbox, introductions can be saved to the Rolodex linked to the message they came from, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Carta, Term sheets (October 7, 2026)',
+        href: 'https://carta.com/learn/startups/fundraising/term-sheets/',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'Mercury, The venture capital term sheet (updated May 25, 2026)',
+        href: 'https://mercury.com/blog/the-venture-capital-term-sheet',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'Hustle Fund, NVCA term sheet: an investor’s guide (December 11, 2026)',
+        href: 'https://www.hustlefund.vc/post/nvca-term-sheet-guide-for-investors',
+        accessed: '2026-12-17',
+      },
+    ],
+  },
+  {
+    slug: 'business-broker-vs-ma-advisor-vs-investment-banker-who-sells-what-and-how-each-is-paid',
+    type: T.comparison,
+    audience: 'Business owners, brokers and buyers',
+    title: 'Business broker vs M&A advisor vs investment banker: who sells what, and how each is paid',
+    description:
+      'Business broker, M&A advisor or investment banker? Compare typical deal sizes, fees, buyers and sale process, with illustrative math and questions to ask.',
+    dek: 'All three sell companies for a living. They differ in the size of company they take, the way they find buyers and the way they charge. The titles overlap, so compare the work and not the business card.',
+    published: '2026-12-17',
+    readMinutes: 6,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The short version',
+        blocks: [
+          'A business broker usually sells small, owner-run companies, often by listing them. An M&A advisor usually sells larger private companies by contacting a chosen set of buyers. An investment banker runs the biggest and most complex sales, and may also raise capital.',
+          'No rule fixes the lines between them. The sources below disagree on the cutoffs, and several are written by firms that sell companies themselves. Treat every range as a starting point. The focus is the United States, the math is illustrative, and none of this is legal advice.',
+          {
+            type: 'table',
+            head: ['', 'Business broker', 'M&A advisor', 'Investment banker'],
+            rows: [
+              ['Typical size', 'EBITDA of about 250,000 to 2 million dollars (Axial)', 'EBITDA of 1 million and up (Axial); deals of 5 to 75 million (Exit Promise)', 'Often 100 million and up (Exit Promise), though other sources go much lower'],
+              ['Success fee', 'Commonly 10% to 12% (Exit Promise)', 'About 2% to 6%, falling as size grows (Exit Promise)', 'About 1% to 2% above 100 million (Exit Promise)'],
+              ['Upfront fee', 'Often none, sometimes a modest one', 'Usually a retainer', 'Usually a retainer, often with a minimum success fee'],
+              ['How buyers are found', 'Public listings and existing contacts', 'Outreach to a chosen list', 'Targeted outreach with bid deadlines'],
+              ['Usual buyers', 'Individuals, searchers, local operators', 'Strategic buyers and investors', 'Strategic acquirers, private equity, family offices'],
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How a business broker works',
+        blocks: [
+          'The broker prepares a short profile that hides the company’s name, posts it on listing sites and sends it to a large group of buyers. Interested people get in touch, sign a confidentiality agreement and learn more. PCE, an investment bank, describes the broker’s process as sequential: talks with one or a few buyers at a time.',
+          'That suits a company an individual could buy and run, such as a shop, a trades business or a small agency. The buyer pool is wide and hard to list by name, so public marketing makes sense.',
+          'The broker is usually paid only when the sale closes. This keeps the cost low for the owner up front. It also means the broker’s time is limited, because unsold listings pay nothing.',
+        ],
+      },
+      {
+        heading: 'How an M&A advisor works',
+        blocks: [
+          'An advisor builds a list of likely buyers and approaches them directly. The company is written up in a longer document, the confidential information memorandum, which Exit Promise says can take weeks or even months to prepare. Buyers are then given a date to send a letter of interest, so offers arrive together and can be compared.',
+          'Axial reports that just over 70% of M&A advisors charged some kind of engagement fee in 2023. Exit Promise puts a typical upfront retainer at 25,000 to 50,000 dollars and adds that most firms set a minimum success fee.',
+        ],
+      },
+      {
+        heading: 'How an investment banker works',
+        blocks: [
+          'The process looks like the advisor’s, with more people and more structure. Teasers go out without the company’s name, buyers sign an NDA, and deadlines are set to keep several bidders moving at once. PCE says the goal of those deadlines is competitive tension.',
+          'The entry point is the most disputed number in this comparison. Exit Promise says most investment banks will not take a deal under 100 million dollars. An older For Dummies excerpt puts the line at 10 million of revenue. PCE says there is no universal threshold, and that complexity and the type of buyer matter more.',
+        ],
+      },
+      {
+        heading: 'The same sale, priced three ways',
+        blocks: [
+          'Illustrative fees at the rates above. Real agreements differ.',
+          {
+            type: 'list',
+            items: [
+              '**A 1 million dollar sale with a broker at 10%.** The fee is 100,000 dollars, due at closing.',
+              '**An 8 million dollar sale with an advisor at 5%.** The success fee is 400,000. If a 40,000 retainer was paid and the agreement credits it, 360,000 is due at closing.',
+              '**A 150 million dollar sale with a bank at 1.5%.** The fee is 2.25 million.',
+            ],
+          },
+          'The percentage falls while the fee in dollars rises. That is why minimum fees matter. Suppose an advisor has a minimum of 300,000 and the company sells for 4 million. At 5% the fee would be 200,000, but the owner pays 300,000, which is 7.5%.',
+        ],
+      },
+      {
+        heading: 'Do they need a license?',
+        blocks: [
+          'Selling a company can mean selling its stock, and stock is a security. People who do that for a fee may have to register as broker-dealers. Since March 29, 2023, a federal exemption covers many sales of smaller private companies.',
+          'Foley Hoag’s July 2026 summary gives the main limits. The company must not report publicly, and in the fiscal year before the broker was hired it must have had EBITDA under 25 million dollars or gross revenue under 250 million. The buyer must end up controlling and actively running the business.',
+          'Some activities fall outside the exemption. They include holding the buyer’s or seller’s money, providing the financing, putting together a group of buyers, and representing both sides without written disclosure and consent.',
+          'The exemption is federal only. States have their own rules, and some may ask for registration or a notice filing. An owner can simply ask the adviser which rule they rely on, and check the answer with a lawyer.',
+        ],
+      },
+      {
+        heading: 'Which one fits',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Picture the buyer',
+                text: 'If it is a person who will run the business, start with brokers. If it is a company or a fund, start with advisors.',
+              },
+              {
+                title: 'Look at the earnings',
+                text: 'Between about 1 and 2 million dollars of EBITDA, brokers and advisors overlap. Talk to both.',
+              },
+              {
+                title: 'Ask how public it can be',
+                text: 'A listing hides the name, but staff and competitors may still guess. Direct outreach reaches fewer people.',
+              },
+              {
+                title: 'Compare total cost',
+                text: 'Work out the fee in dollars at a low, middle and high price, including the retainer and the minimum.',
+              },
+            ],
+          },
+          {
+            type: 'callout',
+            title: 'Questions to ask any of them',
+            text: 'What have you sold in my industry and size in the past two years? Who exactly will work on this? Is the retainer credited against the success fee? What is the minimum? How long is the agreement, and what do I owe if I sell to someone you introduced after it ends?',
+          },
+        ],
+      },
+      {
+        heading: 'If you are the buyer',
+        blocks: [
+          'The type of seller’s adviser tells you what to expect. With a broker you may be the only serious buyer for a while, and speed and proof of funds count. With an advisor or a bank, expect deadlines, other bidders and less room to ask for time. In each case the adviser is hired and paid by the seller.',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'Whoever sells the company, the early conversations tend to happen in chats: a buyer on LinkedIn, an owner on WhatsApp, a co-broker on Telegram. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Axial, Business broker vs M&A advisor (updated June 20, 2025)',
+        href: 'https://www.axial.net/forum/business-broker-vs-ma-advisor/',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'Exit Promise, Business sale advisor (updated November 11, 2024)',
+        href: 'https://exitpromise.com/business-sale-advisor/',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'PCE, Business broker vs investment banker (updated August 24, 2026)',
+        href: 'https://www.pcecompanies.com/resources/business-broker-vs-investment-banker',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'For Dummies, M&A business brokers and investment bankers (March 26, 2016)',
+        href: 'https://www.dummies.com/article/business-careers-money/business/mergers-acquisitions/ma-business-brokers-and-investment-bankers-177781',
+        accessed: '2026-12-17',
+      },
+      {
+        label: 'Foley Hoag, The M&A broker exemption (July 30, 2026)',
+        href: 'https://foleyhoag.com/news-and-insights/publications/alerts-and-updates/2026/july/the-m-a-broker-exemption/',
+        accessed: '2026-12-17',
+      },
+    ],
+  },
   // ── 2026-11-13 ───────────────────────────────────────────────────────────
   {
     slug: 'what-to-put-in-a-blind-teaser-you-send-in-chat',
