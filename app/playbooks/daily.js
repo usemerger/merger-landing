@@ -7874,6 +7874,338 @@ export const daily = [
       },
     ],
   },
+  // ── 2026-12-18 ───────────────────────────────────────────────────────────
+  {
+    slug: 'section-363-sale-walkthrough-buying-a-company-out-of-bankruptcy',
+    type: T.useCase,
+    audience: 'Business buyers, private equity and M&A advisors',
+    title: 'Section 363 sale walkthrough: buying a company out of bankruptcy',
+    description:
+      'An illustrative walkthrough of a Section 363 bankruptcy sale: the first bid, the break-up fee, the auction, the contracts you keep, and what the sale order protects.',
+    dek: 'A competitor files for Chapter 11 and its business is for sale. A walkthrough of how the first bidder sets the floor, why everyone else gets a turn, and what the winner really takes home.',
+    published: '2026-12-18',
+    readMinutes: 7,
+    illustrative: true,
+    sections: [
+      {
+        heading: 'The deal',
+        blocks: [
+          'Marcus runs a regional packaging distributor. One of his competitors, a company with two warehouses and about 30 million dollars of sales, has run out of cash and is about to file for Chapter 11. Its banker messages Marcus on LinkedIn: would he bid for the business?',
+          'In the United States a company in bankruptcy can sell its assets under Section 363 of the Bankruptcy Code. The sale happens in public, with a judge’s approval, and usually quickly. Troutman Pepper Locke says these sales often happen between 45 and 90 days after the case is filed.',
+          'This walkthrough follows one sale from the first call to closing. The names and figures are illustrative, courts differ, and none of this is legal advice.',
+        ],
+      },
+      {
+        heading: 'Step 1: decide whether to go first',
+        blocks: [
+          'The seller wants a buyer signed up before the filing. That first bidder is called the stalking horse. Its offer sets the floor, and everyone else has to beat it.',
+          'Going first has a cost. Marcus will pay lawyers and accountants to study the business, and then his price will be shown to his competitors. So he asks for two protections, which the court has to approve.',
+          {
+            type: 'list',
+            items: [
+              '**A break-up fee.** Goodwin’s 2024 primer puts it typically at 3% to 5% of the stalking horse’s price, and notes that many bankruptcy courts, including Delaware, cap it at 3% of the cash price.',
+              '**Expense reimbursement.** His legal costs are paid back up to a cap if somebody else wins.',
+            ],
+          },
+          'Marcus offers 10 million dollars in cash. His break-up fee is 3%, or 300,000, and his expenses are covered up to 150,000. If he loses, he is owed up to 450,000 for having gone first.',
+        ],
+      },
+      {
+        heading: 'Step 2: the court sets the rules',
+        blocks: [
+          'The company files its case and asks the judge to approve the bidding procedures. Goodwin says that hearing is typically at least 21 days after the request is filed. The procedures are the rulebook for the sale: what a bid must contain, when bids are due, how contracts will be handled, and the dates of the auction and the sale hearing.',
+          'They also set the minimum overbid. Here the first competing bid must be at least 10.55 million dollars. That covers Marcus’s 10 million, the 450,000 he could be owed, and 100,000 on top, so that the company is better off even after paying him.',
+        ],
+      },
+      {
+        heading: 'Step 3: other buyers qualify',
+        blocks: [
+          'Not everyone can walk into the auction. According to Goodwin, a qualified bid usually includes:',
+          {
+            type: 'list',
+            items: [
+              'A signed purchase agreement that stays open until a sale closes.',
+              'A refundable deposit, usually 5% to 10% of the price.',
+              'Proof that the bidder can pay.',
+              'A list of the contracts the bidder wants to take over.',
+              'Statements that the bid does not depend on financing or more diligence, that the bidder has not colluded with anyone, and that it will serve as the back-up bidder if it comes second.',
+            ],
+          },
+          'Read that list again as a buyer. There is no financing condition and no second look at the books. The work has to be finished before the deadline.',
+          'One other distributor qualifies. So does a possible bidder with no need for cash: the company’s bank. A secured lender can generally bid the debt it is owed instead of money, which is called a credit bid. The bank is owed 8 million dollars, less than Marcus’s offer, so it stays out and waits to be paid.',
+        ],
+      },
+      {
+        heading: 'Step 4: the auction',
+        blocks: [
+          'The company announces the leading bid, and the bidders raise it in set steps. The goal is the highest or otherwise best offer. Troutman notes that a lower cash offer sometimes wins, although it is unusual. A bid that takes on more of the company’s contracts or can close sooner may be worth more than a slightly bigger check.',
+          {
+            type: 'table',
+            head: ['Round', 'Bidder', 'Cash bid, in dollars'],
+            rows: [
+              ['Opening', 'Marcus', '10 million'],
+              ['1', 'Rival distributor', '10.55 million'],
+              ['2', 'Marcus', '10.8 million'],
+              ['3', 'Rival distributor', '11 million'],
+              ['4', 'Marcus', '11.2 million'],
+            ],
+          },
+          'The rival stops. Marcus wins at 11.2 million, and the rival becomes the back-up bidder. Since he won, no break-up fee is paid. Had he stopped at 10.8 million, he would have gone home with his fee and his expenses, and without the company.',
+        ],
+      },
+      {
+        heading: 'Step 5: choose the contracts',
+        blocks: [
+          'This is the part first-time buyers underestimate. Marcus is buying assets, and he can pick which contracts come with them. Many contracts say they cannot be assigned without consent. In bankruptcy those clauses are generally unenforceable, with exceptions.',
+          'There is a price. Past defaults on each contract he takes have to be fixed, which is called the cure. He also has to show the other side that he can perform from now on. The parties to those contracts are told the cure amount and get a deadline to object.',
+          {
+            type: 'list',
+            items: [
+              'Warehouse lease, two months of rent overdue: 90,000 dollars.',
+              'Forklift lease: 15,000.',
+              'Supply agreement with the largest vendor: 140,000.',
+              'Total cure: 245,000.',
+            ],
+          },
+          'The second warehouse is half empty, so he leaves that lease behind. Who pays the cure is part of the negotiation. Here it is Marcus, so his real price is 11.445 million dollars before his own fees.',
+        ],
+      },
+      {
+        heading: 'Step 6: the sale hearing',
+        blocks: [
+          'The hearing usually comes within days of the auction. The company has to show a sound business reason for the sale, and that the winning bid was the highest or best offer, reached in good faith and at arm’s length. Creditors and landlords can object.',
+          'If the judge approves, the sale order is the document Marcus has been paying for. It does three things:',
+          {
+            type: 'list',
+            items: [
+              '**Clean title.** The assets can be sold clear of liens and claims when one of the legal conditions is met. The old liens generally attach to the sale money, so the bank is paid from that.',
+              '**Protection on appeal.** If the court finds that Marcus bought in good faith, undoing the sale later becomes very hard unless somebody obtained a stay first.',
+              '**A record of a fair process.** The order usually says the price was fair and nobody colluded. A court can unwind a sale that bidders rigged.',
+            ],
+          },
+          'Bankruptcy rules pause a sale order for 14 days, but Troutman says courts often waive that, and sales often close within a day or so of approval.',
+        ],
+      },
+      {
+        heading: 'What the order does not do',
+        blocks: [
+          'Clear of claims does not mean clear of everything. Between them, Goodwin and the National Law Review list claims that may survive, including environmental, pension, product liability and some intellectual property claims. Notice matters too. A creditor who was never told about the sale may have a way to challenge it.',
+          'The other gap is recourse. Assets are sold as is, with few promises and no indemnity after closing. In an ordinary purchase, a seller who was wrong about the inventory might owe money back. Here there is nobody to send the bill to. Marcus priced that in when he bid.',
+          {
+            type: 'callout',
+            title: 'Questions to ask before you bid',
+            text: 'Can I finish diligence before the bid deadline? What would it cost to cure the contracts I need? Who holds the first lien, and could they credit bid? Which liabilities could follow the assets anyway? What is my limit, fees and cure included?',
+          },
+        ],
+      },
+      {
+        heading: 'The point',
+        blocks: [
+          'A buyer in a 363 sale trades one kind of safety for another. It gives up the indemnity, the second look and the private negotiation. It gets speed, a choice of contracts and a court order. That trade works best for a buyer who already knows the business, which is why the first call so often goes to a competitor.',
+          'For another route through a court, see [buying a property from a court-appointed receiver](/playbooks/receivership-sale-walkthrough-buying-a-property-from-a-court-appointed-receiver).',
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'A sale this fast runs on messages: a banker on LinkedIn, a landlord on WhatsApp, the deal team on Slack. In Merger, the messaging accounts you connect sit in one inbox, and with your own Anthropic API key Claude can flag a conversation as a possible deal for you to review and approve onto the Deal Desk, with the conversation attached.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'Goodwin, Top 10 questions about bankruptcy sales (May 29, 2024)',
+        href: 'https://goodwinlaw.com/en/insights/publications/2024/05/insights-finance-frg-top-10-questions-about-bankruptcy-sales',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'Troutman Pepper Locke, What is a Section 363 bankruptcy sale and how does the process work? (December 7, 2023)',
+        href: 'https://www.troutman.com/insights/what-is-a-section-363-bankruptcy-sale-and-how-does-the-process-work/?pdf=display',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'National Law Review, The practical guide to a 363 asset sale (October 20, 2025)',
+        href: 'https://natlawreview.com/article/practical-guide-363-asset-sale',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'Mayer Brown, Section 363 sales considerations (April 23, 2025)',
+        href: 'https://www.mayerbrown.com/en/pdf/insights/publications/2025/04/section-363-sales-considerations',
+        accessed: '2026-12-18',
+      },
+    ],
+  },
+  {
+    slug: 'how-regulation-crowdfunding-works-raising-money-from-the-public-online',
+    type: T.guide,
+    audience: 'Founders, small business owners and early-stage investors',
+    title: 'How Regulation Crowdfunding works: raising money from the public online',
+    description:
+      'A step-by-step guide to a US Regulation Crowdfunding raise: the 5 million dollar cap, Form C, investor limits, the target and deadline, and the reports owed afterward.',
+    dek: 'Most private raises are closed to ordinary investors. This one is open to them, with limits on both sides. Here is how a raise runs, from the first post to the annual report.',
+    published: '2026-12-18',
+    readMinutes: 7,
+    illustrative: false,
+    sections: [
+      {
+        heading: 'The idea in one paragraph',
+        blocks: [
+          'In the United States, a company that sells shares or notes must register the sale with the Securities and Exchange Commission (SEC) or fit an exemption. Regulation Crowdfunding is one of those exemptions. A company can raise up to 5 million dollars in any 12 months, through a registered website, from people who do not have to be wealthy.',
+          'The figures below come from the SEC’s guidance and the rule text as read on December 18, 2026. They are adjusted from time to time, so check the current rule before relying on one. The examples are illustrative, and this is not legal or investment advice.',
+        ],
+      },
+      {
+        heading: 'Step 1: check that the company qualifies',
+        blocks: [
+          'Some companies cannot use it. The SEC’s list includes:',
+          {
+            type: 'list',
+            items: [
+              'Companies not organized in the United States.',
+              'Companies that already file public reports with the SEC.',
+              'Certain investment companies.',
+              'Companies disqualified because of past misconduct by the people behind them.',
+              'Companies that used the exemption before and did not file their annual reports in the last two years.',
+              'Companies with no specific business plan, or whose plan is to merge with a company they have not identified.',
+            ],
+          },
+          'That last one matters to dealmakers. A shell raising money to go and find an acquisition does not fit.',
+        ],
+      },
+      {
+        heading: 'Step 2: pick one platform',
+        blocks: [
+          'The whole raise has to run through a single online platform. The platform must be a broker-dealer or a funding portal, registered with the SEC and with FINRA, which oversees brokers. A company cannot take investments through its own website, and it cannot run the same raise on two platforms.',
+          'Before choosing, ask what the platform charges, whether it takes part of its fee in securities, and what it needs from you before launch.',
+        ],
+      },
+      {
+        heading: 'Step 3: prepare Form C',
+        blocks: [
+          'Form C is the disclosure document. It is filed with the SEC and shown to investors on the platform. It covers the business, the officers and directors, anyone who owns 20% or more, how the money will be used, the price or how it will be set, the target amount, the deadline, deals with insiders, and the company’s financial condition.',
+          'The financial statements depend on the size of the raise, counting what the company has raised this way over the past 12 months.',
+          {
+            type: 'table',
+            head: ['Amount, in dollars', 'Financial statements'],
+            rows: [
+              ['124,000 or less', 'Certified by the chief executive, with certain tax return figures'],
+              ['Over 124,000, up to 618,000', 'Reviewed by an independent accountant'],
+              ['Over 618,000, up to 1,235,000, first raise', 'Reviewed'],
+              ['Over 618,000, not the first raise', 'Audited'],
+              ['Over 1,235,000', 'Audited'],
+            ],
+          },
+          'If better statements already exist, such as an audit, they generally have to be used. A review costs less than an audit, so many first raises are sized with that line in mind.',
+        ],
+      },
+      {
+        heading: 'Step 4: be careful what you post',
+        blocks: [
+          'Before filing, a company may ask the public whether there is interest. The message has to say that no money is being asked for, that none will be accepted, and that saying yes commits nobody to anything. Those materials are then filed with Form C.',
+          'After launch, an ad that mentions the terms has to stay short. It can say that the raise is happening, name the platform and link to it, give the terms, and describe the business briefly. The full story belongs on the platform, where every investor sees the same thing. Anyone paid to promote the raise has to disclose it each time.',
+        ],
+      },
+      {
+        heading: 'Step 5: know how much each person can invest',
+        blocks: [
+          'Investors who are not accredited have a limit. It covers everything they invest through Regulation Crowdfunding in 12 months, across all companies.',
+          {
+            type: 'list',
+            items: [
+              '**Income or net worth under 124,000 dollars:** the greater of 2,500 dollars, or 5% of whichever is higher, income or net worth.',
+              '**Both at 124,000 or more:** 10% of whichever is higher, up to 124,000 in total.',
+              '**Accredited investors:** the rule sets no such limit.',
+            ],
+          },
+          'Two examples. Ana earns 80,000 a year and has a net worth of 50,000. Her limit is 5% of 80,000, or 4,000 dollars. Ben earns 150,000 and has a net worth of 300,000. His limit is 10% of 300,000, or 30,000. A primary home does not count toward net worth here.',
+        ],
+      },
+      {
+        heading: 'Step 6: run to the target and the deadline',
+        blocks: [
+          'Every raise has a target amount and a deadline. Say a bakery sets a target of 150,000 dollars, agrees to accept up to 600,000, and gives itself 90 days.',
+          {
+            type: 'steps',
+            items: [
+              {
+                title: 'Commitments come in',
+                text: 'An investor can cancel for any reason until 48 hours before the deadline. Until then, a commitment is not final.',
+              },
+              {
+                title: 'Something important changes',
+                text: 'The bakery loses its main location. It has to amend the filing, and every investor must confirm again within five business days. Anyone who does not is cancelled and refunded.',
+              },
+              {
+                title: 'It reaches the target early',
+                text: 'The bakery can close before day 90, but only if the raise has been open at least 21 days and investors get at least five business days’ notice of the new date.',
+              },
+              {
+                title: 'It misses the target',
+                text: 'If the raise is not completed, investors get their money back. The company does not keep a partial amount.',
+              },
+            ],
+          },
+          'That is why the target is usually set well below what the company hopes for. It should be the smallest amount that makes the plan work, because the company may have to carry it out with exactly that.',
+        ],
+      },
+      {
+        heading: 'Step 7: plan for a long list of owners',
+        blocks: [
+          'Suppose 400 people invest an average of 1,000 dollars. The bakery has 400,000 dollars and 400 new names to keep informed. Later investors may ask how those holders vote and who speaks for them.',
+          'One answer is a crowdfunding vehicle, a separate entity that holds the investment so that a single name appears on the company’s ownership list. The company and the vehicle file one Form C together. Whether it suits a raise is a question for a securities lawyer.',
+          'Investors should plan for a long wait. The securities generally cannot be resold for a year, with exceptions such as a sale back to the company or to an accredited investor. After that there may still be no buyer.',
+        ],
+      },
+      {
+        heading: 'After the raise: the yearly report',
+        blocks: [
+          'The company files an annual report, Form C-AR, within 120 days of the end of its fiscal year and posts it on its website. It does not need an audit or a review for this. Missing it can shut the company out of raising this way again.',
+          'The duty can end. Common ways out are having filed at least one report with fewer than 300 holders of record, or having filed three with total assets of 10 million dollars or less.',
+        ],
+      },
+      {
+        heading: 'When it fits',
+        blocks: [
+          'It suits a company whose customers would like to own a piece of it, and which can explain itself to strangers in plain language. It suits a company less well when a handful of investors could fund the whole round, since a private placement then means fewer owners and less public disclosure. Our guide to [what a private placement memorandum contains](/playbooks/private-placement-memorandum-sections-explained-what-a-syndication-investor-reads) covers that side.',
+          {
+            type: 'callout',
+            title: 'Questions to settle before launch',
+            text: 'What is the smallest amount that makes the plan work? Which financial statements will we need, and how long will they take? What does the platform charge? Who will answer investor questions every day? Who will write the annual report next spring?',
+          },
+        ],
+      },
+      {
+        heading: 'Where Merger fits',
+        blocks: [
+          'The raise itself has to happen on the platform. The conversations around it, with lawyers, accountants, partners and future investors, happen across WhatsApp, LinkedIn and Slack. In Merger, the messaging accounts you connect sit in one inbox, and introductions can be saved to the Rolodex, linked to the message they came from.',
+          WORTH_KNOWING,
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: 'SEC, Regulation Crowdfunding: guidance for issuers (updated July 21, 2025)',
+        href: 'https://www.sec.gov/resources-small-businesses/regulation-crowdfunding-guidance-issuers',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'eCFR, 17 CFR 227.100, Crowdfunding exemption and requirements',
+        href: 'https://www.ecfr.gov/current/title-17/chapter-II/part-227/subpart-A/section-227.100',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'eCFR, 17 CFR 227.304, Completion of offerings, cancellations and reconfirmations',
+        href: 'https://www.ecfr.gov/current/title-17/chapter-II/part-227/subpart-C/section-227.304',
+        accessed: '2026-12-18',
+      },
+      {
+        label: 'Investor.gov, Updated investor bulletin on crowdfunding investment limits (October 14, 2022)',
+        href: 'https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-53',
+        accessed: '2026-12-18',
+      },
+    ],
+  },
   // ── 2026-11-03 ───────────────────────────────────────────────────────────
   {
     slug: 'what-to-check-before-you-forward-a-deal',
