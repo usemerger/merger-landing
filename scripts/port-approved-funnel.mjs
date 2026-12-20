@@ -26,12 +26,14 @@ $('[src],[data-src],[poster],[href]').each((_,e)=>{for(const attr of ['src','dat
 $('a[href*="review"], [data-tray-export], [data-vault-export]').remove();
 const review=$('#review-index');review.nextAll().remove();review.remove();
 $('header.nav,.review-dock,#screen-dialog').remove();
-const ids={context:['deal-desk'],workflow:['documents'],confidence:['faq'],start:['pricing','waitlist','download']};
+const ids={context:['deal-desk'],workflow:['documents'],confidence:['faq'],start:['enterprise','pricing','waitlist','download']};
 for(const [section,aliases] of Object.entries(ids))for(const id of aliases)$(`#${section}`).prepend(`<span id="${id}" class="funnel-anchor" aria-hidden="true"></span>`);
 $('img').each((_,e)=>{if(!$(e).attr('fetchpriority'))$(e).attr('loading','lazy');});
 $('.footer-column').first().append('<a href="/for">Who it’s for</a><a href="/playbooks">Playbooks</a>');
 const faq=$('.faq-list details').map((_,e)=>({question:$(e).find('summary').text().trim(),answer:$(e).find('p').text().trim()})).get();
 const offer=$('#start');const purchase=offer.find('.offer-purchase');purchase.replaceWith('<div data-react-purchase></div>');
+offer.find('.offer-heading').html('<h2 id="start-heading" data-offer-text="headline">Choose your plan</h2>');
+offer.find('.offer-panel,.offer-guarantee,.offer-disclosures').wrapAll('<div data-plan-tabs></div>');
 const footer=$('#footer').remove();
 // Remove the offer from main and split its React purchase slot independently.
 offer.remove();

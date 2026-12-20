@@ -8,7 +8,7 @@ export default function Purchase(){
  useEffect(()=>{setRef(captureRef());},[]);
  const terms=offerTerms(interval);
  return <div className="offer-purchase">
-  <h3>Choose how you make it yours.</h3><p>Messaging, Deal Desk, and Rolodex included.</p>
+  <h3>Individual</h3><p>Messaging, Deal Desk, and Rolodex included.</p>
   <fieldset className="offer-options"><legend>Compare membership billing</legend>
    {[{value:'month',name:'Monthly',price:ALPHA_OFFER.priceLabel,total:ALPHA_OFFER.priceLabel,period:'monthly',saving:'Monthly flexibility'},
     {value:'year',name:'Annual',price:ANNUAL_OFFER.monthlyEquivalentLabel,total:ANNUAL_OFFER.priceLabel,period:'yearly',saving:ANNUAL_OFFER.savingsLabel}].map(plan=><label className="offer-option" key={plan.value}>

@@ -4,13 +4,14 @@ import { verticals } from './for/verticals';
 const SITE = 'https://usemerger.com';
 
 // Bump when homepage, pricing or legal copy changes, so crawlers recheck.
-const SITE_UPDATED = '2026-12-16';
+const SITE_UPDATED = '2026-12-19';
 
 // Public, indexable pages only. Account, auth, admin, invite and desktop pages
 // are deliberately absent; several of them also send noindex headers.
 export default function sitemap() {
   const pages = [
     { path: '/', priority: 1 },
+    { path: '/enterprise/contact', priority: 0.7 },
     { path: '/for', priority: 0.8 },
     { path: '/playbooks', priority: 0.8 },
     { path: '/developers', priority: 0.5 },

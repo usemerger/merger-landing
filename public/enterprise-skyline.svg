@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none">
+  <defs>
+    <linearGradient id="glass" x2="0.25" y2="1">
+      <stop stop-color="#efdaab" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1c1913" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="wire" x2="0" y2="1">
+      <stop stop-color="#ffedc4"/>
+      <stop offset=".58" stop-color="#dbbc7f"/>
+      <stop offset="1" stop-color="#998258"/>
+    </linearGradient>
+    <radialGradient id="fade">
+      <stop offset=".38" stop-color="white"/><stop offset="1"/>
+    </radialGradient>
+    <mask id="field"><path fill="url(#fade)" d="M0 0h560v400H0z"/></mask>
+    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0 64 16 32 32 0 16Z" stroke="#d6b677" stroke-width=".6"/>
+    </pattern>
+    <pattern id="panes" width="12" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0h12" stroke="#d6b677" opacity=".6" stroke-width=".9"/>
+    </pattern>
+    <g id="tower" stroke-linejoin="round">
+      <path d="M0 0 72-36 144 0v192l-72 36-72-36Z" fill="#1c1b17"/>
+      <path d="M0 0 72-36 144 0 72 36Z" fill="#393328" stroke="#ead2a0"/>
+      <path d="M16 0 72-28 128 0 72 28Z" stroke="#ebd4a3" opacity=".48"/>
+      <g transform="skewY(26.565)">
+        <path d="M0 0h72v192H0z" fill="url(#glass)"/>
+        <path d="M0 0h72v192H0z" fill="url(#panes)" stroke="url(#wire)"/>
+        <path d="M0 16h72M0 64h72M0 128h72M0 176h72" stroke="#d5b778" opacity=".54"/>
+        <path d="M14 34h8v11h-8zM38 66h8v11h-8zM50 66h8v11h-8zM26 114h8v11h-8zM2 146h8v11H2zM50 162h8v11h-8z" fill="#e5c78c" opacity=".45"/>
+      </g>
+      <g transform="translate(72 36) skewY(-26.565)">
+        <path d="M0 0h72v192H0z" fill="#12110f"/>
+        <path d="M0 0h72v192H0z" fill="url(#panes)" stroke="url(#wire)"/>
+        <path d="M24 0v192M48 0v192" stroke="#f9d99a" opacity=".45"/>
+        <path d="M2 18h8v11H2zM38 34h8v11h-8zM50 34h8v11h-8zM14 82h8v11h-8zM38 130h8v11h-8zM50 178h8v11h-8z" fill="#e5c78c" opacity=".33"/>
+      </g>
+    </g>
+  </defs>
+  <g mask="url(#field)">
+    <path d="M0 0h560v400H0z" fill="url(#grid)" opacity=".18"/>
+    <g stroke="#d5b676" opacity=".6">
+      <path d="m0 192 288 144 272-136M0 240l288-144 272 136M64 336l414-207M64 128l416 208" stroke-dasharray="3 5"/>
+      <path d="M128 80v192M288 0v368M448 80v208" opacity=".35"/>
+    </g>
+  </g>
+  <path d="m80 242 200 100 200-100-200-100Z" stroke="#daba79" opacity=".55"/>
+  <path d="m80 242v9l200 100 200-100v-9M280 342v9" stroke="#daba79" opacity=".38"/>
+  <use href="#tower" x="208" y="87"/>
+  <use href="#tower" transform="translate(316 150) scale(.79 .56)"/>
+  <use href="#tower" transform="translate(130 172) scale(.78 .48)"/>
+  <use href="#tower" transform="translate(226 237) scale(.75 .36)"/>
+  <path d="m280 21 2 8 8 2-8 2-2 8-2-8-8-2 8-2ZM428 90l1.5 6 6 1.5-6 1.5-1.5 6-1.5-6-6-1.5 6-1.5ZM138 123l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#f8e1af"/>
+</svg>

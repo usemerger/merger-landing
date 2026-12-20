@@ -1,0 +1,89 @@
+/* Pricing sits inside the homepage's scroll container. Keep native hidden
+   semantics so inactive links, radios and guarantees leave the tab order. */
+@scope (.funnel-home) {
+  #start.offer-section { padding-top: 82px; }
+  #start .offer-heading { margin-bottom: 28px; }
+  #start .offer-heading h2 { font-size: clamp(40px, 5vw, 68px); }
+  .plans { max-width: 1120px; margin-inline: auto; }
+  .plan-tabs {
+    display: grid; grid-template-columns: 37% 63%; position: relative; isolation: isolate;
+    margin-inline: auto; width: min(100%, 344px); padding: 4px; border-radius: 14px;
+    background: #1a1a1a; box-shadow: inset 0 0 0 1px #303030;
+  }
+  .plan-tabs::before {
+    content: ""; position: absolute; inset: 4px auto 4px 4px; width: calc((100% - 8px) * .37);
+    border-radius: 10px; background: #393939; box-shadow: 0 2px 4px #0003, inset 0 1px #ffffff12;
+    transition: left 230ms var(--ease-out), width 230ms var(--ease-out); z-index: -1;
+  }
+  .plan-tabs:has(button:last-child[aria-selected="true"])::before {
+    left: calc(4px + (100% - 8px) * .37); width: calc((100% - 8px) * .63);
+  }
+  .plan-tabs button {
+    min-height: 44px; padding: 8px 4px; background: transparent; border: none; border-radius: 10px;
+    color: #bdbdbd; font-size: clamp(13px, 3.6vw, 15px); letter-spacing: -.02em; font-weight: 500;
+  }
+  .plan-tabs button[aria-selected="true"], .plan-tabs button:hover { color: #fff; }
+  .plan-tabs button:focus-visible { outline-offset: 1px; }
+  .plan-notice {
+    display: flex; align-items: baseline; justify-content: center; gap: 2px 8px; flex-wrap: wrap;
+    margin: 10px auto 24px; font-size: 14px; line-height: 1.5; color: #c0beba;
+  }
+  .plan-notice a { font-weight: 540; color: #e4cd9d; padding-block: 6px; }
+  .plan-notice a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .plans [role="tabpanel"]:not([hidden]) { animation: plan-reveal 260ms var(--ease-out); }
+  .plans .offer-purchase h3 { font-size: 28px; letter-spacing: -.04em; }
+  .plans .offer-option { padding-inline: clamp(12px, 1.3vw, 18px); }
+  .plans .offer-value { justify-content: center; }
+  .plans .offer-cta span[aria-hidden] { transition: transform 180ms var(--ease-out); }
+  .plans .offer-cta:hover span[aria-hidden] { transform: translate(2px, -2px); }
+  .enterprise-plan { margin: 36px 0 0; }
+  .enterprise-plan .offer-purchase { padding: clamp(32px, 4vw, 58px); }
+  .enterprise-art {
+    display: grid; place-items: center; overflow: hidden;
+    background: radial-gradient(ellipse at 52% 45%, #332b1e, #161511 55%, #101010 80%);
+  }
+  .enterprise-art img { width: 100%; height: auto; }
+  .enterprise-label {
+    display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600;
+    letter-spacing: .24em; margin: 0 0 26px;
+  }
+  .enterprise-label span {
+    margin-left: auto; padding: 5px 11px; color: #e9d3a7; background: #d7b77710;
+    border: 1px solid #d7b77747; border-radius: 30px; letter-spacing: 0; font-size: 12px; font-weight: 500;
+  }
+  .enterprise-plan .offer-purchase h3 {
+    font-size: clamp(40px, 4vw, 56px); line-height: 1.12; letter-spacing: -.055em;
+  }
+  .enterprise-plan h4 {
+    border-top: 1px solid #383838; padding-top: 24px; margin: 0;
+    font-size: 21px; font-weight: 520; letter-spacing: -.025em;
+  }
+  .enterprise-plan .offer-purchase p {
+    color: #c6c4be; font-size: 16px; margin: 10px 0 26px; line-height: 1.6; text-wrap: pretty;
+  }
+  @media (max-width: 930px) {
+    .plans .offer-option-price { font-size: 36px; }
+    .plans .offer-option-price small { font-size: 11px; }
+  }
+  @media (max-width: 780px) {
+    .plans .offer-purchase { grid-row: 1; border: none; }
+    .plans .offer-value { border-top: 1px solid #383838; }
+    .plans .offer-option-price { font-size: clamp(30px, 9.7vw, 46px); }
+    .enterprise-plan { margin-top: 24px; }
+    .enterprise-plan .offer-purchase { padding: 28px 24px; }
+    .enterprise-art img { max-height: 240px; }
+    .plan-notice { margin-bottom: 16px; font-size: 13px; }
+  }
+  @media (max-width: 370px) {
+    .plans .offer-option { padding-inline: 8px; }
+    .plans .offer-purchase { padding-inline: 15px; }
+    .plan-notice { font-size: 12px; }
+  }
+  @media (forced-colors: active) {
+    .plan-tabs button[aria-selected="true"] { outline: 2px solid Highlight; }
+  }
+}
+@keyframes plan-reveal {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

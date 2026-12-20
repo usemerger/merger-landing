@@ -1,7 +1,8 @@
-import parse from 'html-react-parser';
+import parse, {domToReact} from 'html-react-parser';
 import content from './content.json';
 import FunnelMotion from './FunnelMotion';
 import Purchase from './Purchase';
+import PlanTabs from './PlanTabs';
 import MarketingNav from '../components/MarketingNav';
 import SocialLinks from '../components/SocialLinks';
 import {homeJsonLd,jsonLdScript} from '../lib/seo';
@@ -9,6 +10,16 @@ import './funnel.css';
 import './integration.css';
 import './mobile.css';
 import './verticals.css';
+import './plans.css';
+
+const offerComponents = {
+  replace(node) {
+    if (node.attribs?.['data-react-purchase'] != null) return <Purchase/>;
+    if (node.attribs?.['data-plan-tabs'] != null) {
+      return <PlanTabs>{domToReact(node.children, offerComponents)}</PlanTabs>;
+    }
+  },
+};
 
 function illustration(node){
  if(node.name==='img'&&node.attribs?.fetchpriority){
@@ -27,7 +38,7 @@ export default function FunnelHome(){
   <div id="smooth-wrapper"><div id="smooth-content">
    <MarketingNav signupHref="/signup" checkoutLabel="Get Merger"/>
    <main id="main"><span id="main-content"/>{parse(content.main,{replace:illustration})}
-    {parse(content.offerBefore+'<div data-react-purchase></div>'+content.offerAfter,{replace(node){if(node.attribs&&'data-react-purchase' in node.attribs)return <Purchase/>;}})}
+    {parse(content.offerBefore+'<div data-react-purchase></div>'+content.offerAfter, offerComponents)}
    </main>
    {parse(content.footer,{replace(node){if(node.attribs?.class==='footer-brand')return <div className="footer-brand"><a className="wordmark" href="#main"><img src="/funnel-v3/assets/merger.svg" width="23" height="29" alt=""/>MERGER</a><p>A place for your next opportunity.</p><SocialLinks/></div>;}})}
   </div></div>

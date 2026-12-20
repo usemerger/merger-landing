@@ -57,6 +57,9 @@ async function request(path, { method = 'GET', body } = {}) {
   }
 }
 
+export const sendEnterpriseInquiry = body =>
+  request('/api/enterprise/inquiries', { method: 'POST', body });
+
 /* ---------------- auth ---------------- */
 
 function firstTouch() { return typeof window === 'undefined' ? null : (captureFirstTouch(), readFirstTouch()); }
