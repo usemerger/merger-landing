@@ -23,7 +23,24 @@ const {window,document,gsap,ScrollTrigger,ScrollSmoother,matchMedia,requestAnima
     configureScroll();entrance();notify();
   }
   scope.listen(reduce,'change',motionChange);scope.listen(desktop,'change',configureScroll);
-  $$('a[href^="#"]').forEach(a=>scope.listen(a,'click',e=>{const target=$(a.getAttribute('href'));if(!target)return;e.preventDefault();const triggerId={context:'merger-context-story',trust:'merger-trust-story',workflow:'merger-workflow-story',aspiration:'merger-aspiration-story',why:'merger-origin-story'}[target.id];const pinned=triggerId&&window.ScrollTrigger?.getById(triggerId);if(smoother)smoother.scrollTo(pinned?Math.max(0,pinned.start-40):target,pinned?false:e.detail!==0,'top 40px');else target.scrollIntoView({behavior:'instant'});if(a.classList.contains('skip')){target.tabIndex=-1;target.focus({preventScroll:true});}}));
+  $$('a[href^="#"]').forEach(a=>scope.listen(a,'click',e=>{
+    if(e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button!==0)return;
+    const hash=a.getAttribute('href');
+    const target=$(hash);
+    if(!target)return;
+    // Keep native history and hashchange for plan selection. FunnelMotion
+    // positions the fragment after the tabs have switched, including on Back.
+    if(['#pricing','#enterprise','#start'].includes(hash) && location.hash!==hash)return;
+    e.preventDefault();
+    if(a.closest('#marketing-navigation') && location.hash!==hash) {
+      window.history.pushState(null,'',hash);
+    }
+    const triggerId={context:'merger-context-story',trust:'merger-trust-story',workflow:'merger-workflow-story',aspiration:'merger-aspiration-story',why:'merger-origin-story'}[target.id];
+    const pinned=triggerId&&window.ScrollTrigger?.getById(triggerId);
+    if(smoother)smoother.scrollTo(pinned?Math.max(0,pinned.start-40):target,pinned?false:e.detail!==0,'top 40px');
+    else target.scrollIntoView({behavior:'instant'});
+    if(a.classList.contains('skip')){target.tabIndex=-1;target.focus({preventScroll:true});}
+  }));
   motionChange();
 })();
 }

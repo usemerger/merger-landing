@@ -337,7 +337,6 @@ button, input, textarea, select { font: inherit; }
 
 @media (max-width: 1080px) {
   .mk-wrap { padding-inline: 27px; }
-  .mk-nav-links { gap: 20px; }
   .mk-nav-signin { margin-left: 6px; }
   .mk-hero { padding-top: 80px; padding-bottom: 75px; }
   .mk-hero-grid { gap: 28px; }
@@ -370,7 +369,13 @@ button, input, textarea, select { font: inherit; }
   .mk-footer nav { gap: 20px; }
   .mk-footer-top > p { display: none; }
 }
-@media (max-width: 800px) {
+@media (min-width: 1081px) {
+  .mk-nav-links { white-space: nowrap; }
+}
+@media (min-width: 1081px) and (max-width: 1160px) {
+  .mk-nav-links { gap: 16px; }
+}
+@media (max-width: 1080px) {
   .mk-nav-inner { min-height: 72px; flex-wrap: wrap; gap: 0; }
   .mk-menu-toggle { display: inline-flex; align-items: center; gap: 11px; background: none; border: 1px solid var(--line-strong); color: var(--bone); border-radius: 5px; padding: 8px 12px; min-height: 40px; font-size: 13px; }
   .mk-nav-links { display: none; width: 100%; padding: 17px 0 22px; align-items: stretch; gap: 2px; border-top: 1px solid var(--line); margin-top: 14px; }
@@ -383,6 +388,8 @@ button, input, textarea, select { font: inherit; }
   .mk-nav-auth-wait { display: none; }
   .mk-nav-you { max-width: none; padding: 11px 0; }
   .mk-nav-signout { text-align: left; padding: 11px 0; }
+}
+@media (max-width: 800px) {
   .mk-hero-grid { grid-template-columns: 1fr; gap: 30px; }
   .mk-hero-copy { max-width: 590px; }
   .mk-hero h1 { font-size: clamp(47px, 8.5vw, 67px); max-width: 16ch; }

@@ -1,3 +1,4 @@
+import {Fragment} from 'react';
 import parse, {domToReact} from 'html-react-parser';
 import content from './content.json';
 import FunnelMotion from './FunnelMotion';
@@ -32,14 +33,23 @@ function illustration(node){
 // Build-owned, reviewed markup is server-rendered for discovery and no-JS reading.
 // Account authority and billing remain in the existing application components.
 export default function FunnelHome(){
+ const pricing = parse(content.offerBefore+'<div data-react-purchase></div>'+content.offerAfter, offerComponents);
+ const chapters = parse(content.main, {
+  replace: illustration,
+  transform(element, node) {
+   // Keep the section in reading and tab order, before the pinned stories.
+   if (node.attribs?.id === 'integrations') {
+    return <Fragment key="integrations">{element}{pricing}</Fragment>;
+   }
+   return element;
+  },
+ });
  return <FunnelMotion>
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLdScript(homeJsonLd(content.faq))}}/>
   <a className="skip" href="#main">Skip to content</a>
   <div id="smooth-wrapper"><div id="smooth-content">
-   <MarketingNav signupHref="/signup" checkoutLabel="Get Merger"/>
-   <main id="main"><span id="main-content"/>{parse(content.main,{replace:illustration})}
-    {parse(content.offerBefore+'<div data-react-purchase></div>'+content.offerAfter, offerComponents)}
-   </main>
+   <MarketingNav signupHref="/signup" checkoutLabel="Get Merger" funnel/>
+   <main id="main"><span id="main-content"/>{chapters}</main>
    {parse(content.footer,{replace(node){if(node.attribs?.class==='footer-brand')return <div className="footer-brand"><a className="wordmark" href="#main"><img src="/funnel-v3/assets/merger.svg" width="23" height="29" alt=""/>MERGER</a><p>A place for your next opportunity.</p><SocialLinks/></div>;}})}
   </div></div>
  </FunnelMotion>;

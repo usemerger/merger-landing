@@ -1,5 +1,9 @@
 .funnel-home {position:relative;background:#080a08;color:#f0f0eb;font-family:MergerFunnelInter,Arial,sans-serif;isolation:isolate;}
+/* ScrollSmoother already interpolates scrolls. A second, native animation
+   makes a jump to a pinned chapter rewind when the inline style is restored. */
+html:has(.funnel-home[data-scroll="smoother"]) {scroll-behavior:auto !important;}
 .funnel-home .funnel-anchor {position:absolute;top:0;pointer-events:none;}
+.funnel-home #integrations {scroll-margin-top:40px;}
 .funnel-home section {position:relative;}
 .funnel-home .mk-nav {position:relative;top:auto;background:transparent;color:#fff;z-index:50;}
 .funnel-home .mk-brand {gap:12px;}
@@ -29,7 +33,7 @@
 .funnel-home .funnel-back-to-top:focus-visible {outline:2px solid #fff;outline-offset:4px;}
 @media(hover:hover) and (pointer:fine){.funnel-home .funnel-back-to-top:hover {background:rgba(38,38,38,.96);}}
 @media(prefers-reduced-motion:reduce){.funnel-home .funnel-back-to-top {transition:opacity 120ms ease-out,visibility 120ms;transform:translate(-50%,0);}.funnel-home .funnel-back-to-top[data-visible="true"]:active {transform:translate(-50%,0);}}
-@media(max-width:800px){
+@media(max-width:1080px){
  .funnel-home .mk-nav-inner{position:relative;padding-inline:20px;min-height:76px;flex-wrap:nowrap}
  .funnel-home .mk-menu-toggle{min-width:76px;min-height:44px;justify-content:center}
  /* Opening navigation must not move the hero or invalidate story positions. */

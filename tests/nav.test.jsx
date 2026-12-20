@@ -15,6 +15,27 @@ beforeEach(() => {
 });
 
 describe('the marketing nav and the session it never used to ask about', () => {
+  it.each(['', '/'])('orders the funnel links and uses the correct homepage prefix "%s"', async prefix => {
+    meOrNull.mockResolvedValue(null);
+    render(<MarketingNav signupHref="/signup" checkoutLabel="Get Merger" sectionPrefix={prefix} funnel />);
+    expect(await screen.findByRole('link', { name: 'Get Merger' })).toHaveAttribute('href', '/signup');
+    const links = screen.getAllByRole('link').filter(link => link.hash);
+    expect(links.map(link => [link.textContent, link.getAttribute('href')])).toEqual([
+      ['Integrations', prefix + '#integrations'], ['Pricing', prefix + '#pricing'],
+      ['Enterprise', prefix + '#enterprise'], ['How it works', prefix + '#workflow'], ['FAQ', prefix + '#faq'],
+    ]);
+    const toggle = screen.getByRole('button', {name: 'Open navigation'});
+    fireEvent.click(toggle);
+    fireEvent.click(screen.getByRole('link', {name: 'Enterprise'}));
+    expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  });
+  it('keeps unshipped anchors out of the legacy navigation', async () => {
+    meOrNull.mockResolvedValue(null);
+    nav();
+    await screen.findByRole('link', {name: 'Sign in'});
+    expect(screen.queryByRole('link', {name: 'Enterprise'})).toBeNull();
+    expect(screen.queryByRole('link', {name: 'Integrations'})).toBeNull();
+  });
   it('closes the mobile disclosure on navigation, outside input and Escape', async () => {
     meOrNull.mockResolvedValue(null);nav();
     await screen.findByRole('link', { name: 'Sign in' });

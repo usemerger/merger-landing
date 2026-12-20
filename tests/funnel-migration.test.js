@@ -2,6 +2,8 @@ import {describe,it,expect,vi,afterEach} from 'vitest';
 import {render,screen,fireEvent,cleanup} from '@testing-library/react';
 import {readFileSync,existsSync} from 'node:fs';
 import {load} from 'cheerio';
+import {renderToStaticMarkup} from 'react-dom/server';
+import FunnelHome from '../app/funnel/FunnelHome';
 import Purchase from '../app/funnel/Purchase';
 import {STANDARD_OFFER as ALPHA_OFFER,STANDARD_ANNUAL_OFFER as ANNUAL_OFFER} from '../app/lib/billingOffer';
 import content from '../app/funnel/content.json';
@@ -9,8 +11,17 @@ vi.mock('../app/lib/waitlist',()=>({captureRef:()=> 'funnel_ref'}));
 afterEach(cleanup);
 
 describe('homepage migration contracts',()=>{
- const html=content.main+content.offerBefore+content.offerAfter+content.footer;
+ const html=renderToStaticMarkup(<FunnelHome/>);
  const $=load(html);
+ it('places the single complete pricing section between app integrations and the stories',()=>{
+  expect($('#integrations-heading').text()).toBe('Works with the apps you already use.');
+  expect($('#integrations').next().attr('id')).toBe('start');
+  expect($('#start').next().attr('id')).toBe('context');
+  expect($('#start').length).toBe(1);
+  expect($('#start #pricing, #start #enterprise')).toHaveLength(2);
+  expect($('#start [role="tab"]')).toHaveLength(2);
+  expect($('#start input[name="billing-interval"]')).toHaveLength(2);
+ });
  it('preserves legacy entry anchors and complete story chapters',()=>{
   for(const id of ['workflow','pricing','faq','download','waitlist','deal-desk','documents'])expect($(`#${id}`).length,id).toBe(1);
   expect($('.origin-scene').length).toBe(9);

@@ -46,7 +46,7 @@ const errors = [
 export default function DevelopersPage() {
   return <div className="marketing-page dev-page">
     <a className="mk-skip-link" href="#developer-content">Skip to documentation</a>
-    <MarketingNav signupHref={WAITLIST.href} checkoutLabel={WAITLIST.ctaShort} sectionPrefix="/" />
+    <MarketingNav signupHref={WAITLIST.href} checkoutLabel={WAITLIST.ctaShort} sectionPrefix="/" funnel={process.env.MERGER_FUNNEL_VERSION === '3'} />
     <main id="developer-content" className="dev-main">
       <header className="dev-hero">
         <div className="dev-eyebrow"><span className="dev-live-dot" /> DEVELOPER DOCUMENTATION <span className="dev-version">V1 · READ-ONLY EARLY ACCESS</span></div>

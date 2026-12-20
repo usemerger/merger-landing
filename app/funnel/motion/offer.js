@@ -5,6 +5,15 @@ const {window,document,gsap,ScrollTrigger,ScrollSmoother,matchMedia,requestAnima
   'use strict';
   const section=document.querySelector('#start.offer-section');
   if(!section)return;
+  // The plan panels have different heights. Keep the stories below them
+  // pinned at their actual positions after plan or billing changes.
+  let previousHeight=section.offsetHeight;
+  new ResizeObserver(()=>{
+    const height=section.offsetHeight;
+    if(height===previousHeight)return;
+    previousHeight=height;
+    requestAnimationFrame(()=>ScrollTrigger.refresh(true));
+  }).observe(section);
   const reduced=matchMedia('(prefers-reduced-motion:reduce)');
   const easeOut=getComputedStyle(document.documentElement).getPropertyValue('--ease-out').trim()||'cubic-bezier(.23,1,.32,1)';
   const running=new Set();
