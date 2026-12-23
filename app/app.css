@@ -521,9 +521,10 @@
 .legal-main { width: min(780px, calc(100% - 48px)); margin: 0 auto; padding: 64px 0 80px; }
 .legal-main h1 { font-size: clamp(32px, 6vw, 48px); letter-spacing: -.04em; margin: 12px 0 20px; line-height: 1.15; }
 .legal-main h2 { margin: 32px 0 12px; font-size: 22px; }
-.legal-main h2[id] { scroll-margin-top: 96px; }
+.legal-main :is(h2[id], #google-permissions) { scroll-margin-top: 96px; }
 /* Let the browser keep the target below the sticky header while fonts load. */
-html:has(.legal-main h2:target) { scroll-behavior: auto; }
+html:has(.legal-main :target) { scroll-behavior: auto; }
+.legal-main code { overflow-wrap: anywhere; font-size: .92em; }
 .legal-main p, .legal-main li { color: var(--slate); font-size: 16px; line-height: 1.8; }
 .legal-main p + p { margin-top: 16px; }
 .legal-main a { color: var(--brass-bright); }
@@ -532,6 +533,7 @@ html:has(.legal-main h2:target) { scroll-behavior: auto; }
 .support-grid h2 { margin-top: 0; }
 .support-grid ol { padding-left: 22px; }
 .support-grid li + li { margin-top: 10px; }
+.support-grid ul { margin-block: 16px; }
 .support-grid .btn { margin-top: 16px; }
 @media (max-width: 660px) {
   .app-nav-inner { flex-wrap: wrap; padding: 16px 20px; gap: 14px; }

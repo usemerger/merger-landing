@@ -2,8 +2,8 @@ import {render,screen,waitFor,fireEvent} from '@testing-library/react';
 import {beforeEach,expect,it,vi} from 'vitest';
 vi.mock('next/link',()=>({default:({children,...props})=><a {...props}>{children}</a>}));
 vi.mock('../app/components/MergeHero',()=>({default:()=>null}));
-vi.mock('../app/lib/api',async original=>({...await original(),googleSigninStatus:vi.fn(),googleSigninComplete:vi.fn(),googleSigninLink:vi.fn()}));
-import {ApiError,googleSigninStatus,googleSigninComplete,googleSigninLink} from '../app/lib/api';
+vi.mock('../app/lib/api',async original=>({...await original(),googleSigninStatus:vi.fn(),googleSigninStart:vi.fn(),googleSigninComplete:vi.fn(),googleSigninLink:vi.fn()}));
+import {ApiError,googleSigninStatus,googleSigninStart,googleSigninComplete,googleSigninLink} from '../app/lib/api';
 import GoogleAccountButton from '../app/components/GoogleAccountButton';
 import Finish from '../app/auth/finish/page';
 beforeEach(()=>{vi.clearAllMocks();window.history.replaceState({},'','/');});
@@ -12,7 +12,19 @@ it('shows Google sign-in only when the server has configured it',async()=>{
  render(<GoogleAccountButton/>);
  expect(await screen.findByRole('button',{name:'Continue with Google'})).toBeEnabled();
  expect(screen.getByText(/Google sign-in doesn’t connect your inbox/)).toBeVisible();
- expect(screen.getByRole('link',{name:'Gmail permissions'})).toHaveAttribute('href','/privacy#merger-mail');
+ expect(screen.getByRole('link',{name:'Review Google permissions'})).toHaveAttribute('href','/privacy#google-permissions');
+});
+it('keeps signup receipt identifiers separate from optional Google permissions', async()=>{
+ googleSigninStatus.mockResolvedValue({enabled:true,linked:false});
+ googleSigninStart.mockRejectedValueOnce(new Error('Synthetic stop before navigation'));
+ render(<GoogleAccountButton mode="signup" next="/dashboard"/>);
+ const button=await screen.findByRole('button',{name:'Continue with Google'});
+ expect(googleSigninStart).not.toHaveBeenCalled();
+ fireEvent.click(button);
+ await screen.findByRole('alert');
+ expect(googleSigninStart).toHaveBeenCalledWith({
+  mode:'signup',next:'/dashboard',ref:null,termsVersion:'2026-09-21',privacyVersion:'2026-10-18',
+ });
 });
 it('shows an existing account link as connected without offering to link again',async()=>{
  googleSigninStatus.mockResolvedValue({enabled:true,linked:true});

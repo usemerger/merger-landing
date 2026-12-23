@@ -36,9 +36,11 @@ function GmailNotice() {
    <img src="/funnel-v3/assets/integrations/gmail.svg" width="20" height="20" alt=""/>
    Gmail in Merger Mail for Windows
   </h3>
-  <p>In private testing, you can search Gmail, organize conversations, sync drafts and reply from Merger. You review and confirm every send. We’re developing automatic deal suggestions that run on your PC.</p>
+  <p>Merger Mail is in private testing while Google reviews Gmail access. You can search, organize conversations, sync drafts and reply. You review and confirm every send. Mail flags possible deals on your PC.</p>
+  <p>Optional Contacts and Gmail settings are planned. Calendar connects separately.</p>
   <div>
    <a href="/privacy#merger-mail">Gmail permissions and privacy</a>
+   <a href="/privacy#optional-google">Optional features</a>
    <a href="/support#gmail-disconnect">Manage Gmail access</a>
   </div>
  </aside>;
