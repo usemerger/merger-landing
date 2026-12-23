@@ -86,6 +86,10 @@ export default function GoogleAccountButton({
             <GoogleGlyph />
             {mode === 'link' && linked ? 'Google connected' : busy ? "Opening Google…" : label || "Continue with Google"}
           </button>
+          <p className="field-hint center">
+            Google sign-in doesn’t connect your inbox.{" "}
+            <a href="/privacy#merger-mail">Gmail permissions</a>
+          </p>
           {mode !== "link" && (
             <div className="auth-divider">or continue with email</div>
           )}

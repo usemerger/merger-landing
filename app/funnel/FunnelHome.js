@@ -1,4 +1,4 @@
-import {Fragment} from 'react';
+import {cloneElement, Fragment} from 'react';
 import parse, {domToReact} from 'html-react-parser';
 import content from './content.json';
 import FunnelMotion from './FunnelMotion';
@@ -30,6 +30,20 @@ function illustration(node){
  }
 }
 
+function GmailNotice() {
+ return <aside className="gmail-notice" id="gmail-windows" aria-labelledby="gmail-heading">
+  <h3 id="gmail-heading">
+   <img src="/funnel-v3/assets/integrations/gmail.svg" width="20" height="20" alt=""/>
+   Gmail in Merger Mail for Windows
+  </h3>
+  <p>In private testing, you can search Gmail, organize conversations, sync drafts and reply from Merger. You review and confirm every send. We’re developing automatic deal suggestions that run on your PC.</p>
+  <div>
+   <a href="/privacy#merger-mail">Gmail permissions and privacy</a>
+   <a href="/support#gmail-disconnect">Manage Gmail access</a>
+  </div>
+ </aside>;
+}
+
 // Build-owned, reviewed markup is server-rendered for discovery and no-JS reading.
 // Account authority and billing remain in the existing application components.
 export default function FunnelHome(){
@@ -37,9 +51,12 @@ export default function FunnelHome(){
  const chapters = parse(content.main, {
   replace: illustration,
   transform(element, node) {
+   // Keep Gmail outside the moving list of available connections.
+   if (node.attribs?.['data-brand'] === 'gmail') return null;
    // Keep the section in reading and tab order, before the pinned stories.
    if (node.attribs?.id === 'integrations') {
-    return <Fragment key="integrations">{element}{pricing}</Fragment>;
+    const integrations = cloneElement(element, {}, element.props.children, <GmailNotice/>);
+    return <Fragment key="integrations">{integrations}{pricing}</Fragment>;
    }
    return element;
   },

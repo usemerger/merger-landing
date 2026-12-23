@@ -4,6 +4,22 @@
 html:has(.funnel-home[data-scroll="smoother"]) {scroll-behavior:auto !important;}
 .funnel-home .funnel-anchor {position:absolute;top:0;pointer-events:none;}
 .funnel-home #integrations {scroll-margin-top:40px;}
+.funnel-home .gmail-notice {
+  width:min(620px,calc(100% - 44px)); margin:32px auto -12px; padding-top:26px;
+  border-top:1px solid #ffffff1a; text-align:center; scroll-margin-top:32px;
+}
+.funnel-home .gmail-notice h3 {
+  margin:0; color:#e1e3dc; font-size:17px; font-weight:520; letter-spacing:-.025em; line-height:1.35;
+}
+.funnel-home .gmail-notice img {display:inline-block; vertical-align:-4px; margin-right:9px; filter:brightness(0) invert(.84);}
+.funnel-home .gmail-notice p {margin:10px 0 4px; color:#adb3aa; font-size:14px; line-height:1.65; text-wrap:pretty;}
+.funnel-home .gmail-notice div {display:flex; flex-wrap:wrap; justify-content:center; column-gap:24px;}
+.funnel-home .gmail-notice a {
+  display:inline-flex; align-items:center; min-height:44px; color:#e4d3ac;
+  font-size:14px; text-underline-offset:4px; text-decoration:underline; text-decoration-color:#e4d3ac80;
+}
+.funnel-home .gmail-notice a:hover {color:#fff; text-decoration-color:currentColor;}
+.funnel-home .gmail-notice a:focus-visible {outline:2px solid #e4d3ac; outline-offset:3px;}
 .funnel-home section {position:relative;}
 .funnel-home .mk-nav {position:relative;top:auto;background:transparent;color:#fff;z-index:50;}
 .funnel-home .mk-brand {gap:12px;}

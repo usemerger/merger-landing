@@ -11,6 +11,8 @@ it('shows Google sign-in only when the server has configured it',async()=>{
  googleSigninStatus.mockResolvedValue({enabled:true,linked:false});
  render(<GoogleAccountButton/>);
  expect(await screen.findByRole('button',{name:'Continue with Google'})).toBeEnabled();
+ expect(screen.getByText(/Google sign-in doesn’t connect your inbox/)).toBeVisible();
+ expect(screen.getByRole('link',{name:'Gmail permissions'})).toHaveAttribute('href','/privacy#merger-mail');
 });
 it('shows an existing account link as connected without offering to link again',async()=>{
  googleSigninStatus.mockResolvedValue({enabled:true,linked:true});
