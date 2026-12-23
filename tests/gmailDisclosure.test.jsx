@@ -43,6 +43,7 @@ describe('Gmail disclosure before sign-in', () => {
   it('explains the local cache, user actions, planned screening and third parties', () => {
     for (const term of ['Windows secure storage', 'syncs them with Gmail', 'never sends automatically',
       'Trash', 'Discarding a synced Gmail draft', 'Planned automatic deal detection',
+      'one Gmail mailbox per Merger account', 'inbox labels, headers', 'message previews on that PC',
       'Claude', 'external images', 'Limited Use']) {
       expect(mail.text()).toContain(term);
     }
